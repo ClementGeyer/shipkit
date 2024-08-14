@@ -2,8 +2,8 @@
 export default async function Page() {
 
   return (
-    <div>
-      <p>page</p>
+    <div className="text-center">
+      <h1 className="text-xl font-bold">ShipKit</h1>
     </div>
   );
 }

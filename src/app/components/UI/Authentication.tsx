@@ -1,5 +1,5 @@
-import { getAuth } from "../actions/get-auth";
-import { signOut } from "../actions/sign-out";
+import { getAuth } from "../../actions/get-auth";
+import { signOut } from "../../actions/sign-out";
 import Button from "./Button";
 
 const Authentication = async () => {

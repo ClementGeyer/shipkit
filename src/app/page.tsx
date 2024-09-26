@@ -1,4 +1,4 @@
-import Button from './components/Button';
+import Button from './components/UI/Button';
 import CheckoutButton from './components/CheckoutButton';
 import Header from './components/Figma/Header';
 import Hero from './components/Figma/Hero';
@@ -16,7 +16,7 @@ export default function Page() {
   ];
 
   return (
-    <div className="homepage bg-neutral">
+    <div className="homepage bg-secondary-content">
       <Header />
       <Hero />
       <Features />

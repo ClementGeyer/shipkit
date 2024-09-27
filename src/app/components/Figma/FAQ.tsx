@@ -10,8 +10,8 @@ type FAQItemProps = {
 {/* TODO: FAQ styling */}
 const FAQItem = ({ title, detail }: FAQItemProps) => {
   return (
-    <div className='collapse bg-base-100 my-5'>
-      <input type="radio" name="collapse" />
+    <div className='collapse collapse-plus bg-base-100 my-5'>
+      <input type="radio" name="my-accordion-3" />
       <div className="collapse-title">
         {title}
       </div>

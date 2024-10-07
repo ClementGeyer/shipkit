@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Authentication from "../UI/Authentication";
 import Button from "../UI/Button";
+import ThemeToggle from "./ThemeToggle";
 
 {/* TODO: Header styling */}
 const Header = async () => {
@@ -22,8 +23,7 @@ const Header = async () => {
         </nav>
       </div>
       <div className="flex items-center justify-end gap-4 w-1/4">
-        {/* TODO: Dark/Light switch */}
-        <button className="toggle-theme">🌙</button>
+        <ThemeToggle />
         <Authentication />
       </div>
     </header>

@@ -16,7 +16,7 @@ export default function Page() {
   ];
 
   return (
-    <div className="homepage bg-secondary-content">
+    <div className="bg-secondary h-fit">
       <Header />
       <Hero />
       <Features />

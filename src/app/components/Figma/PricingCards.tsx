@@ -1,8 +1,16 @@
 import React from 'react';
 import Image from 'next/image';
 import whiteTick from '../../../../public/white-tick.png'
+import CheckoutButton from '../CheckoutButton';
 
 const PricingCards = () => {
+  const items = [
+    {
+      price: process.env.NEXT_PUBLIC_STRIPE_PRICE_ID as string,
+      quantity: 1,
+    },
+  ];
+
   return (
     <div className='p-20 text-center flex flex-col items-center'>
       <h1 className='text-3xl mb-5'>Pricing</h1>
@@ -39,6 +47,7 @@ const PricingCards = () => {
                 </ul>
                 <hr className='w-32 m-auto' />
                 <p className='text-3xl'>$99</p>
+                <CheckoutButton items={items} />
             </div>
         </div>
       </div>

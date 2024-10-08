@@ -7,26 +7,11 @@ import FAQ from './components/Figma/FAQ';
 import Footer from './components/Figma/Footer';
 
 export default function Page() {
-
-  const items = [
-    {
-      price: process.env.NEXT_PUBLIC_STRIPE_PRICE_ID as string,
-      quantity: 1,
-    },
-  ];
-
   return (
-    <div className="bg-secondary h-fit">
-      <Header />
+    <div>
       <Hero />
       <Features />
       <FAQ />
-      <Footer />
     </div>
-    // <div className="text-center">
-    //   <h1 className="text-xl font-bold">ShipKit</h1>
-    //   {/* <CheckoutButton items={items} /> */}
-    //   <Button label="test"/>
-    // </div>
   );
 }

@@ -18,8 +18,7 @@ const Header = async () => {
         <nav className="flex items-center gap-4">
           <Button label="Home" href="/" />
           <Button label="Pricing" href="/pricing" />
-          <Button label="Blog" href="/blog" />
-          <Button label="Contact" href="/contact" />
+          <Button label="About" href="/about" />
         </nav>
       </div>
       <div className="flex items-center justify-end gap-4 w-1/4">

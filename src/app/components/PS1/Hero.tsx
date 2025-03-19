@@ -8,23 +8,18 @@ import ProducthuntEmbed from "../UI/ProducthuntEmbed";
 const Hero = () => {
   return (
     <section className="p-20 text-center flex flex-col items-center">
-      <h1 className="flex text-black relative">
+      <h1 className="flex flex-col items-center text-black relative text-[2.5rem]">
         Launch a professional website quickly,
-        <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1">
+        <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1 w-2/3">
           {" "}
           with zero technical skills.
         </span>
-        <div className="flex flex-col absolute right-[-32px] top-[-16px]">
-          <div className="w-8 h-4 bg-secondary"></div>
-          <div className="w-0.5 h-6 bg-secondary"></div>
-        </div>
       </h1>
-      <ProducthuntEmbed />
-      <div className="flex justify-center gap-4">
-        <Button label="Purchase" href="/buy" />
-        <Button label="Try demo" href="/demo" />
+      <div className="my-20 grid grid-flow-col gap-2">
+        <Button label="Try It For Free" href="/get-started" />
+        <Button label="Playground" href="/playground" primary />
       </div>
-      <div>{/* TODO: Add an image or embed a video */}</div>
+      <p className="text-black">Join <span className="font-bold">20.000+</span> users who've built their dream website.</p>
     </section>
   );
 };

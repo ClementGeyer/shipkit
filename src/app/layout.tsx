@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 import Footer from "./components/Free - 1/Footer";
 
-const inter = Inter({ subsets: ["latin"] });
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: "400"
+});
 
 export const metadata: Metadata = {
   title: "ShipKit",
@@ -16,9 +19,9 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-theme="coffee">
-      <body className={inter.className}>
-        <main className="bg-secondary h-fit min-h-[70vh]">{children}</main>
+    <html lang="en" data-theme="light">
+      <body className={poppins.className}>
+        <main className="h-fit min-h-[70vh] text-poppins">{children}</main>
         <Footer />
       </body>
     </html>

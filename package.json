@@ -12,6 +12,7 @@
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts"
   },
   "dependencies": {
+    "@heroicons/react": "^2.2.0",
     "@lucia-auth/adapter-prisma": "^4.0.1",
     "@next/font": "^14.2.15",
     "@prisma/client": "^5.17.0",
@@ -19,6 +20,7 @@
     "@stripe/react-stripe-js": "^2.8.0",
     "@stripe/stripe-js": "^4.5.0",
     "bcryptjs": "^2.4.3",
+    "heroicons": "^2.2.0",
     "lucia": "^3.2.0",
     "lucia-auth": "^1.8.0",
     "next": "14.2.5",
@@ -33,7 +35,7 @@
     "@types/node": "20.17.24",
     "@types/react": "18.3.18",
     "@types/react-dom": "^18",
-    "daisyui": "^4.12.10",
+    "daisyui": "^4.12.24",
     "eslint": "^8",
     "eslint-config-next": "14.2.5",
     "postcss": "^8",

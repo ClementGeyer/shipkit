@@ -20,6 +20,7 @@ main {
   color: rgb(var(--foreground-rgb));
   background-attachment: fixed;
   background-size: cover;
+  background-image: url('./components/PS1/Medias/colorkit.png');
 }
 
 @layer utilities {

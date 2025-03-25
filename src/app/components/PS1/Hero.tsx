@@ -1,10 +1,6 @@
 import React from "react";
 import Button from "../UI/Button";
-import ProducthuntEmbed from "../UI/ProducthuntEmbed";
 
-{
-  /* TODO: Hero styling */
-}
 const Hero = () => {
   return (
     <section className="p-20 text-center flex flex-col items-center">
@@ -16,10 +12,11 @@ const Hero = () => {
         </span>
       </h1>
       <div className="my-20 grid grid-flow-col gap-2">
-        <Button label="Try It For Free" href="/get-started" />
-        <Button label="Playground" href="/playground" primary />
+        <Button label="Try It For Free" href="/get-started" style="outline" />
+        <Button label="Playground" href="/playground" style="primary" />
       </div>
-      <p className="text-black">Join <span className="font-bold">20.000+</span> users who've built their dream website.</p>
+      <p className="text-black">Join <span className="font-bold">20.000+</span> users who`&apos;`ve built their dream website.</p>
+      <div className="flex my-16 h-[60vh] w-[70%] bg-primary rounded-lg" />
     </section>
   );
 };

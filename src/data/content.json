@@ -1,0 +1,73 @@
+{
+  "navbar": {
+    "logo": "/images/logo.png",
+    "companyName": "Nom Entreprise",
+    "buttons": {
+      "secondary": {
+        "name": "Bouton Secondaire",
+        "link": "/secondary-link"
+      },
+      "primary": {
+        "name": "Bouton Primaire",
+        "link": "/primary-link"
+      }
+    }
+  },
+  "hero": {
+    "hook": "Phrase principale accrocheuse",
+    "buttons": {
+      "secondary": {
+        "name": "Bouton Secondaire",
+        "link": "/secondary-link"
+      },
+      "primary": {
+        "name": "Bouton Primaire",
+        "link": "/primary-link"
+      }
+    },
+    "description": "Texte secondaire description",
+    "media": {
+      "type": "image",
+      "url": "/images/hero.jpg"
+    }
+  },
+  "features": [
+    {
+      "name": "Feature 1",
+      "text": "Description de la feature 1",
+      "images": ["/images/feature1-1.jpg", "/images/feature1-2.jpg"]
+    },
+    {
+      "name": "Feature 2",
+      "text": "Description de la feature 2",
+      "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
+    }
+  ],
+  "feedback": {
+    "clientName": "Nom du Client",
+    "text": "Avis du client sur le produit ou service",
+    "media": {
+      "type": "video",
+      "url": "/videos/feedback.mp4"
+    }
+  },
+  "faq": [
+    {
+      "question": "Première question ?",
+      "answer": "Réponse détaillée ici."
+    },
+    {
+      "question": "Deuxième question ?",
+      "answer": "Réponse détaillée ici."
+    }
+  ],
+  "footer": {
+    "newsletterText": "Inscrivez-vous pour recevoir nos dernières nouvelles",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "twitter": "https://twitter.com",
+      "linkedin": "https://linkedin.com"
+    },
+    "copyright": "© 2024 Nom Entreprise. Tous droits réservés."
+  }
+}

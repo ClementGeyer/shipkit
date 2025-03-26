@@ -1,6 +1,6 @@
 import React from "react";
 import { Prociono } from "next/font/google";
-import Button from "../UI/Button";
+import Button from "@/theme/UI/Button";
 
 const prociono = Prociono({
   subsets: ["latin"],

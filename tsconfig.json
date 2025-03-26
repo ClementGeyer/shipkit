@@ -21,7 +21,11 @@
         "name": "next"
       }
     ],
-    "target": "ES2017"
+    "target": "ES2017",
+    "baseUrl": "src",
+    "paths": {
+      "@/*": ["./*"]
+    },
   },
   "include": [
     "next-env.d.ts",
@@ -31,5 +35,5 @@
   ],
   "exclude": [
     "node_modules"
-  ]
+  ],
 }

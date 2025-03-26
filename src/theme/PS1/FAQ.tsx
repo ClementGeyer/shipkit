@@ -1,4 +1,4 @@
-import FAQItem from "./Components/FAQItem";
+import FAQItem from "@/theme/PS1/components/FAQItem";
 
 const FAQ = () => {
   return (

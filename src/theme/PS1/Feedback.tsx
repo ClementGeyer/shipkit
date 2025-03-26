@@ -1,6 +1,6 @@
-import FeedbackImage from "./Components/FeedbackImage";
-import FeedbackText from "./Components/FeedbackText";
-import FeedbackVideo from "./Components/FeedbackVideo";
+import FeedbackImage from "@/theme/PS1/components/FeedbackImage";
+import FeedbackText from "@/theme/PS1/components/FeedbackText";
+import FeedbackVideo from "@/theme/PS1/components/FeedbackVideo";
 
 const Feedback = () => {
   return (

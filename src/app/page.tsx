@@ -1,4 +1,3 @@
-import { ContentProvider } from "@/context/ContentContext";
 import Features from "@/theme/PS1/Features";
 import Feedback from "@/theme/PS1/Feedback";
 import Hero from "@/theme/PS1/Hero";
@@ -8,13 +7,13 @@ import Footer from "@/theme/PS1/Footer";
 
 export default function Page() {
   return (
-    <ContentProvider>
+    <div>
       <Navbar />
       <Hero />
       <Features />
       <Feedback />
       <FAQ />
       <Footer />
-    </ContentProvider>
+    </div>
   );
 }

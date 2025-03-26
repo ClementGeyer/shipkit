@@ -1,31 +1,31 @@
 {
   "navbar": {
-    "logo": "/images/logo.png",
-    "companyName": "Nom Entreprise",
+    "logo": "",
+    "companyName": "WebQuick",
     "buttons": {
       "secondary": {
-        "name": "Bouton Secondaire",
-        "link": "/secondary-link"
+        "name": "Documentation",
+        "link": "/doc"
       },
       "primary": {
-        "name": "Bouton Primaire",
+        "name": "Get Started",
         "link": "/primary-link"
       }
     }
   },
   "hero": {
-    "hook": "Phrase principale accrocheuse",
+    "hook": "Launch a professional website quickly, with zero technical skills.",
     "buttons": {
       "secondary": {
-        "name": "Bouton Secondaire",
-        "link": "/secondary-link"
+        "name": "Try It For Free",
+        "link": "/get-started"
       },
       "primary": {
-        "name": "Bouton Primaire",
-        "link": "/primary-link"
+        "name": "Playground",
+        "link": "/playground"
       }
     },
-    "description": "Texte secondaire description",
+    "description": "Join 20.000+ users whove built their dream website.",
     "media": {
       "type": "image",
       "url": "/images/hero.jpg"
@@ -33,41 +33,149 @@
   },
   "features": [
     {
-      "name": "Feature 1",
+      "name": "Billing",
       "text": "Description de la feature 1",
       "images": ["/images/feature1-1.jpg", "/images/feature1-2.jpg"]
     },
     {
-      "name": "Feature 2",
+      "name": "Authentication",
+      "text": "Description de la feature 2",
+      "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
+    },
+    {
+      "name": "Emailing",
       "text": "Description de la feature 2",
       "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
     }
   ],
   "feedback": {
-    "clientName": "Nom du Client",
-    "text": "Avis du client sur le produit ou service",
-    "media": {
-      "type": "video",
-      "url": "/videos/feedback.mp4"
-    }
+    "texts": [
+      {
+        "name": "Lucas B.",
+        "text": "Sleek design, simple setup, and instant results. WebQuick is the best!"
+      },
+      {
+        "name": "Sophia L.",
+        "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity."
+      },
+      {
+        "name": "David M.",
+        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+      },
+      {
+        "name": "David M.",
+        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+      },
+      {
+        "name": "David M.",
+        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+      },
+      {
+        "name": "David M.",
+        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+      },
+      {
+        "name": "David M.",
+        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+      }
+    ],
+    "images": [
+      {
+        "name": "Emma T.",
+        "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
+        "media": {
+          "url": ""
+        }
+      },
+      {
+        "name": "Olivia P.",
+        "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
+        "media": {
+          "url": ""
+        }
+      },
+      {
+        "name": "Michael S.",
+        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+        "media": {
+          "url": ""
+        }
+      },
+      {
+        "name": "Michael S.",
+        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+        "media": {
+          "url": ""
+        }
+      },
+      {
+        "name": "Michael S.",
+        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+        "media": {
+          "url": ""
+        }
+      },
+      {
+        "name": "Michael S.",
+        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+        "media": {
+          "url": ""
+        }
+      }
+    ],
+    "videos": [
+      {
+        "text": "WebQuick helped me launch my business online effortlessly!",
+        "media": {
+          "url": "/videos/feedback.mp4"
+        }
+      },
+      {
+        "text": "Creating a website was never this easy!",
+        "media": {
+          "url": "/videos/feedback.mp4"
+        }
+      },
+      {
+        "text": "I built my website in only 3 days...",
+        "media": {
+          "url": "/videos/feedback.mp4"
+        }
+      },
+      {
+        "text": "I built my website in only 3 days...",
+        "media": {
+          "url": "/videos/feedback.mp4"
+        }
+      }
+    ]
   },
   "faq": [
     {
-      "question": "Première question ?",
-      "answer": "Réponse détaillée ici."
+      "question": "How do I create an account?",
+      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
     },
     {
-      "question": "Deuxième question ?",
-      "answer": "Réponse détaillée ici."
+      "question": "How do I create an account?",
+      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
+    },
+    {
+      "question": "How do I create an account?",
+      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
+    },
+    {
+      "question": "How do I create an account?",
+      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
     }
   ],
   "footer": {
-    "newsletterText": "Inscrivez-vous pour recevoir nos dernières nouvelles",
+    "newsletterText": "Stay Ahead with the Latest Updates — Subscribe Now!",
     "socialLinks": {
-      "facebook": "https://facebook.com",
+      "youtube": "https://facebook.com",
       "twitter": "https://twitter.com",
-      "linkedin": "https://linkedin.com"
+      "linkedin": "https://linkedin.com",
+      "instagram": "https://instagram.com"
     },
-    "copyright": "© 2024 Nom Entreprise. Tous droits réservés."
+    "copyright": "Copright © 2022-2025 WebQuick Inc."
   }
 }

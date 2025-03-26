@@ -1,73 +1,77 @@
+"use client";
+import { useContent } from "@/context/ContentContext";
 import FeedbackImage from "@/theme/PS1/components/FeedbackImage";
 import FeedbackText from "@/theme/PS1/components/FeedbackText";
 import FeedbackVideo from "@/theme/PS1/components/FeedbackVideo";
 
 const Feedback = () => {
+  const { feedback } = useContent();
+
   return (
     <section className="px-72 my-12 flex flex-row gap-8 justify-center">
       <div className="flex flex-col gap-8">
-        <FeedbackVideo text="WebQuick helped me launch my business online effortlessly!" />
+        <FeedbackVideo text={feedback.videos[0].text} />
         <FeedbackImage
-          name="Emma T."
-          text="Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!"
+          name={feedback.images[0].name}
+          text={feedback.images[0].text}
         />
         <FeedbackText
-          name="Lucas B."
-          text="Sleek design, simple setup, and instant results. WebQuick is the best!"
+          name={feedback.texts[0].name}
+          text={feedback.texts[0].text}
         />
         <FeedbackImage
-          name="Olivia P."
-          text="From zero to a professional-looking website in under an hour. WebQuick is amazing!"
+          name={feedback.images[1].name}
+          text={feedback.images[1].text}
         />
       </div>
       <div className="flex flex-col gap-8">
         <FeedbackText
-          name="Sophia L."
-          text="WebQuick made website creation a breeze! No coding needed, just pure simplicity."
+          name={feedback.texts[1].name}
+          text={feedback.texts[1].text}
         />
-        <FeedbackVideo text="Creating a website was never this easy!" />
+        <FeedbackVideo text={feedback.videos[1].text} />
         <FeedbackText
-          name="David M."
-          text="I never thought making a website could be this fast! WebQuick is a game changer!"
+          name={feedback.texts[2].name}
+          text={feedback.texts[2].text}
         />
-        <FeedbackVideo text="I built my website in only 3 days..." />
+        <FeedbackVideo text={feedback.videos[2].text} />
       </div>
       <div className="flex flex-col gap-8">
         <FeedbackImage
-          name="Michael S."
-          text="WebQuick saved me so much time! Had my website ready in just 30 minutes!"
+          name={feedback.images[2].name}
+          text={feedback.images[2].text}
         />
         <FeedbackText
-          name="David M."
-          text="I never thought making a website could be this fast! WebQuick is a game changer!"
+          name={feedback.texts[3].name}
+          text={feedback.texts[3].text}
         />
         <FeedbackText
-          name="David M."
-          text="I never thought making a website could be this fast! WebQuick is a game changer!"
+          name={feedback.texts[4].name}
+          text={feedback.texts[4].text}
         />
         <FeedbackText
-          name="David M."
-          text="I never thought making a website could be this fast! WebQuick is a game changer!"
+          name={feedback.texts[5].name}
+          text={feedback.texts[5].text}
         />
         <FeedbackImage
-          name="Michael S."
-          text="WebQuick saved me so much time! Had my website ready in just 30 minutes!"
+          name={feedback.images[3].name}
+          text={feedback.images[3].text}
         />
       </div>
       <div className="flex flex-col gap-8">
         <FeedbackText
-          name="David M."
-          text="I never thought making a website could be this fast! WebQuick is a game changer!"
+          name={feedback.texts[6].name}
+          text={feedback.texts[6].text}
         />
         <FeedbackImage
-          name="Michael S."
-          text="WebQuick saved me so much time! Had my website ready in just 30 minutes!"
+          name={feedback.images[4].name}
+          text={feedback.images[4].text}
         />
         <FeedbackImage
-          name="Michael S."
-          text="WebQuick saved me so much time! Had my website ready in just 30 minutes!"
+          name={feedback.images[5].name}
+          text={feedback.images[5].text}
         />
-        <FeedbackVideo text="I built my website in only 3 days..." />
+        <FeedbackVideo text={feedback.videos[3].text} />
       </div>
     </section>
   );

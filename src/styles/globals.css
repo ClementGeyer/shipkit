@@ -20,7 +20,7 @@ main {
   color: rgb(var(--foreground-rgb));
   background-attachment: fixed;
   background-size: cover;
-  background-image: url('/theme/PS1/medias/colorkit.png');
+  background-image: url('/colorkit.png');
 }
 
 @layer utilities {

@@ -66,7 +66,7 @@ const Feedback = () => {
 
   return (
     <section className="px-72 my-12">
-      <p className="text-xl text-primary">Wall of love</p>
+      {/* <p className="text-xl text-primary">Wall of love</p> */}
       <div className="flex flex-row gap-8 justify-center items-center">
         {columns.map((column, index) => (
           <div key={index} className="flex flex-col gap-8">

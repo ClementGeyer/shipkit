@@ -26,10 +26,15 @@ const Feedback = () => {
     return 0;
   };
 
-  const splitIntoColumns = (shuffledArray, maxColumns = 4, maxColumnWidth = 1120, maxGap = 150) => {
+  const splitIntoColumns = (
+    shuffledArray,
+    maxColumns = 4,
+    maxColumnWidth = 1120,
+    maxGap = 150
+  ) => {
     const columns = Array.from({ length: maxColumns }, () => []);
     const columnWidths = Array.from({ length: maxColumns }, () => 0);
-    
+
     let currentColumnIndex = 0;
 
     shuffledArray.forEach((item) => {
@@ -60,42 +65,45 @@ const Feedback = () => {
   const columns = splitIntoColumns(shuffledFeedbacks);
 
   return (
-    <section className="px-72 my-12 flex flex-row gap-8 justify-center items-center">
-      {columns.map((column, index) => (
-        <div key={index} className="flex flex-col gap-8">
-          {column.map((item, idx) => {
-            if (item.type === "text") {
-              return (
-                <FeedbackText
-                  key={idx}
-                  name={item.name}
-                  text={item.text}
-                  pfp_image={item.media.pfp}
-                />
-              );
-            } else if (item.type === "image") {
-              return (
-                <FeedbackImage
-                  key={idx}
-                  name={item.name}
-                  text={item.text}
-                  image_url={item.media.url}
-                  pfp_image={item.media.pfp}
-                />
-              );
-            } else if (item.type === "video") {
-              return (
-                <FeedbackVideo
-                  key={idx}
-                  text={item.text}
-                  video_url={item.media.url}
-                />
-              );
-            }
-            return null;
-          })}
-        </div>
-      ))}
+    <section className="px-72 my-12">
+      <p className="text-xl text-primary">Wall of love</p>
+      <div className="flex flex-row gap-8 justify-center items-center">
+        {columns.map((column, index) => (
+          <div key={index} className="flex flex-col gap-8">
+            {column.map((item, idx) => {
+              if (item.type === "text") {
+                return (
+                  <FeedbackText
+                    key={idx}
+                    name={item.name}
+                    text={item.text}
+                    pfp_image={item.media.pfp}
+                  />
+                );
+              } else if (item.type === "image") {
+                return (
+                  <FeedbackImage
+                    key={idx}
+                    name={item.name}
+                    text={item.text}
+                    image_url={item.media.url}
+                    pfp_image={item.media.pfp}
+                  />
+                );
+              } else if (item.type === "video") {
+                return (
+                  <FeedbackVideo
+                    key={idx}
+                    text={item.text}
+                    video_url={item.media.url}
+                  />
+                );
+              }
+              return null;
+            })}
+          </div>
+        ))}
+      </div>
     </section>
   );
 };

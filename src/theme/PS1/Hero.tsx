@@ -1,7 +1,7 @@
 "use client";
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import Button from "@/theme/UI/Button";
+import ButtonLink from "@/theme/UI/ButtonLink";
 
 const Hero = () => {
   const { hero } = useContent();
@@ -16,12 +16,12 @@ const Hero = () => {
         </span>
       </h1>
       <div className="my-20 grid grid-flow-col gap-2">
-        <Button
+        <ButtonLink
           label={hero.buttons.secondary.name}
           href={hero.buttons.secondary.link}
           style="outline"
         />
-        <Button
+        <ButtonLink
           label={hero.buttons.primary.name}
           href={hero.buttons.primary.link}
           style="primary"

@@ -1,28 +1,25 @@
-import Link from "next/link";
-
 interface ButtonProps {
     label: string;
-    href: string;
+    onClick?: () => void;
     style: string;
+    invert?: boolean;
 }
 
-const Button = ({ label, href, style }: ButtonProps) => {
-
+const Button = ({ label, onClick, style, invert = false }: ButtonProps) => {
     const buttonStyle = () => {
-        if(style === "primary") {
-            return 'bg-primary text-default hover:bg-primary hover:text-default/80'
-        } else if(style === "outline") {
-            return 'border-primary hover:border-primary'
-        } else {
-            return ''
-        }
-    }
+        const primary = invert ? 'bg-default text-primary hover:bg-default/90' : 'bg-primary text-default hover:bg-primary/90';
+        const outline = invert ? 'bg-primary text-white hover:bg-white hover:text-primary' : 'border-primary text-primary hover:border-primary hover:bg-primary/90 hover:text-white';
+
+        if (style === "primary") return primary;
+        if (style === "outline") return outline;
+        return '';
+    };
 
     return (
-        <Link href={href} className={`btn bg-default min-w-32 max-w-32 min-h-10 max-h-10 ${buttonStyle()}`}>
+        <button onClick={onClick} className={`btn rounded-md min-w-48 max-w-48 min-h-18 max-h-18 ${buttonStyle()}`}>
             {label}
-        </Link>
+        </button>
     );
-}
+};
 
 export default Button;

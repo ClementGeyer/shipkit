@@ -34,18 +34,18 @@
   "features": [
     {
       "name": "Billing",
-      "text": "Description de la feature 1",
-      "images": ["/images/feature1-1.jpg", "/images/feature1-2.jpg"]
+      "text": "This feature allows users to pay securely via Stripe. When a payment is initiated, the system generates a secure link to complete the transaction. Once the payment is confirmed, the user receives a confirmation, and access to the service or product is automatically granted. Simple, fast, and secure!",
+      "image": "/placeholder_features.svg"
     },
     {
       "name": "Authentication",
       "text": "Description de la feature 2",
-      "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
+      "image": "/placeholder_features.svg"
     },
     {
       "name": "Emailing",
       "text": "Description de la feature 2",
-      "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
+      "image": "/placeholder_features.svg"
     }
   ],
   "feedbacks": [

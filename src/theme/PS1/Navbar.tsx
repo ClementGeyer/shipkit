@@ -2,7 +2,7 @@
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import { Prociono } from "next/font/google";
-import Button from "@/theme/UI/Button";
+import ButtonLink from "@/theme/UI/ButtonLink";
 
 const prociono = Prociono({
   subsets: ["latin"],
@@ -24,7 +24,7 @@ const Navbar = () => {
         >
           {navbar.buttons.secondary.name}
         </a>
-        <Button label={navbar.buttons.primary.name} href={navbar.buttons.primary.link} style="primary" />
+        <ButtonLink label={navbar.buttons.primary.name} href={navbar.buttons.primary.link} style="primary" />
       </div>
     </section>
   );

@@ -2,7 +2,6 @@ import React from 'react';
 import Button from '../UI/Button';
 import ProducthuntEmbed from '../UI/ProducthuntEmbed';
 
-{/* TODO: Hero styling */}
 const Hero = () => {
   return (
     <section className='p-20 text-center flex flex-col items-center'>

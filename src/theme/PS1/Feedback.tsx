@@ -5,92 +5,97 @@ import FeedbackText from "@/theme/PS1/components/FeedbackText";
 import FeedbackVideo from "@/theme/PS1/components/FeedbackVideo";
 
 const Feedback = () => {
-  const { feedback } = useContent();
+  const { feedbacks } = useContent();
+
+  const shuffleArray = (array) => {
+    for (let i = array.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+  };
+
+  const getItemWidth = (item) => {
+    if (item.type === "text") {
+      return 160;
+    } else if (item.type === "image") {
+      return 256;
+    } else if (item.type === "video") {
+      return 320;
+    }
+    return 0;
+  };
+
+  const splitIntoColumns = (shuffledArray, maxColumns = 4, maxColumnWidth = 1120, maxGap = 150) => {
+    const columns = Array.from({ length: maxColumns }, () => []);
+    const columnWidths = Array.from({ length: maxColumns }, () => 0);
+    
+    let currentColumnIndex = 0;
+
+    shuffledArray.forEach((item) => {
+      const itemWidth = getItemWidth(item);
+      let smallestColumnIndex = columnWidths.indexOf(Math.min(...columnWidths));
+
+      if (columnWidths[smallestColumnIndex] + itemWidth <= maxColumnWidth) {
+        columns[smallestColumnIndex].push(item);
+        columnWidths[smallestColumnIndex] += itemWidth;
+      } else {
+        let columnDiff = Math.max(...columnWidths) - Math.min(...columnWidths);
+
+        if (columnDiff > maxGap) {
+          currentColumnIndex = columnWidths.indexOf(Math.min(...columnWidths));
+        } else {
+          currentColumnIndex = smallestColumnIndex;
+        }
+
+        columns[currentColumnIndex].push(item);
+        columnWidths[currentColumnIndex] += itemWidth;
+      }
+    });
+
+    return columns.filter((col) => col.length > 0);
+  };
+
+  const shuffledFeedbacks = shuffleArray(feedbacks);
+  const columns = splitIntoColumns(shuffledFeedbacks);
 
   return (
-    <section className="px-72 my-12 flex flex-row gap-8 justify-center">
-      <div className="flex flex-col gap-8">
-        <FeedbackVideo
-          text={feedback.videos[0].text}
-          video_url={feedback.videos[0].media.url}
-        />
-        <FeedbackImage
-          name={feedback.images[0].name}
-          text={feedback.images[0].text}
-          image_url={feedback.images[0].media.url}
-        />
-        <FeedbackText
-          name={feedback.texts[0].name}
-          text={feedback.texts[0].text}
-        />
-        <FeedbackImage
-          name={feedback.images[1].name}
-          text={feedback.images[1].text}
-          image_url={feedback.images[1].media.url}
-        />
-      </div>
-      <div className="flex flex-col gap-8">
-        <FeedbackText
-          name={feedback.texts[1].name}
-          text={feedback.texts[1].text}
-        />
-        <FeedbackVideo
-          text={feedback.videos[1].text}
-          video_url={feedback.videos[1].media.url}
-        />
-        <FeedbackText
-          name={feedback.texts[2].name}
-          text={feedback.texts[2].text}
-        />
-        <FeedbackVideo
-          text={feedback.videos[2].text}
-          video_url={feedback.videos[2].media.url}
-        />
-      </div>
-      <div className="flex flex-col gap-8">
-        <FeedbackImage
-          name={feedback.images[2].name}
-          text={feedback.images[2].text}
-          image_url={feedback.images[2].media.url}
-        />
-        <FeedbackText
-          name={feedback.texts[3].name}
-          text={feedback.texts[3].text}
-        />
-        <FeedbackText
-          name={feedback.texts[4].name}
-          text={feedback.texts[4].text}
-        />
-        <FeedbackText
-          name={feedback.texts[5].name}
-          text={feedback.texts[5].text}
-        />
-        <FeedbackImage
-          name={feedback.images[3].name}
-          text={feedback.images[3].text}
-          image_url={feedback.images[3].media.url}
-        />
-      </div>
-      <div className="flex flex-col gap-8">
-        <FeedbackText
-          name={feedback.texts[6].name}
-          text={feedback.texts[6].text}
-        />
-        <FeedbackImage
-          name={feedback.images[4].name}
-          text={feedback.images[4].text}
-          image_url={feedback.images[4].media.url}
-        />
-        <FeedbackImage
-          name={feedback.images[5].name}
-          text={feedback.images[5].text}
-          image_url={feedback.images[5].media.url}
-        />
-        <FeedbackVideo
-          text={feedback.videos[3].text}
-          video_url={feedback.videos[3].media.url}
-        />
-      </div>
+    <section className="px-72 my-12 flex flex-row gap-8 justify-center items-center">
+      {columns.map((column, index) => (
+        <div key={index} className="flex flex-col gap-8">
+          {column.map((item, idx) => {
+            if (item.type === "text") {
+              return (
+                <FeedbackText
+                  key={idx}
+                  name={item.name}
+                  text={item.text}
+                  pfp_image={item.media.pfp}
+                />
+              );
+            } else if (item.type === "image") {
+              return (
+                <FeedbackImage
+                  key={idx}
+                  name={item.name}
+                  text={item.text}
+                  image_url={item.media.url}
+                  pfp_image={item.media.pfp}
+                />
+              );
+            } else if (item.type === "video") {
+              return (
+                <FeedbackVideo
+                  key={idx}
+                  text={item.text}
+                  video_url={item.media.url}
+                />
+              );
+            }
+            return null;
+          })}
+        </div>
+      ))}
     </section>
   );
 };

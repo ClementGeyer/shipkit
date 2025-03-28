@@ -48,108 +48,146 @@
       "images": ["/images/feature2-1.jpg", "/images/feature2-2.jpg"]
     }
   ],
-  "feedback": {
-    "texts": [
-      {
-        "name": "Lucas B.",
-        "text": "Sleek design, simple setup, and instant results. WebQuick is the best!"
-      },
-      {
-        "name": "Sophia L.",
-        "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity."
-      },
-      {
-        "name": "David M.",
-        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
-      },
-      {
-        "name": "David M.",
-        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
-      },
-      {
-        "name": "David M.",
-        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
-      },
-      {
-        "name": "David M.",
-        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
-      },
-      {
-        "name": "David M.",
-        "text": "I never thought making a website could be this fast! WebQuick is a game changer!"
+  "feedbacks": [
+    {
+      "type": "text",
+      "name": "Lucas B.",
+      "text": "Sleek design, simple setup, and instant results. WebQuick is the best!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=6519541"
       }
-    ],
-    "images": [
-      {
-        "name": "Emma T.",
-        "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
-      },
-      {
-        "name": "Olivia P.",
-        "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
-      },
-      {
-        "name": "Michael S.",
-        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
-      },
-      {
-        "name": "Michael S.",
-        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
-      },
-      {
-        "name": "Michael S.",
-        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
-      },
-      {
-        "name": "Michael S.",
-        "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-        "media": {
-          "url": "/placeholder_feedback.png"
-        }
+    },
+    {
+      "type": "text",
+      "name": "Sophia L.",
+      "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity.",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=98498415"
       }
-    ],
-    "videos": [
-      {
-        "text": "WebQuick helped me launch my business online effortlessly!",
-        "media": {
-          "url": "/placeholder_feedback.mp4"
-        }
-      },
-      {
-        "text": "Creating a website was never this easy!",
-        "media": {
-          "url": "/placeholder_feedback.mp4"
-        }
-      },
-      {
-        "text": "I built my website in only 3 days...",
-        "media": {
-          "url": "/placeholder_feedback.mp4"
-        }
-      },
-      {
-        "text": "I built my website in only 3 days...",
-        "media": {
-          "url": "/placeholder_feedback.mp4"
-        }
+    },
+    {
+      "type": "text",
+      "name": "David M.",
+      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=879646m"
       }
-    ]
-  },
+    },
+    {
+      "type": "text",
+      "name": "David M.",
+      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=41954"
+      }
+    },
+    {
+      "type": "text",
+      "name": "David M.",
+      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=564196846"
+      }
+    },
+    {
+      "type": "text",
+      "name": "David M.",
+      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=494962"
+      }
+    },
+    {
+      "type": "text",
+      "name": "David M.",
+      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
+      "media": {
+        "pfp": "https://i.pravatar.cc/150?u=59491295"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Emma T.",
+      "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=757637867"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Olivia P.",
+      "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=5449465165"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Michael S.",
+      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=54654641"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Michael S.",
+      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=1549545"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Michael S.",
+      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=65419849"
+      }
+    },
+    {
+      "type": "image",
+      "name": "Michael S.",
+      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
+      "media": {
+        "url": "/placeholder_feedback.png",
+        "pfp": "https://i.pravatar.cc/150?u=16598419"
+      }
+    },
+    {
+      "type": "video",
+      "text": "WebQuick helped me launch my business online effortlessly!",
+      "media": {
+        "url": "/placeholder_feedback.mp4"
+      }
+    },
+    {
+      "type": "video",
+      "text": "Creating a website was never this easy!",
+      "media": {
+        "url": "/placeholder_feedback.mp4"
+      }
+    },
+    {
+      "type": "video",
+      "text": "I built my website in only 3 days...",
+      "media": {
+        "url": "/placeholder_feedback.mp4"
+      }
+    },
+    {
+      "type": "video",
+      "text": "I built my website in only 3 days...",
+      "media": {
+        "url": "/placeholder_feedback.mp4"
+      }
+    }
+  ],
   "faq": [
     {
       "question": "How do I create an account?",

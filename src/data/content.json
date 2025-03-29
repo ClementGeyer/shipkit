@@ -34,18 +34,63 @@
   "features": [
     {
       "name": "Billing",
-      "text": "This feature allows users to pay securely via Stripe. When a payment is initiated, the system generates a secure link to complete the transaction. Once the payment is confirmed, the user receives a confirmation, and access to the service or product is automatically granted. Simple, fast, and secure!",
-      "image": "/placeholder_features.svg"
+      "items": [
+        {
+          "name": "Stripe",
+          "image": "/placeholder_features.svg",
+          "text": "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers."
+        },
+        {
+          "name": "Explanation",
+          "image": "/placeholder_features.svg",
+          "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated, allowing them to complete the process safely. Once confirmed, access to the purchased service or product is granted immediately."
+        },
+        {
+          "name": "Why Choose Stripe?",
+          "image": "/placeholder_features.svg",
+          "text": "Stripe offers robust security, seamless integration, and support for multiple currencies. With instant payouts, fraud protection, and a user-friendly interface, it's the preferred choice for businesses of all sizes looking for a reliable payment solution."
+        }
+      ]
     },
     {
       "name": "Authentication",
-      "text": "Description de la feature 2",
-      "image": "/placeholder_features.svg"
+      "items": [
+        {
+          "name": "OAuth & Social Login",
+          "image": "/placeholder_features.svg",
+          "text": "Allow users to sign in seamlessly using their Google, Facebook, or GitHub accounts. OAuth authentication enhances security while reducing friction for users."
+        },
+        {
+          "name": "Email & Password",
+          "image": "/placeholder_features.svg",
+          "text": "A classic authentication method where users sign up with an email and password. Includes features like password reset and email verification for security."
+        },
+        {
+          "name": "Two-Factor Authentication (2FA)",
+          "image": "/placeholder_features.svg",
+          "text": "Enhance security with an extra layer of protection. Users receive a one-time code via email or SMS before accessing their account."
+        }
+      ]
     },
     {
       "name": "Emailing",
-      "text": "Description de la feature 2",
-      "image": "/placeholder_features.svg"
+      "items": [
+        {
+          "name": "Transactional Emails",
+          "image": "/placeholder_features.svg",
+          "text": "Send automated emails for confirmations, password resets, and important notifications. Integrated with providers like SendGrid or Mailgun."
+        },
+        {
+          "name": "Marketing Campaigns",
+          "image": "/placeholder_features.svg",
+          "text": "Create and send targeted email campaigns to engage users. Track open rates and optimize email performance."
+        },
+        {
+          "name": "Email Templates",
+          "image": "/placeholder_features.svg",
+          "text": "Use pre-designed or custom email templates to maintain brand consistency across all communications."
+        }
+      ]
     }
   ],
   "feedbacks": [

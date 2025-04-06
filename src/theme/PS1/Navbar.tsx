@@ -13,7 +13,7 @@ const Navbar = () => {
   const { navbar } = useContent();
 
   return (
-    <section className="text-center flex flex-row justify-between items-center py-2 px-12">
+    <section className="md:px-12 px-2 py-2 text-center flex flex-row justify-between items-center">
       <div className={prociono.className}>
         <h1 className="text-black text-2xl">{navbar.companyName}</h1>
       </div>

@@ -6,7 +6,7 @@ const Footer = () => {
   const { footer } = useContent();
 
   return (
-    <section className="px-48 text-black mt-12">
+    <section className="xl:px-72 lg:px-42 md:px-20 px-6 text-black">
       <div className="flex flex-row justify-between my-4">
         <div className="flex flex-col w-64 justify-center">
           <p className="text-lg mb-4">

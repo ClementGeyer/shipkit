@@ -7,7 +7,7 @@ import Footer from "@/theme/PS1/Footer";
 
 export default function Page() {
   return (
-    <div>
+    <div className="text-[0.65rem] md:text-base">
       <Navbar />
       <Hero />
       <Features />

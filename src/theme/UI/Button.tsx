@@ -16,7 +16,7 @@ const Button = ({ label, onClick, style, invert = false }: ButtonProps) => {
     };
 
     return (
-        <button onClick={onClick} className={`btn rounded-md min-w-48 max-w-48 min-h-18 max-h-18 ${buttonStyle()}`}>
+        <button onClick={onClick} className={`btn rounded-md md:min-w-48 md:max-w-48 md:min-h-12 md:max-h-12 min-w-28 max-w-28 min-h-8 max-h-8 text-[0.65rem] md:text-base ${buttonStyle()}`}>
             {label}
         </button>
     );

@@ -65,7 +65,7 @@ const Feedback = () => {
   const columns = splitIntoColumns(shuffledFeedbacks);
 
   return (
-    <section className="px-72 my-12">
+    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
       {/* <p className="text-xl text-primary">Wall of love</p> */ }
       <div className="flex flex-row gap-8 justify-center items-center">
         {columns.map((column, index) => (

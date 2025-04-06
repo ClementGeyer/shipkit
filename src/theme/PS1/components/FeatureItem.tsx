@@ -40,8 +40,8 @@ const FeatureItem = ({ feature, handleItemChange, selectedItem }: FeatureItemPro
                 <Image
                     src={feature.item.image}
                     alt={feature.item.name}
-                    width={1200}
-                    height={1200}
+                    width={600}
+                    height={600}
                 />
             </div>
         </div>

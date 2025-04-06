@@ -6,7 +6,7 @@ const FAQ = () => {
   const { faq } = useContent();
 
   return (
-    <section className="px-72 flex flex-col items-center gap-4">
+    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12 flex flex-col items-center gap-4">
       <FAQItem
         question={faq[0].question}
         answer={faq[0].answer}

@@ -29,8 +29,8 @@ const Features = () => {
     };
 
     return (
-        <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12 text-black text-center flex flex-col items-center">
-            <div className="flex w-[80%] items-left gap-16 mb-12">
+        <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-4 md:my-12 text-black text-center flex flex-col items-center">
+            <div className="flex w-[80%] items-left gap-16 mb-4 md:mb-12">
                 {features.map((feature, index) => (
                     <span
                         key={index}

@@ -19,8 +19,8 @@ interface FeatureItemProps {
 
 const FeatureItem = ({ feature, handleItemChange, selectedItem }: FeatureItemProps) => {
     return (
-        <div className="flex justify-around h-[60vh] w-full bg-primary rounded-lg py-24">
-            <div className="flex flex-1 flex-col w-full items-center gap-4">
+        <div className="flex flex-col md:flex-row justify-around h-[60vh] w-full bg-primary rounded-lg xl:py-24 p-6 gap-4">
+            <div className="flex flex-1 flex-row md:flex-col w-full items-center gap-4">
                 {feature.items.map((item, idx) => (
                     <Button 
                         key={idx} 

@@ -11,7 +11,7 @@ const FeedbackVideo = ({ text, video_url }) => {
 
   return (
     <div 
-      className="relative md:w-48 md:h-80 w-16 h-24 bg-primary rounded-sm md:rounded-lg overflow-hidden" 
+      className="relative w-16 h-24 md:w-36 md:h-60 lg:w-48 lg:h-80 bg-primary rounded-sm md:rounded-lg overflow-hidden" 
       onClick={togglePlay}
     >
       <div className="absolute top-[-25px] right-[-5px] bottom-[-50px] left-[0px]">
@@ -30,7 +30,7 @@ const FeedbackVideo = ({ text, video_url }) => {
 
       <div className="absolute inset-0 bg-black bg-opacity-30"></div>
 
-      <div className="relative p-1 md:p-4 flex flex-col gap-1 md:gap-4 h-full justify-end text-white">
+      <div className="relative p-1 md:p-4 flex flex-col gap-1 md:gap-2 lg:gap-4 h-full justify-end text-white">
         {!isPlaying && (
           <div className="absolute inset-0 flex items-center justify-center bg-black bg-opacity-0">
             <button className="text-white text-md md:text-4xl rounded-full w-16 h-16">
@@ -40,7 +40,7 @@ const FeedbackVideo = ({ text, video_url }) => {
         )}
 
         <hr className="w-[60%] border-white" />
-        <p className="text-[0.3rem] md:text-[0.75rem]">{text}</p>
+        <p className="text-[0.3rem] md:text-[0.5rem] md:leading-normal lg:text-[0.75rem]">{text}</p>
       </div>
     </div>
   );

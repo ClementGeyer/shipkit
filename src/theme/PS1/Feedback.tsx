@@ -67,9 +67,9 @@ const Feedback = () => {
   return (
     <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
       {/* <p className="text-xl text-primary">Wall of love</p> */ }
-      <div className="flex flex-row gap-8 justify-center items-center">
+      <div className="flex flex-row gap-4 md:gap-8 justify-center items-center">
         {columns.map((column, index) => (
-          <div key={index} className="flex flex-col gap-8">
+          <div key={index} className="flex flex-col gap-4 md:gap-8">
             {column.map((item, idx) => {
               if (item.type === "text") {
                 return (

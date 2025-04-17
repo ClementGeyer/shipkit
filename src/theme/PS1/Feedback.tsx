@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
 import FeedbackImage from "@/theme/PS1/components/FeedbackImage";
 import FeedbackText from "@/theme/PS1/components/FeedbackText";
+import Testimonial from "./Testimonial";
 
 const Feedback = () => {
   const { feedbacks } = useContent();
@@ -45,6 +46,21 @@ const Feedback = () => {
             );
           }
           return null;
+        })}
+      </div>
+
+      <div className="flex flex-row overflow-scroll gap-4 md:gap-6 lg:gap-8">
+        {shuffledFeedbacks.map((item, idx) => {
+          if (item.type === "text") {
+            return (
+              <Testimonial
+                key={idx}
+                name={item.name}
+                text={item.text}
+                pfp_image={item.media.pfp}
+              />
+            )
+          }
         })}
       </div>
     </section>

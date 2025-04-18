@@ -2,7 +2,7 @@
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import { Prociono } from "next/font/google";
-import ButtonLink from "@/theme/UI/ButtonLink";
+import ButtonLink from "@/components/ButtonLink";
 
 const prociono = Prociono({
   subsets: ["latin"],

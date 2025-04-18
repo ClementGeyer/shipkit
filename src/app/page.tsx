@@ -1,9 +1,9 @@
-import Features from "@/theme/PS1/Features";
-import Feedback from "@/theme/PS1/Feedback";
-import Hero from "@/theme/PS1/Hero";
-import Navbar from "@/theme/PS1/Navbar";
-import FAQ from "@/theme/PS1/FAQ";
-import Footer from "@/theme/PS1/Footer";
+import Features from "@/components/Features";
+import Feedback from "@/components/Feedback";
+import Hero from "@/components/Hero";
+import Navbar from "@/components/Navbar";
+import FAQ from "@/components/FAQ";
+import Footer from "@/components/Footer";
 
 export default function Page() {
   return (

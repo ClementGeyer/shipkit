@@ -1,7 +1,7 @@
 "use client";
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/theme/UI/ButtonLink";
+import ButtonLink from "@/components/ButtonLink";
 
 const Hero = () => {
   const { hero } = useContent();

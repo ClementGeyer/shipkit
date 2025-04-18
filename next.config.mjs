@@ -5,7 +5,12 @@ const nextConfig = {
     return config;
   },
   images: {
-    domains: ['i.pravatar.cc'], // Add external domain for images
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'i.pravatar.cc',
+      },
+    ],
   },
 };
 

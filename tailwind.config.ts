@@ -12,6 +12,7 @@ const config: Config = {
         primary: "#101B4B",
         secondary: "#F20EC1",
         secondarydark: "#FF8CF0",
+        background: "#FDF7FD",
         default: "#FFFFFF"
       },
       keyframes: {

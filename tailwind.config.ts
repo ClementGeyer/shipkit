@@ -14,6 +14,15 @@ const config: Config = {
         secondarydark: "#FF8CF0",
         default: "#FFFFFF"
       },
+      keyframes: {
+        scroll: {
+          '0%': { transform: 'translateX(0%)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
+      },
+      animation: {
+        scroll: 'scroll 90s linear infinite',
+      },
     },
   },
   plugins: [

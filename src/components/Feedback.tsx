@@ -83,7 +83,7 @@ const Feedback = () => {
 
   return (
     <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
-      {/* <p className="text-xl text-primary">Wall of love</p> */ }
+      {/* <p className="text-xl text-primary">Wall of love</p> */}
       <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6 lg:gap-8">
         {shuffledFeedbacks.map((item, idx) => {
           if (item.type === "text") {
@@ -95,8 +95,7 @@ const Feedback = () => {
                 pfp_image={item.media.pfp}
               />
             );
-          }
-          else if (item.type === "image") {
+          } else if (item.type === "image") {
             return (
               <FeedbackImage
                 key={idx}
@@ -111,19 +110,22 @@ const Feedback = () => {
         })}
       </div>
 
-      <div className="flex flex-row overflow-scroll gap-4 md:gap-6 lg:gap-8">
-        {shuffledFeedbacks.map((item, idx) => {
-          if (item.type === "text") {
-            return (
-              <Testimonial
-                key={idx}
-                name={item.name}
-                text={item.text}
-                pfp_image={item.media.pfp}
-              />
-            )
-          }
-        })}
+      <div className="overflow-hidden">
+        <div className="flex gap-2 md:gap-4 lg:gap-6 animate-scroll w-max">
+          {shuffledFeedbacks.concat(shuffledFeedbacks).map((item, idx) => {
+            if (item.type === "text") {
+              return (
+                <Testimonial
+                  key={idx}
+                  name={item.name}
+                  text={item.text}
+                  pfp_image={item.media.pfp}
+                  description={item.description}
+                />
+              );
+            }
+          })}
+        </div>
       </div>
     </section>
   );

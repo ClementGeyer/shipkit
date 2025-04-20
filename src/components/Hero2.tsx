@@ -7,13 +7,13 @@ const Hero2 = () => {
   const { hero } = useContent();
 
   return (
-    <section className="xl:px-48 lg:px-24 md:px-18 px-6 my-12 flex flex-col items-start">
+    <section className="xl:px-36 lg:px-24 md:px-18 px-6 my-12 flex flex-col items-start">
       <h1 className="flex justify-between w-[55%] text-black relative text-[1.15rem] md:text-[1.5rem] lg:text-[2rem] xl:text-[2.5rem] leading-tight">
         {hero.hook}
       </h1>
 
-      <div className="w-full flex justify-around items-center">
-        <div className="flex flex-col mt-20">
+      <div className="w-full flex justify-between items-center">
+        <div className="flex flex-col mt-20 ml-28">
           <p className="text-black">{hero.description}</p>
           <div className="flex gap-8">
             <ButtonLink
@@ -29,7 +29,7 @@ const Hero2 = () => {
           </div>
         </div>
 
-        <div className="w-[40%]">
+        <div className="w-[50%]">
           <video
             autoPlay
             loop

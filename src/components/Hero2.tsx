@@ -1,0 +1,47 @@
+"use client";
+import { useContent } from "@/context/ContentContext";
+import React from "react";
+import ButtonLink from "@/components/ButtonLink";
+
+const Hero2 = () => {
+  const { hero } = useContent();
+
+  return (
+    <section className="xl:px-48 lg:px-24 md:px-18 px-6 my-12 flex flex-col items-start">
+      <h1 className="flex justify-between w-[55%] text-black relative text-[1.15rem] md:text-[1.5rem] lg:text-[2rem] xl:text-[2.5rem] leading-tight">
+        {hero.hook}
+      </h1>
+
+      <div className="w-full flex justify-around items-center">
+        <div className="flex flex-col mt-20">
+          <p className="text-black">{hero.description}</p>
+          <div className="flex gap-8">
+            <ButtonLink
+              label={hero.buttons.secondary.name}
+              href={hero.buttons.secondary.link}
+              style="outline"
+            />
+            <ButtonLink
+              label={hero.buttons.primary.name}
+              href={hero.buttons.primary.link}
+              style="primary"
+            />
+          </div>
+        </div>
+
+        <div className="w-[40%]">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="w-full h-auto rounded-lg"
+            src="/placeholder_hero.mp4"
+          />
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero2;

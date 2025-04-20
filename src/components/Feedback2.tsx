@@ -1,0 +1,42 @@
+"use client";
+import { useState, useEffect } from "react";
+import { useContent } from "@/context/ContentContext";
+import { Testimonial } from "./FeedbackElements";
+
+const Feedback2 = () => {
+  const { feedbacks } = useContent();
+
+  const [shuffledFeedbacks, setShuffledFeedbacks] = useState(feedbacks);
+
+  useEffect(() => {
+    const array = [...feedbacks];
+    for (let i = array.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [array[i], array[j]] = [array[j], array[i]];
+    }
+    setShuffledFeedbacks(array);
+  }, [feedbacks]);
+
+  return (
+    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
+      <div className="relative w-full overflow-hidden group">
+        <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-gradient-to-r from-background to-transparent" />
+        <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-gradient-to-l from-background to-transparent" />
+
+        <div className="flex gap-4 md:gap-6 lg:gap-8 animate-scroll w-max group-hover:[animation-play-state:paused]">
+          {shuffledFeedbacks.map((item, idx) => (
+            <Testimonial
+              key={idx}
+              name={item.name}
+              text={item.text}
+              pfp_image={item.media.pfp}
+              description={item.description}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Feedback2;

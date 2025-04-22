@@ -16,7 +16,7 @@ const Hero = () => {
           {hero.hook.split(/(?<=,)/)[1]}
         </span>
       </h1>
-      <div className="md:my-20 my-6 grid grid-flow-col gap-2">
+      <div className="md:my-spacing_md my-spacing_xs grid grid-flow-col gap-gap_md">
         <ButtonLink
           label={hero.buttons.secondary.name}
           href={hero.buttons.secondary.link}

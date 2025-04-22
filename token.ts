@@ -1,23 +1,13 @@
 export const spacing = {
-  modulePadding: {
-    sm: "3rem",
-    md: "6rem",
-    lg: "8rem",
-    xl: "10rem",
-  },
-  moduleMargin: {
-    sm: "1rem",
-    md: "3rem",
-  },
-  gap: {
-    sm: "0.5rem",
-    md: "1rem",
-    lg: "1.5rem",
-    xl: "2rem",
-  },
-  margin: {
-    inline: "1.5rem",
-  },
+  xs: "1rem",
+  sm: "3rem",
+  md: "6rem",
+  lg: "8rem",
+  xl: "10rem",
+  gap_xs: "0.25rem",
+  gap_sm: "0.5rem",
+  gap_md: "1rem",
+  gap_lg: "2rem",
 };
 
 export const fontSize: Record<string, [string, string]> = {

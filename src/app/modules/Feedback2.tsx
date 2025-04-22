@@ -24,7 +24,7 @@ const Feedback2 = () => {
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-gradient-to-r from-background to-transparent" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-gradient-to-l from-background to-transparent" />
 
-        <div className="flex gap-4 md:gap-6 lg:gap-8 animate-scroll w-max group-hover:[animation-play-state:paused]">
+        <div className="flex gap-gap_md lg:gap-gap_lg animate-scroll w-max group-hover:[animation-play-state:paused]">
           {shuffledFeedbacks.map((item, idx) => (
             <Testimonial
               key={idx}

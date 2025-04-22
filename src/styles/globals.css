@@ -29,10 +29,10 @@ main {
   }
 
   .section-padding {
-    @apply px-modulep_sm md:px-modulep_md lg:px-modulep_lg xl:px-modulep_xl;
+    @apply px-spacing_sm md:px-spacing_md lg:px-spacing_lg xl:px-spacing_xl;
   }
 
   .section-margin {
-    @apply my-modulem_md;
+    @apply my-spacing_sm;
   }
 }

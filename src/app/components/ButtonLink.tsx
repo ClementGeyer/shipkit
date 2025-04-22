@@ -18,7 +18,7 @@ const ButtonLink = ({ label, href, style, invert = false }: ButtonLinkProps) => 
     };
 
     return (
-        <Link href={href} className={`btn rounded-md md:min-w-48 md:max-w-48 md:min-h-12 md:max-h-12 min-w-28 max-w-28 min-h-8 max-h-8 text-[0.65rem] md:text-base ${buttonStyle()}`}>
+        <Link href={href} className={`btn rounded-md md:min-w-48 md:max-w-48 md:min-h-12 md:max-h-12 min-w-28 max-w-28 min-h-8 max-h-8 text-small md:text-body ${buttonStyle()}`}>
             {label}
         </Link>
     );

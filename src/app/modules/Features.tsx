@@ -28,8 +28,8 @@ interface FeatureItemProps {
   
 const FeatureItem = ({ feature, handleItemChange, selectedItem }: FeatureItemProps) => {
     return (
-        <div className="flex flex-col md:flex-row justify-around h-[60vh] w-full bg-primary rounded-lg xl:py-24 p-6 gap-4">
-            <div className="flex flex-1 flex-row md:flex-col w-full items-center gap-4">
+        <div className="flex flex-col md:flex-row justify-around h-[60vh] bg-primary rounded-lg mx-spacing_lg py-spacing_md gap-gap_md">
+            <div className="flex flex-1 flex-row md:flex-col w-full items-center gap-gap_md">
                 {feature.items.map((item, idx) => (
                     <Button 
                         key={idx} 
@@ -41,7 +41,7 @@ const FeatureItem = ({ feature, handleItemChange, selectedItem }: FeatureItemPro
                 ))}
             </div>
             <div className="flex flex-1 justify-center">
-                <p className="text-body text-left text-white px-8">
+                <p className="text-body text-left text-white px-spacing_xs">
                     {feature.item.text}
                 </p>
             </div>

@@ -20,7 +20,7 @@ const Feedback = () => {
 
   return (
     <Section>
-      <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6 lg:gap-8">
+      <div className="flex flex-wrap justify-center items-center gap-gap_md lg:gap-gap_lg">
         {shuffledFeedbacks.map((item, idx) => {
           if (item.type === "text") {
             return (

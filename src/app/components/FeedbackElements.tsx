@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export const FeedbackText = ({ name, text, pfp_image }) => {
   return (
-    <div className="lg:w-48 lg:h-40 md:w-36 md:h-32 w-16 h-20 bg-primary rounded-sm md:rounded-lg p-1 md:p-4 flex flex-col gap-1 md:gap-2 lg:gap-4">
-      <div className="flex flex-row items-center justify-left gap-2">
+    <div className="lg:w-48 lg:h-40 md:w-36 md:h-32 w-16 h-20 bg-primary rounded-sm md:rounded-lg p-1 md:p-spacing_xs flex flex-col gap-gap_xs md:gap-gap_sm lg:gap-gap_md">
+      <div className="flex flex-row items-center justify-left gap-gap_sm">
         <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
           <Image
             src={pfp_image}
@@ -38,8 +38,8 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
           priority
         />
       </div>
-      <div className="p-1 md:p-4 flex flex-col gap-1 md:gap-2 lg:gap-4">
-        <div className="flex flex-row items-center justify-left gap-2">
+      <div className="p-1 md:p-spacing_xs flex flex-col gap-gap_xs md:gap-gap_sm lg:gap-gap_md">
+        <div className="flex flex-row items-center justify-left gap-gap-sm">
           <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
             <Image
               src={pfp_image}
@@ -65,8 +65,8 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
 
 export const Testimonial = ({ name, text, pfp_image, description }) => {
   return (
-    <div className="flex flex-col justify-around h-[30vh] md:h-[40vh] lg:h-[40vh] min-w-36 max-w-36 md:min-w-48 md:max-w-48 lg:min-w-72 lg:max-w-72 bg-primary rounded-lg p-6 gap-4">
-      <div className="flex items-start gap-1 text-white">
+    <div className="flex flex-col justify-around h-[30vh] md:h-[40vh] lg:h-[40vh] min-w-36 max-w-36 md:min-w-48 md:max-w-48 lg:min-w-72 lg:max-w-72 bg-primary rounded-lg p-spacing_xs gap-gap_md">
+      <div className="flex items-start gap-gap_xs text-white">
         <Image
           src="/quotes.svg"
           alt="quote-start"
@@ -85,7 +85,7 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
           className="invert"
         />
       </div>
-      <div className="flex flex-col items-center gap-2">
+      <div className="flex flex-col items-center gap-gap_sm">
         <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 bg-default rounded-full relative">
           <Image
             src={pfp_image}

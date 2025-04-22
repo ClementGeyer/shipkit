@@ -20,7 +20,7 @@ const FAQ = () => {
   const { faq } = useContent();
 
   return (
-    <Section className="flex flex-col items-center gap-4">
+    <Section className="flex flex-col items-center gap-spacing_xs">
       <FAQItem
         question={faq[0].question}
         answer={faq[0].answer}

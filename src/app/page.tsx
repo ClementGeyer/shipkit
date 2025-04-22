@@ -1,11 +1,11 @@
-import Features from "@/components/Features";
-import Feedback from "@/components/Feedback";
-import Feedback2 from "@/components/Feedback2";
-import Hero from "@/components/Hero";
-import Navbar from "@/components/Navbar";
-import FAQ from "@/components/FAQ";
-import Footer from "@/components/Footer";
-import Hero2 from "@/components/Hero2";
+import Features from "@/app/modules/Features";
+import Feedback from "@/app/modules/Feedback";
+import Feedback2 from "@/app/modules/Feedback2";
+import Hero from "@/app/modules/Hero";
+import Navbar from "@/app/modules/Navbar";
+import FAQ from "@/app/modules/FAQ";
+import Footer from "@/app/modules/Footer";
+import Hero2 from "@/app/modules/Hero2";
 
 export default function Page() {
   return (

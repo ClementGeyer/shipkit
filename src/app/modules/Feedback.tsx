@@ -1,7 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
-import { FeedbackText, FeedbackImage } from "./FeedbackElements";
+import { FeedbackText, FeedbackImage } from "../components/FeedbackElements";
+import { Section } from "../Section";
 
 const Feedback = () => {
   const { feedbacks } = useContent();
@@ -18,7 +19,7 @@ const Feedback = () => {
   }, [feedbacks]);
 
   return (
-    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
+    <Section>
       <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6 lg:gap-8">
         {shuffledFeedbacks.map((item, idx) => {
           if (item.type === "text") {
@@ -44,7 +45,7 @@ const Feedback = () => {
           return null;
         })}
       </div>
-    </section>
+    </Section>
   );
 };
 

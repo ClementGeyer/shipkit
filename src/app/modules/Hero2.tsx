@@ -1,13 +1,14 @@
 "use client";
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/components/ButtonLink";
+import ButtonLink from "@/app/components/ButtonLink";
+import { Section } from "../Section";
 
 const Hero2 = () => {
   const { hero } = useContent();
 
   return (
-    <section className="xl:px-36 lg:px-24 md:px-18 px-6 my-12 flex flex-col items-start">
+    <Section className="flex flex-col items-start">
       <h1 className="flex justify-between w-[55%] text-black relative text-[1.15rem] md:text-[1.5rem] lg:text-[2rem] xl:text-[2.5rem] leading-tight">
         {hero.hook}
       </h1>
@@ -40,7 +41,7 @@ const Hero2 = () => {
           />
         </div>
       </div>
-    </section>
+    </Section>
   );
 };
 

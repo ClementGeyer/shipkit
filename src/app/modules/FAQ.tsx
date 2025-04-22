@@ -1,5 +1,6 @@
 "use client"
 import { useContent } from "@/context/ContentContext";
+import { Section } from "../Section";
 
 const FAQItem = ({ question, answer }) => {
   return (
@@ -19,7 +20,7 @@ const FAQ = () => {
   const { faq } = useContent();
 
   return (
-    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12 flex flex-col items-center gap-4">
+    <Section className="flex flex-col items-center gap-4">
       <FAQItem
         question={faq[0].question}
         answer={faq[0].answer}
@@ -36,7 +37,7 @@ const FAQ = () => {
         question={faq[3].question}
         answer={faq[3].answer}
       />
-    </section>
+    </Section>
   );
 };
 

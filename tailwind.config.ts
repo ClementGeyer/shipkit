@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import { spacing, fontSize } from './token';
 
 const config: Config = {
   content: [
@@ -14,6 +15,25 @@ const config: Config = {
         secondarydark: "#FF8CF0",
         background: "#FDF7FD",
         default: "#FFFFFF"
+      },
+      spacing: {
+        modulep_sm: spacing.modulePadding.sm,
+        modulep_md: spacing.modulePadding.md,
+        modulep_lg: spacing.modulePadding.lg,
+        modulep_xl: spacing.modulePadding.xl,
+        modulem_sm: spacing.moduleMargin.sm,
+        modulem_md: spacing.moduleMargin.md,
+        gap_sm: spacing.gap.sm,
+        gap_md: spacing.gap.md,
+        gap_lg: spacing.gap.lg,
+        gap_xl: spacing.gap.xl,
+        inline: spacing.margin.inline,
+      },
+      fontSize: {
+        body: fontSize.body,
+        small: fontSize.small,
+        heading: fontSize.heading,
+        display: fontSize.display,
       },
       keyframes: {
         scroll: {

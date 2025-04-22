@@ -2,7 +2,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useContent } from "@/context/ContentContext";
-import Button from "./Button";
+import Button from "../components/Button";
+import { Section } from "../Section";
 
 interface Feature {
   name: string;
@@ -72,7 +73,7 @@ const Features = () => {
     };
 
     return (
-        <section className="xl:px-60 lg:px-42 md:px-20 px-6 my-4 md:my-12 text-black text-center flex flex-col items-center">
+        <Section className="text-black text-center flex flex-col items-center">
             <div className="flex w-[80%] items-left gap-16 mb-4 md:mb-12">
                 {features.map((feature, index) => (
                     <span
@@ -89,7 +90,7 @@ const Features = () => {
                 handleItemChange={handleItemChange}
                 selectedItem={selectedItem}
             />
-        </section>
+        </Section>
     );
 };
 

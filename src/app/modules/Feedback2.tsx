@@ -1,7 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
-import { Testimonial } from "./FeedbackElements";
+import { Testimonial } from "@/app/components/FeedbackElements";
+import { Section } from "../Section";
 
 const Feedback2 = () => {
   const { feedbacks } = useContent();
@@ -18,7 +19,7 @@ const Feedback2 = () => {
   }, [feedbacks]);
 
   return (
-    <section className="xl:px-72 lg:px-42 md:px-20 px-6 my-12">
+    <Section>
       <div className="relative w-full overflow-hidden group">
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-gradient-to-r from-background to-transparent" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-gradient-to-l from-background to-transparent" />
@@ -35,7 +36,7 @@ const Feedback2 = () => {
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 };
 

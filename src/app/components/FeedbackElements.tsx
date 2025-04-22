@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export const FeedbackText = ({ name, text, pfp_image }) => {
   return (
-    <div className="lg:w-48 lg:h-40 md:w-36 md:h-32 w-16 h-20 bg-primary rounded-sm md:rounded-lg p-1 md:p-spacing_xs flex flex-col gap-gap_xs md:gap-gap_sm lg:gap-gap_md">
+    <div className="lg:w-48 lg:h-40 md:w-36 w-28 h-36 bg-primary rounded-md md:rounded-lg p-spacing_xs flex flex-col gap-gap_sm lg:gap-gap_md">
       <div className="flex flex-row items-center justify-left gap-gap_sm">
         <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
           <Image
@@ -14,10 +14,10 @@ export const FeedbackText = ({ name, text, pfp_image }) => {
             sizes="(max-width: 640px) 1rem, (max-width: 1024px) 1.5rem, 2rem"
           />
         </div>
-        <p className="text-body">{name}</p>
+        <p className="md:text-body text-small">{name}</p>
       </div>
       <hr className="w-[60%]" />
-      <p className="text-small opacity-60">
+      <p className="md:text-small text-extraSmall opacity-60">
         {text}
       </p>
     </div>
@@ -26,8 +26,8 @@ export const FeedbackText = ({ name, text, pfp_image }) => {
 
 export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
   return (
-    <div className="lg:w-48 lg:h-64 md:w-36 md:h-48 w-16 h-28 bg-primary rounded-sm md:rounded-lg">
-      <div className="w-full lg:h-24 md:h-20 h-10 relative">
+    <div className="lg:w-48 lg:h-64 md:w-36 w-28 h-48 bg-primary rounded-md md:rounded-lg">
+      <div className="w-full lg:h-24 h-16 relative">
         <Image
           src={image_url}
           alt="placeholder_feedbackimg"
@@ -38,8 +38,8 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
           priority
         />
       </div>
-      <div className="p-1 md:p-spacing_xs flex flex-col gap-gap_xs md:gap-gap_sm lg:gap-gap_md">
-        <div className="flex flex-row items-center justify-left gap-gap-sm">
+      <div className="p-spacing_xs flex flex-col gap-gap_sm lg:gap-gap_md">
+        <div className="flex flex-row items-center justify-left gap-gap_sm">
           <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
             <Image
               src={pfp_image}
@@ -50,12 +50,12 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
               sizes="(max-width: 640px) 1rem, (max-width: 1024px) 1.5rem, 2rem"
             />
           </div>
-          <p className="text-body">
+          <p className="md:text-body text-small">
             {name}
           </p>
         </div>
         <hr className="w-[60%]" />
-        <p className="text-small opacity-70">
+        <p className="md:text-small text-extraSmall opacity-70">
           {text}
         </p>
       </div>
@@ -65,7 +65,7 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
 
 export const Testimonial = ({ name, text, pfp_image, description }) => {
   return (
-    <div className="flex flex-col justify-around h-[30vh] md:h-[40vh] lg:h-[40vh] min-w-36 max-w-36 md:min-w-48 md:max-w-48 lg:min-w-72 lg:max-w-72 bg-primary rounded-lg p-spacing_xs gap-gap_md">
+    <div className="flex flex-col justify-around h-[30vh] md:h-[35vh] lg:h-[40vh] min-w-36 max-w-36 md:min-w-48 md:max-w-48 lg:min-w-72 lg:max-w-72 bg-primary rounded-md md:rounded-lg p-spacing_xs gap-gap_md">
       <div className="flex items-start gap-gap_xs text-white">
         <Image
           src="/quotes.svg"
@@ -74,7 +74,7 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
           height={16}
           className="rotate-180 invert"
         />
-        <p className="text-body text-center">
+        <p className="md:text-body text-small text-center">
           {text}
         </p>
         <Image

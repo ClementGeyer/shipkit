@@ -29,7 +29,7 @@ main {
   }
 
   .section-padding {
-    @apply px-spacing_sm md:px-spacing_md lg:px-spacing_lg xl:px-spacing_xl;
+    @apply px-spacing_xs md:px-spacing_sm lg:px-spacing_md xl:px-spacing_xl;
   }
 
   .section-margin {

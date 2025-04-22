@@ -9,14 +9,14 @@ const Hero2 = () => {
 
   return (
     <Section className="flex flex-col items-start">
-      <h1 className="text-hero flex justify-between text-black relative leading-tight w-2/3">
+      <h1 className="md:text-hero text-title flex justify-between text-black relative leading-tight xl:w-2/3 lg:w-[80%] pb-spacing_xs">
         {hero.hook}
       </h1>
 
       <div className="w-full flex justify-between items-center">
-        <div className="flex flex-col mt-spacing_md ml-spacing_lg">
-          <p className="text-body text-black">{hero.description}</p>
-          <div className="flex gap-gap_lg">
+        <div className="flex flex-col 2xl:mt-spacing_md 2xl:ml-spacing_lg">
+          <p className="md:text-body text-extraSmall text-black">{hero.description}</p>
+          <div className="flex md:gap-gap_lg gap-gap_sm mt-1">
             <ButtonLink
               label={hero.buttons.secondary.name}
               href={hero.buttons.secondary.link}
@@ -30,7 +30,7 @@ const Hero2 = () => {
           </div>
         </div>
 
-        <div className="w-[50%]">
+        <div className="xl:w-[50%] lg:w-[40%] w-[35%]">
           <video
             autoPlay
             loop

@@ -6,10 +6,10 @@ const FAQItem = ({ question, answer }) => {
   return (
     <div className="collapse bg-primary border collapse-arrow">
       <input type="radio" name="my-accordion-1" />
-      <div className="text-body collapse-title font-semibold">
+      <div className="md:text-body text-small collapse-title font-semibold">
         {question}
       </div>
-      <div className="text-body collapse-content">
+      <div className="md:text-body text-small collapse-content">
         {answer}
       </div>
     </div>
@@ -20,7 +20,7 @@ const FAQ = () => {
   const { faq } = useContent();
 
   return (
-    <Section className="flex flex-col items-center gap-spacing_xs">
+    <Section className="flex flex-col items-center gap-spacing_xs lg:mx-spacing_lg">
       <FAQItem
         question={faq[0].question}
         answer={faq[0].answer}

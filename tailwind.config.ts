@@ -28,6 +28,7 @@ const config: Config = {
         gap_lg: spacing.gap_lg,
       },
       fontSize: {
+        extraSmall: fontSize.extraSmall,
         small: fontSize.small,
         body: fontSize.body,
         title: fontSize.sectionTitle,

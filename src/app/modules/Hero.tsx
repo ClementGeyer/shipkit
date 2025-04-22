@@ -9,14 +9,14 @@ const Hero = () => {
 
   return (
     <Section className="text-center flex flex-col items-center">
-      <h1 className="text-hero flex flex-col items-center text-black relative leading-tight">
+      <h1 className="md:text-hero text-title flex flex-col items-center text-black relative leading-tight">
         {hero.hook.split(/(?<=,)/)[0]}
         <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1 w-2/3">
           {" "}
           {hero.hook.split(/(?<=,)/)[1]}
         </span>
       </h1>
-      <div className="md:my-spacing_md my-spacing_xs grid grid-flow-col gap-gap_md">
+      <div className="xl:my-spacing_md md:my-spacing_sm my-spacing_xs grid grid-flow-col gap-gap_md">
         <ButtonLink
           label={hero.buttons.secondary.name}
           href={hero.buttons.secondary.link}
@@ -28,7 +28,7 @@ const Hero = () => {
           style="primary"
         />
       </div>
-      <p className="text-body text-black">{hero.description}</p>
+      <p className="md:text-body text-small text-black">{hero.description}</p>
       <div className="w-[80%]">
         <video autoPlay loop muted playsInline className="w-full h-auto rounded-lg" src="/placeholder_hero.mp4" />
       </div>

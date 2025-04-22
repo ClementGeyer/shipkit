@@ -6,11 +6,11 @@ const Footer = () => {
   const { footer } = useContent();
 
   return (
-    <section className="md:px-spacing_md px-spacing_xs text-black">
+    <section className="lg:px-spacing_md md:px-spacing_sm px-spacing_xs text-black">
       <div className="flex flex-row justify-between my-spacing_xs">
-        <div className="flex flex-col w-1/3 justify-center">
-          <p className="text-heading mb-spacing_xs">{footer.newsletterText}</p>
-          <div className="w-1/2">
+        <div className="flex flex-col lg:w-1/3 w-2/3 justify-center">
+          <p className="md:text-title text-body mb-spacing_xs">{footer.newsletterText}</p>
+          <div className="bg-transparent w-1/2">
             <div className="flex items-center justify-between">
               <input
                 type="text"
@@ -23,8 +23,8 @@ const Footer = () => {
           </div>
         </div>
         <div>
-          <h2 className="text-title font-bold mb-spacing_xs">Socials</h2>
-          <div className="text-body flex flex-col gap-gap_sm">
+          <h2 className="md:text-title text-body font-bold mb-spacing_xs">Socials</h2>
+          <div className="md:text-body text-small flex flex-col gap-gap_sm ml-1">
             <a href={footer.socialLinks.twitter}>Twitter</a>
             <a href={footer.socialLinks.linkedin}>LinkedIn</a>
             <a href={footer.socialLinks.youtube}>Youtube</a>
@@ -32,7 +32,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      <p className="text-center">{footer.copyright}</p>
+      <p className="md:text-body text-small text-center">{footer.copyright}</p>
     </section>
   );
 };

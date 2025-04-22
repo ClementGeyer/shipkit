@@ -9,13 +9,13 @@ const Hero2 = () => {
 
   return (
     <Section className="flex flex-col items-start">
-      <h1 className="flex justify-between w-[55%] text-black relative text-[1.15rem] md:text-[1.5rem] lg:text-[2rem] xl:text-[2.5rem] leading-tight">
+      <h1 className="text-hero flex justify-between text-black relative leading-tight">
         {hero.hook}
       </h1>
 
       <div className="w-full flex justify-between items-center">
         <div className="flex flex-col mt-20 ml-28">
-          <p className="text-black">{hero.description}</p>
+          <p className="text-body text-black">{hero.description}</p>
           <div className="flex gap-8">
             <ButtonLink
               label={hero.buttons.secondary.name}

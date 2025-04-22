@@ -15,12 +15,12 @@ const Navbar = () => {
   return (
     <section className="md:px-12 px-2 py-2 text-center flex flex-row justify-between items-center">
       <div className={prociono.className}>
-        <h1 className="text-black text-2xl">{navbar.companyName}</h1>
+        <h1 className="text-heading text-black">{navbar.companyName}</h1>
       </div>
       <div className="grid grid-flow-col gap-4">
         <a
           href={navbar.buttons.secondary.link}
-          className="relative flex items-center text-primary before:absolute before:inset-x-0 before:bottom-0 before:h-[2px] before:bg-primary before:w-0 before:transition-all before:duration-300 hover:before:w-full"
+          className="text-body relative flex items-center text-primary before:absolute before:inset-x-0 before:bottom-0 before:h-[2px] before:bg-primary before:w-0 before:transition-all before:duration-300 hover:before:w-full"
         >
           {navbar.buttons.secondary.name}
         </a>

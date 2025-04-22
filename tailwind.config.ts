@@ -30,10 +30,11 @@ const config: Config = {
         inline: spacing.margin.inline,
       },
       fontSize: {
-        body: fontSize.body,
         small: fontSize.small,
+        body: fontSize.body,
+        title: fontSize.sectionTitle,
         heading: fontSize.heading,
-        display: fontSize.display,
+        hero: fontSize.hero,
       },
       keyframes: {
         scroll: {

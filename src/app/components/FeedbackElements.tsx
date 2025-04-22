@@ -14,10 +14,10 @@ export const FeedbackText = ({ name, text, pfp_image }) => {
             sizes="(max-width: 640px) 1rem, (max-width: 1024px) 1.5rem, 2rem"
           />
         </div>
-        <p className="text-[0.4rem] md:text-[0.75rem] lg:text-[1rem]">{name}</p>
+        <p className="text-body">{name}</p>
       </div>
       <hr className="w-[60%]" />
-      <p className="text-[0.3rem] md:text-[0.5rem] md:leading-normal lg:text-[0.75rem] opacity-60">
+      <p className="text-small opacity-60">
         {text}
       </p>
     </div>
@@ -50,12 +50,12 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
               sizes="(max-width: 640px) 1rem, (max-width: 1024px) 1.5rem, 2rem"
             />
           </div>
-          <p className="text-[0.4rem] md:text-[0.75rem] lg:text-[1rem]">
+          <p className="text-body">
             {name}
           </p>
         </div>
         <hr className="w-[60%]" />
-        <p className="text-[0.3rem] md:text-[0.5rem] md:leading-normal lg:text-[0.75rem] opacity-70">
+        <p className="text-small opacity-70">
           {text}
         </p>
       </div>
@@ -74,7 +74,7 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
           height={16}
           className="rotate-180 invert"
         />
-        <p className="text-[0.5rem] md:text-[0.75rem] lg:text-[1rem] text-center">
+        <p className="text-body text-center">
           {text}
         </p>
         <Image
@@ -97,10 +97,10 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
           />
         </div>
         <div className="text-center">
-          <p className="text-[0.75rem] md:text-[1rem] lg:text-[1.25rem]">
+          <p className="text-body">
             {name}
           </p>
-          <p className="text-[0.4rem] md:text-[0.6rem] lg:text-[0.8rem] opacity-60">
+          <p className="text-small opacity-60">
             {description}
           </p>
         </div>

@@ -41,7 +41,7 @@ const FeatureItem = ({ feature, handleItemChange, selectedItem }: FeatureItemPro
                 ))}
             </div>
             <div className="flex flex-1 justify-center">
-                <p className="text-left text-white px-8 md:text-[1rem]">
+                <p className="text-body text-left text-white px-8">
                     {feature.item.text}
                 </p>
             </div>

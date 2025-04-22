@@ -9,7 +9,7 @@ const Hero = () => {
 
   return (
     <Section className="text-center flex flex-col items-center">
-      <h1 className="flex flex-col items-center text-black relative text-[1.15rem] md:text-[1.5rem] lg:text-[2rem] xl:text-[2.5rem] leading-tight">
+      <h1 className="text-hero flex flex-col items-center text-black relative leading-tight">
         {hero.hook.split(/(?<=,)/)[0]}
         <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1 w-2/3">
           {" "}
@@ -28,7 +28,7 @@ const Hero = () => {
           style="primary"
         />
       </div>
-      <p className="text-black">{hero.description}</p>
+      <p className="text-body text-black">{hero.description}</p>
       <div className="w-[80%]">
         <video autoPlay loop muted playsInline className="w-full h-auto rounded-lg" src="/placeholder_hero.mp4" />
       </div>

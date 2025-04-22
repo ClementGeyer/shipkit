@@ -1,13 +1,13 @@
 export const spacing = {
   modulePadding: {
-    sm: "1.5rem",  // px-6
-    md: "5rem",    // px-20
-    lg: "10.5rem", // px-42
-    xl: "15rem",   // px-60
+    sm: "3rem",
+    md: "6rem",
+    lg: "8rem",
+    xl: "10rem",
   },
   moduleMargin: {
-    sm: "1rem",    // my-4
-    md: "3rem",    // my-12
+    sm: "1rem",
+    md: "3rem",
   },
   gap: {
     sm: "0.5rem",
@@ -16,13 +16,14 @@ export const spacing = {
     xl: "2rem",
   },
   margin: {
-    inline: "1.5rem", // e.g. margin-left/right between items
+    inline: "1.5rem",
   },
 };
 
-export const fontSize = {
-  body: "1rem",         // 16px
-  small: "0.875rem",    // 14px
-  heading: "1.5rem",    // 24px
-  display: "2.25rem",   // 36px
+export const fontSize: Record<string, [string, string]> = {
+  small: ['clamp(0.625rem, 0.5vw, 0.75rem)', '1.2'],
+  body: ['clamp(0.875rem, 1vw, 1rem)', '1.6'],
+  sectionTitle: ['clamp(1.25rem, 1.75vw, 1.75rem)', '1.3'],
+  heading: ['clamp(1.5rem, 3vw, 2.25rem)', '1.2'],
+  hero: ['clamp(2rem, 4vw, 3rem)', '1.1'],
 };

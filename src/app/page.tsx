@@ -9,7 +9,7 @@ import Hero2 from "@/app/modules/Hero2";
 
 export default function Page() {
   return (
-    <div className="text-[0.65rem] md:text-base">
+    <div className="">
       <Navbar />
       <hr className="bg-black h-1" />
       <Hero />

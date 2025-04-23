@@ -56,6 +56,7 @@ const FeatureItem = ({
               alt={feature.item.name}
               fill
               className="object-contain"
+              priority
             />
           </div>
       </div>

@@ -17,9 +17,7 @@ export const FeedbackText = ({ name, text, pfp_image }) => {
         <p className="md:text-body text-small">{name}</p>
       </div>
       <hr className="w-[60%]" />
-      <p className="md:text-small text-extraSmall opacity-60">
-        {text}
-      </p>
+      <p className="md:text-small text-extraSmall opacity-60">{text}</p>
     </div>
   );
 };
@@ -50,14 +48,10 @@ export const FeedbackImage = ({ name, text, image_url, pfp_image }) => {
               sizes="(max-width: 640px) 1rem, (max-width: 1024px) 1.5rem, 2rem"
             />
           </div>
-          <p className="md:text-body text-small">
-            {name}
-          </p>
+          <p className="md:text-body text-small">{name}</p>
         </div>
         <hr className="w-[60%]" />
-        <p className="md:text-small text-extraSmall opacity-70">
-          {text}
-        </p>
+        <p className="md:text-small text-extraSmall opacity-70">{text}</p>
       </div>
     </div>
   );
@@ -67,23 +61,23 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
   return (
     <div className="flex flex-col justify-around h-[30vh] md:h-[35vh] lg:h-[40vh] min-w-36 max-w-36 md:min-w-48 md:max-w-48 lg:min-w-72 lg:max-w-72 bg-primary rounded-md md:rounded-lg p-spacing_xs gap-gap_md">
       <div className="flex items-start gap-gap_xs text-white">
-        <Image
-          src="/quotes.svg"
-          alt="quote-start"
-          width={16}
-          height={16}
-          className="rotate-180 invert"
-        />
-        <p className="md:text-body text-small text-center">
-          {text}
-        </p>
-        <Image
-          src="/quotes.svg"
-          alt="quote-end"
-          width={16}
-          height={16}
-          className="invert"
-        />
+        <div className="relative w-12 h-12">
+          <Image
+            src="/quotes.svg"
+            alt="quote-start"
+            fill
+            className="object-contain rotate-180 invert"
+          />
+        </div>
+        <p className="md:text-body text-small text-center">{text}</p>
+        <div className="relative w-12 h-12">
+          <Image
+            src="/quotes.svg"
+            alt="quote-start"
+            fill
+            className="object-contain invert"
+          />
+        </div>
       </div>
       <div className="flex flex-col items-center gap-gap_sm">
         <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 bg-default rounded-full relative">
@@ -97,12 +91,8 @@ export const Testimonial = ({ name, text, pfp_image, description }) => {
           />
         </div>
         <div className="text-center">
-          <p className="text-body">
-            {name}
-          </p>
-          <p className="text-small opacity-60">
-            {description}
-          </p>
+          <p className="text-body">{name}</p>
+          <p className="text-small opacity-60">{description}</p>
         </div>
       </div>
     </div>

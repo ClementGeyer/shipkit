@@ -1,5 +1,4 @@
 import React from 'react';
-import Image from 'next/image';
 // import facebook from '@/../public/facebook.png'
 // import linkedin from '@/../public/linkedin.png'
 // import youtube from '@/../public/youtube.png'

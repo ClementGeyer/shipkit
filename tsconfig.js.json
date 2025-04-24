@@ -1,0 +1,12 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+      "noEmit": false,
+      "outDir": "./js-temp",
+      "allowJs": true,
+      "checkJs": false
+    },
+    "include": ["src/**/*"],
+    "exclude": ["**/*.d.ts", "**/*.test.*"]
+}
+  

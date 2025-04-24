@@ -1,14 +1,10 @@
 "use client";
+
 import { useState } from "react";
 import Image from "next/image";
 import { useContent } from "@/context/ContentContext";
 import Button from "../components/Button";
 import { Section } from "../Section";
-
-interface Feature {
-  name: string;
-  items: Item[];
-}
 
 interface Item {
   name: string;
@@ -16,21 +12,22 @@ interface Item {
   text: string;
 }
 
+interface Feature {
+  name: string;
+  items: Item[];
+}
+
 interface FeatureItemProps {
-  feature: {
-    name: string;
-    items: Item[];
-    item: Item;
-  };
+  feature: Feature & { item: Item };
   handleItemChange: (item: Item) => void;
   selectedItem: Item;
 }
 
-const FeatureItem = ({
+const FeatureItem: React.FC<FeatureItemProps> = ({
   feature,
   handleItemChange,
   selectedItem,
-}: FeatureItemProps) => {
+}) => {
   return (
     <div className="flex flex-col xl:flex-row justify-around md:h-[60vh] h-[70vh] bg-primary rounded-lg 2xl:mx-spacing_lg xl:py-spacing_md py-spacing_xs gap-gap_md">
       <div className="flex flex-row xl:flex-col md:flex-1 w-full items-center justify-around md:gap-gap_md">
@@ -50,26 +47,24 @@ const FeatureItem = ({
             {feature.item.text}
           </p>
         </div>
-          <div className="relative w-full aspect-square lg:max-w-md max-w-[18rem]">
-            <Image
-              src={feature.item.image}
-              alt={feature.item.name}
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
+        <div className="relative w-full aspect-square lg:max-w-md max-w-[18rem]">
+          <Image
+            src={feature.item.image}
+            alt={feature.item.name}
+            fill
+            className="object-contain"
+            priority
+          />
+        </div>
       </div>
     </div>
   );
 };
 
-const Features = () => {
-  const { features } = useContent();
+const Features: React.FC = () => {
+  const { features } = useContent() as { features: Feature[] };
   const [selectedFeature, setSelectedFeature] = useState<Feature>(features[0]);
-  const [selectedItem, setSelectedItem] = useState<Item>(
-    selectedFeature.items[0]
-  );
+  const [selectedItem, setSelectedItem] = useState<Item>(selectedFeature.items[0]);
 
   const handleFeatureChange = (feature: Feature) => {
     setSelectedFeature(feature);

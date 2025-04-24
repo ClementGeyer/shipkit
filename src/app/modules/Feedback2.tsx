@@ -1,15 +1,29 @@
 "use client";
+
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
 import { Testimonial } from "@/app/components/FeedbackElements";
 import { Section } from "../Section";
 
-const Feedback2 = () => {
-  const { feedbacks } = useContent();
+interface Media {
+  pfp: string;
+  url?: string;
+}
 
-  const [shuffledFeedbacks, setShuffledFeedbacks] = useState(feedbacks);
+interface FeedbackItem {
+  name: string;
+  text: string;
+  media: Media;
+  description?: string;
+}
+
+const Feedback2: React.FC = () => {
+  const { feedbacks } = useContent() as { feedbacks?: FeedbackItem[] };
+  const [shuffledFeedbacks, setShuffledFeedbacks] = useState<FeedbackItem[]>([]);
 
   useEffect(() => {
+    if (!feedbacks) return;
+    
     const array = [...feedbacks];
     for (let i = array.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));

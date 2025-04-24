@@ -1,16 +1,30 @@
-"use client"
+"use client";
+
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import { Prociono } from "next/font/google";
 import ButtonLink from "@/app/components/ButtonLink";
+
+interface NavButton {
+  name: string;
+  link: string;
+}
+
+interface NavbarContent {
+  companyName: string;
+  buttons: {
+    primary: NavButton;
+    secondary: NavButton;
+  };
+}
 
 const prociono = Prociono({
   subsets: ["latin"],
   weight: "400",
 });
 
-const Navbar = () => {
-  const { navbar } = useContent();
+const Navbar: React.FC = () => {
+  const { navbar } = useContent() as { navbar: NavbarContent };
 
   return (
     <section className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
@@ -24,7 +38,11 @@ const Navbar = () => {
         >
           {navbar.buttons.secondary.name}
         </a>
-        <ButtonLink label={navbar.buttons.primary.name} href={navbar.buttons.primary.link} style="primary" />
+        <ButtonLink 
+          label={navbar.buttons.primary.name} 
+          href={navbar.buttons.primary.link} 
+          style="primary" 
+        />
       </div>
     </section>
   );

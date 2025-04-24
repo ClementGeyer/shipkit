@@ -1,11 +1,17 @@
 "use client";
 
-import { createContext, useContext } from "react";
+import { createContext, useContext, ReactNode } from "react";
 import content from "@/data/content.json";
 
-const ContentContext = createContext(content);
+export type Content = typeof content;
 
-export function ContentProvider({ children }) {
+const ContentContext = createContext<Content>(content);
+
+type ContentProviderProps = {
+  children: ReactNode;
+};
+
+export function ContentProvider({ children }: ContentProviderProps) {
   return (
     <ContentContext.Provider value={content}>
       {children}
@@ -13,6 +19,6 @@ export function ContentProvider({ children }) {
   );
 }
 
-export function useContent() {
+export function useContent(): Content {
   return useContext(ContentContext);
 }

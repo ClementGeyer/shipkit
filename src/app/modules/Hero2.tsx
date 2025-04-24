@@ -1,11 +1,26 @@
 "use client";
+
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import ButtonLink from "@/app/components/ButtonLink";
 import { Section } from "../Section";
 
-const Hero2 = () => {
-  const { hero } = useContent();
+interface HeroButton {
+  name: string;
+  link: string;
+}
+
+interface HeroContent {
+  hook: string;
+  description: string;
+  buttons: {
+    primary: HeroButton;
+    secondary: HeroButton;
+  };
+}
+
+const Hero2: React.FC = () => {
+  const { hero } = useContent() as { hero: HeroContent };
 
   return (
     <Section className="flex flex-col items-start">
@@ -15,7 +30,9 @@ const Hero2 = () => {
 
       <div className="w-full flex justify-between items-center">
         <div className="flex flex-col 2xl:mt-spacing_md 2xl:ml-spacing_lg">
-          <p className="md:text-body text-extraSmall text-black">{hero.description}</p>
+          <p className="md:text-body text-extraSmall text-black">
+            {hero.description}
+          </p>
           <div className="flex md:gap-gap_lg gap-gap_sm mt-1">
             <ButtonLink
               label={hero.buttons.secondary.name}

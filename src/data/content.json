@@ -97,63 +97,77 @@
     {
       "type": "text",
       "name": "Lucas B.",
-      "description": "The GOAT",
+      "description": "Founder of CEO",
       "text": "Sleek design, simple setup, and instant results. WebQuick is the best!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=6519541"
       }
     },
     {
       "type": "text",
       "name": "Sophia L.",
+      "description": "",
       "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity.",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=98498415"
       }
     },
     {
       "type": "text",
       "name": "David M.",
+      "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=879646m"
       }
     },
     {
       "type": "text",
       "name": "David M.",
+      "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=41954"
       }
     },
     {
       "type": "text",
       "name": "David M.",
+      "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=564196846"
       }
     },
     {
       "type": "text",
       "name": "David M.",
+      "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=494962"
       }
     },
     {
       "type": "text",
       "name": "David M.",
+      "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
       "media": {
+        "url": "",
         "pfp": "https://i.pravatar.cc/150?u=59491295"
       }
     },
     {
       "type": "image",
       "name": "Emma T.",
+      "description": "",
       "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
       "media": {
         "url": "/placeholder_feedback.png",
@@ -163,6 +177,7 @@
     {
       "type": "image",
       "name": "Olivia P.",
+      "description": "",
       "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
       "media": {
         "url": "/placeholder_feedback.png",
@@ -172,6 +187,7 @@
     {
       "type": "image",
       "name": "Michael S.",
+      "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
         "url": "/placeholder_feedback.png",
@@ -181,6 +197,7 @@
     {
       "type": "image",
       "name": "Michael S.",
+      "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
         "url": "/placeholder_feedback.png",
@@ -190,6 +207,7 @@
     {
       "type": "image",
       "name": "Michael S.",
+      "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
         "url": "/placeholder_feedback.png",
@@ -199,6 +217,7 @@
     {
       "type": "image",
       "name": "Michael S.",
+      "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
         "url": "/placeholder_feedback.png",

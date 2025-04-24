@@ -1,13 +1,26 @@
 "use client";
+
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
 import { FeedbackText, FeedbackImage } from "../components/FeedbackElements";
 import { Section } from "../Section";
 
-const Feedback = () => {
-  const { feedbacks } = useContent();
+interface Media {
+  pfp: string;
+  url?: string;
+}
 
-  const [shuffledFeedbacks, setShuffledFeedbacks] = useState(feedbacks);
+interface FeedbackItem {
+  type: "text" | "image";
+  name: string;
+  text: string;
+  media: Media;
+  description?: string;
+}
+
+const Feedback: React.FC = () => {
+  const { feedbacks } = useContent() as { feedbacks: FeedbackItem[] };
+  const [shuffledFeedbacks, setShuffledFeedbacks] = useState<FeedbackItem[]>(feedbacks);
 
   useEffect(() => {
     const array = [...feedbacks];
@@ -31,7 +44,8 @@ const Feedback = () => {
                 pfp_image={item.media.pfp}
               />
             );
-          } else if (item.type === "image") {
+          }
+          if (item.type === "image" && item.media.url) {
             return (
               <FeedbackImage
                 key={idx}

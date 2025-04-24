@@ -5,6 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "export:ts": "cp -r src template-ts",
+    "export:js": "tsc --outDir template-js --allowJs && cp -r public template-js/public",
+    "export:all": "npm run export:ts && npm run export:js",
     "start": "next start",
     "lint": "next lint"
   },

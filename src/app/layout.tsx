@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "../styles/globals.css";
+import { siteConfig } from "@/data/site";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -8,8 +9,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "ShipKit",
-  description: "NextJS Boilerplate using Prisma, Lucia...",
+  title: siteConfig.title,
+  description: siteConfig.description,
 };
 
 export default async function RootLayout({

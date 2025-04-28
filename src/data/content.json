@@ -38,7 +38,7 @@
       {
         "name": "Stripe",
         "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
-        "image": "/placeholder_features.svg",
+        "image": "/placeholder_features2.png",
         "button": {
           "name": "Read more",
           "link": "/read-more"
@@ -47,7 +47,7 @@
       {
         "name": "Stripe",
         "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
-        "image": "/placeholder_features.svg",
+        "image": "/placeholder_features2.png",
         "button": {
           "name": "Read more",
           "link": "/read-more"
@@ -58,7 +58,7 @@
   "features2": {
     "title": "Why do we use Stripe?",
     "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
-    "image": "/placeholder_features.svg"
+    "image": "/placeholder_features2.png"
   },
   "features_old": [
     {

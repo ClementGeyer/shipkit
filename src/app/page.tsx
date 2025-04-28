@@ -1,4 +1,5 @@
 import Features from "@/app/modules/Features";
+import Features2 from "@/app/modules/Features2";
 import Feedback from "@/app/modules/Feedback";
 import Feedback2 from "@/app/modules/Feedback2";
 import Hero from "@/app/modules/Hero";
@@ -17,6 +18,8 @@ export default function Page() {
       <Hero2 />
       <hr className="bg-black h-1" />
       <Features />
+      <hr className="bg-black h-1" />
+      <Features2 />
       <hr className="bg-black h-1" />
       <Feedback />
       <hr className="bg-black h-1" />

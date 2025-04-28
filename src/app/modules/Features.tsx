@@ -28,7 +28,7 @@ const Features: React.FC = () => {
 
   return (
     <Section className="text-black text-center flex flex-col items-center gap-gap_md">
-      <h1 className="text-heading">{features.title}</h1>
+      <h1 className="text-heading font-bold">{features.title}</h1>
       <p className="text-body xl:w-[60%]">{features.text}</p>
       <div className="flex flex-row gap-gap_lg">
         {features.items.map((item, idx) => (
@@ -49,7 +49,7 @@ const Features: React.FC = () => {
             </div>
             <div className="flex flex-col items-center justify-between p-4 h-48">
               <div className="flex flex-col gap-gap_sm">
-                <h1 className="font-bold text-body">{item.name}</h1>
+                <h1 className="text-body">{item.name}</h1>
                 <p className="opacity-60 text-small">{item.text}</p>
               </div>
               <div className="flex justify-end w-full">

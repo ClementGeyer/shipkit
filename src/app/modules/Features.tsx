@@ -1,102 +1,70 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
-import { useContent } from "@/context/ContentContext";
-import Button from "../components/Button";
 import { Section } from "../Section";
+import { useContent } from "@/context/ContentContext";
+import Image from "next/image";
+import ButtonLink from "../components/ButtonLink";
+
+interface Button {
+  name: string;
+  link: string;
+}
 
 interface Item {
   name: string;
-  image: string;
   text: string;
+  image: string;
+  button: Button;
 }
 
-interface Feature {
-  name: string;
+interface Features {
+  title: string;
+  text: string;
   items: Item[];
 }
 
-interface FeatureItemProps {
-  feature: Feature & { item: Item };
-  handleItemChange: (item: Item) => void;
-  selectedItem: Item;
-}
-
-const FeatureItem: React.FC<FeatureItemProps> = ({
-  feature,
-  handleItemChange,
-  selectedItem,
-}) => {
-  return (
-    <div className="flex flex-col xl:flex-row justify-around md:h-[60vh] h-[70vh] bg-primary rounded-lg 2xl:mx-spacing_lg xl:py-spacing_md py-spacing_xs gap-gap_md">
-      <div className="flex flex-row xl:flex-col md:flex-1 w-full items-center justify-around md:gap-gap_md">
-        {feature.items.map((item, idx) => (
-          <Button
-            key={idx}
-            label={item.name}
-            style={item === selectedItem ? "primary" : "outline"}
-            invert
-            onClick={() => handleItemChange(item)}
-          />
-        ))}
-      </div>
-      <div className="flex md:flex-row flex-col justify-between items-center h-[75%]">
-        <div className="flex flex-1 justify-center px-spacing_sm">
-          <p className="text-body text-left text-white px-spacing_xs">
-            {feature.item.text}
-          </p>
-        </div>
-        <div className="relative w-full aspect-square lg:max-w-md max-w-[18rem]">
-          <Image
-            src={feature.item.image}
-            alt={feature.item.name}
-            fill
-            className="object-contain"
-            priority
-          />
-        </div>
-      </div>
-    </div>
-  );
-};
-
 const Features: React.FC = () => {
-  const { features } = useContent() as { features: Feature[] };
-  const [selectedFeature, setSelectedFeature] = useState<Feature>(features[0]);
-  const [selectedItem, setSelectedItem] = useState<Item>(selectedFeature.items[0]);
-
-  const handleFeatureChange = (feature: Feature) => {
-    setSelectedFeature(feature);
-    setSelectedItem(feature.items[0]);
-  };
-
-  const handleItemChange = (item: Item) => {
-    setSelectedItem(item);
-  };
+  const { features } = useContent() as { features: Features };
 
   return (
-    <Section className="text-black text-center flex flex-col items-center">
-      <div className="flex w-[80%] items-left gap-gap_lg mb-spacing_xs md:mb-spacing_sm">
-        {features.map((feature, index) => (
-          <span
-            key={index}
-            className={`cursor-pointer hover:text-primary ${
-              selectedFeature.name === feature.name
-                ? "text-primary font-bold"
-                : ""
-            }`}
-            onClick={() => handleFeatureChange(feature)}
+    <Section className="text-black text-center flex flex-col items-center gap-gap_md">
+      <h1 className="text-heading">{features.title}</h1>
+      <p className="text-body xl:w-[60%]">{features.text}</p>
+      <div className="flex flex-row gap-gap_lg">
+        {features.items.map((item, idx) => (
+          <div
+            key={idx}
+            className="mt-8 gap-gap_md w-60 h-72 bg-primary rounded-lg text-default"
           >
-            {feature.name}
-          </span>
+            <div className="w-full lg:h-24 h-16 relative">
+              <Image
+                src={item.image}
+                alt="feature_image"
+                fill
+                style={{ objectFit: "cover" }}
+                className="rounded-t-sm md:rounded-t-lg"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                priority
+              />
+            </div>
+            <div className="flex flex-col items-center justify-between p-4 h-48">
+              <div className="flex flex-col gap-gap_sm">
+                <h1 className="font-bold text-body">{item.name}</h1>
+                <p className="opacity-60 text-small">{item.text}</p>
+              </div>
+              <div className="flex justify-end w-full">
+                <ButtonLink
+                  label={item.button.name}
+                  href={item.button.link}
+                  style="outline"
+                  size="small"
+                  invert
+                />
+              </div>
+            </div>
+          </div>
         ))}
       </div>
-      <FeatureItem
-        feature={{ ...selectedFeature, item: selectedItem }}
-        handleItemChange={handleItemChange}
-        selectedItem={selectedItem}
-      />
     </Section>
   );
 };

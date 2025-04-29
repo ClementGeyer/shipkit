@@ -1,7 +1,7 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import { Section } from "../Section";
+import { Section } from "../ui/Section";
 
 interface FAQItem {
   question: string;

@@ -1,6 +1,6 @@
 "use client";
 
-import { Section } from "../Section";
+import { Section } from "../ui/Section";
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
 
@@ -10,7 +10,7 @@ interface Features {
   image: string;
 }
 
-const Features2: React.FC = () => {
+const Features: React.FC = () => {
   const { features2 } = useContent() as { features2: Features };
 
   return (
@@ -31,4 +31,4 @@ const Features2: React.FC = () => {
   );
 };
 
-export default Features2;
+export default Features;

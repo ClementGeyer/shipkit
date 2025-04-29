@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
-import { Testimonial } from "@/app/components/FeedbackElements";
-import { Section } from "../Section";
+import { Testimonial } from "@/components/ui/FeedbackElements";
+import { Section } from "../ui/Section";
 
 interface Media {
   pfp: string;

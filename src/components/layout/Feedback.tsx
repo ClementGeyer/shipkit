@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
-import { FeedbackText, FeedbackImage } from "../components/FeedbackElements";
-import { Section } from "../Section";
+import { FeedbackText, FeedbackImage } from "../ui/FeedbackElements";
+import { Section } from "../ui/Section";
 
 interface Media {
   pfp: string;

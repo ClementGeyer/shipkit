@@ -2,8 +2,8 @@
 
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/app/components/ButtonLink";
-import { Section } from "../Section";
+import ButtonLink from "@/components/ui/ButtonLink";
+import { Section } from "../ui/Section";
 
 interface HeroButton {
   name: string;
@@ -19,7 +19,7 @@ interface HeroContent {
   };
 }
 
-const Hero: React.FC = () => {
+const Hero2: React.FC = () => {
   const { hero } = useContent() as { hero: HeroContent };
 
   const [firstPart, secondPart] = hero.hook.split(/(?<=,)/);
@@ -61,4 +61,4 @@ const Hero: React.FC = () => {
   );
 };
 
-export default Hero;
+export default Hero2;

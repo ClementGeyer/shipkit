@@ -3,8 +3,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useContent } from "@/context/ContentContext";
-import Button from "./Button";
-import { Section } from "../Section";
+import Button from "../../ui/old/Button";
+import { Section } from "../../ui/Section";
 
 interface Item {
   name: string;

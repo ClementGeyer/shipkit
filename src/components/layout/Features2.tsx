@@ -1,10 +1,10 @@
 "use client";
 
-import { Section } from "../Section";
+import { Section } from "../ui/Section";
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
-import ButtonLink from "../components/ButtonLink";
-import Card from "../components/Card";
+import ButtonLink from "../ui/ButtonLink";
+import Card from "../ui/Card";
 
 interface Button {
   name: string;
@@ -18,14 +18,14 @@ interface Item {
   button: Button;
 }
 
-interface Features {
+interface Features2 {
   title: string;
   text: string;
   items: Item[];
 }
 
-const Features: React.FC = () => {
-  const { features } = useContent() as { features: Features };
+const Features2: React.FC = () => {
+  const { features } = useContent() as { features: Features2 };
 
   return (
     <Section className="text-center flex flex-col items-center gap-gap_md">
@@ -71,4 +71,4 @@ const Features: React.FC = () => {
   );
 };
 
-export default Features;
+export default Features2;

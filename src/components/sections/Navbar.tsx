@@ -3,7 +3,7 @@
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import { Prociono } from "next/font/google";
-import ButtonLink from "@/app/components/ButtonLink";
+import ButtonLink from "@/components/ui/ButtonLink";
 
 interface NavButton {
   name: string;

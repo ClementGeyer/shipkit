@@ -2,7 +2,7 @@
 
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
-import { siteConfig } from "@/data/site";
+import { siteConfig } from "@/config/site";
 
 interface SocialLinks {
   twitter: string;

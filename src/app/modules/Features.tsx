@@ -4,6 +4,7 @@ import { Section } from "../Section";
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
 import ButtonLink from "../components/ButtonLink";
+import Card from "../components/Card";
 
 interface Button {
   name: string;
@@ -27,16 +28,17 @@ const Features: React.FC = () => {
   const { features } = useContent() as { features: Features };
 
   return (
-    <Section className="text-black text-center flex flex-col items-center gap-gap_md">
-      <h1 className="text-heading font-bold">{features.title}</h1>
-      <p className="text-body xl:w-[60%]">{features.text}</p>
-      <div className="flex flex-row gap-gap_lg">
+    <Section className="text-center flex flex-col items-center gap-gap_md">
+      <h1 className="text-black text-heading font-bold">{features.title}</h1>
+      <p className="text-black text-body xl:w-[60%]">{features.text}</p>
+      <div className="flex flex-row gap-gap_lg mt-8">
         {features.items.map((item, idx) => (
-          <div
+          <Card
             key={idx}
-            className="mt-8 gap-gap_md w-60 h-72 bg-primary rounded-lg text-default"
+            className="flex flex-col"
+            size="lg"
           >
-            <div className="w-full lg:h-24 h-16 relative">
+            <div className="w-full lg:h-36 h-24 relative">
               <Image
                 src={item.image}
                 alt="feature_image"
@@ -47,9 +49,9 @@ const Features: React.FC = () => {
                 priority
               />
             </div>
-            <div className="flex flex-col items-center justify-between p-4 h-48">
+            <div className="flex flex-col justify-between flex-grow p-4">
               <div className="flex flex-col gap-gap_sm">
-                <h1 className="text-body">{item.name}</h1>
+                <h1 className="text-title">{item.name}</h1>
                 <p className="opacity-60 text-small">{item.text}</p>
               </div>
               <div className="flex justify-end w-full">
@@ -57,12 +59,12 @@ const Features: React.FC = () => {
                   label={item.button.name}
                   href={item.button.link}
                   style="outline"
-                  size="small"
+                  size="md"
                   invert
                 />
               </div>
             </div>
-          </div>
+          </Card>
         ))}
       </div>
     </Section>

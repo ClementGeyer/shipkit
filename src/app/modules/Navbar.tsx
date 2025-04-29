@@ -42,6 +42,7 @@ const Navbar: React.FC = () => {
           label={navbar.buttons.primary.name} 
           href={navbar.buttons.primary.link} 
           style="primary" 
+          size="lg"
         />
       </div>
     </section>

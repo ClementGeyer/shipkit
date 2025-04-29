@@ -38,11 +38,13 @@ const Hero2: React.FC = () => {
               label={hero.buttons.secondary.name}
               href={hero.buttons.secondary.link}
               style="outline"
+              size="lg"
             />
             <ButtonLink
               label={hero.buttons.primary.name}
               href={hero.buttons.primary.link}
               style="primary"
+              size="lg"
             />
           </div>
         </div>

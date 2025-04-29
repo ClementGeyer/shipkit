@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ReactNode } from "react";
 
 type ButtonStyle = "primary" | "outline";
-type ButtonSize = "default" | "small";
+type ButtonSize = "sm" | "md" | "lg";
 
 interface ButtonLinkProps {
   label: ReactNode | string;
@@ -17,14 +17,15 @@ const ButtonLink: React.FC<ButtonLinkProps> = ({
   label, 
   href, 
   style, 
-  size = "default",
+  size = "md",
   invert = false,
   className = ''
 }) => {
   const getButtonStyle = (): string => {
     const sizeClasses: Record<ButtonSize, string> = {
-      default: 'rounded-md lg:min-w-48 lg:max-w-48 md:min-w-40 md:max-w-40 min-w-26 max-w-26 md:min-h-12 md:max-h-12 min-h-8 max-h-8 text-small md:text-body',
-      small: 'rounded-sm min-w-22 max-w-22 min-h-7 max-h-7 text-extraSmall md:text-small'
+      lg: 'rounded-md lg:min-w-48 lg:max-w-48 md:min-w-40 md:max-w-40 min-w-26 max-w-26 md:min-h-12 md:max-h-12 min-h-8 max-h-8 text-small md:text-body',
+      md: 'rounded-sm lg:min-w-28 lg:max-w-24 md:min-w-24 md:max-w-28 min-w-18 max-w-18 md:min-h-10 md:max-h-10 min-h-7 max-h-7 text-small',
+      sm: 'rounded-sm min-w-22 max-w-22 min-h-7 max-h-7 text-extraSmall md:text-small'
     };
 
     const styleClasses: Record<ButtonStyle, string> = {

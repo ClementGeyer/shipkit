@@ -1,19 +1,15 @@
 "use client";
 
 import { useContent } from "@/context/ContentContext";
-import { Section } from "../ui/Section";
+import Section from "@/components/ui/Section";
 
-interface FAQItem {
+
+interface FAQContent {
   question: string;
   answer: string;
 }
 
-interface FAQItemProps {
-  question: string;
-  answer: string;
-}
-
-const FAQItem: React.FC<FAQItemProps> = ({ question, answer }) => {
+const FAQItem: React.FC<FAQContent> = ({ question, answer }) => {
   return (
     <div className="collapse bg-primary border collapse-arrow">
       <input type="radio" name="my-accordion-1" />
@@ -28,7 +24,7 @@ const FAQItem: React.FC<FAQItemProps> = ({ question, answer }) => {
 };
 
 const FAQ: React.FC = () => {
-  const { faq } = useContent() as { faq: FAQItem[] };
+  const { faq } = useContent() as { faq: FAQContent[] };
 
   return (
     <Section className="flex flex-col items-center gap-spacing_xs lg:mx-spacing_lg">

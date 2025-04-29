@@ -1,17 +1,12 @@
 import Image from "next/image";
-import { ReactNode } from "react";
-import Card from "./Card";
+import { FeedbackTextProps, FeedbackImageProps, TestimonialProps } from "@/types";
+import Card from "@/components/ui/Card";
 
-interface FeedbackBaseProps {
-  name: string;
-  text: string;
-  pfp_image: string;
-  children?: ReactNode;
-}
-
-interface FeedbackTextProps extends FeedbackBaseProps {}
-
-export const FeedbackText: React.FC<FeedbackTextProps> = ({ name, text, pfp_image }) => {
+export const FeedbackText: React.FC<FeedbackTextProps> = ({
+  name,
+  text,
+  pfp_image,
+}) => {
   return (
     <Card className="p-spacing_xs flex flex-col gap-gap_sm" size="sm">
       <div className="flex flex-row items-center justify-left gap-gap_sm">
@@ -32,10 +27,6 @@ export const FeedbackText: React.FC<FeedbackTextProps> = ({ name, text, pfp_imag
     </Card>
   );
 };
-
-interface FeedbackImageProps extends FeedbackBaseProps {
-  image_url: string;
-}
 
 export const FeedbackImage: React.FC<FeedbackImageProps> = ({
   name,
@@ -77,10 +68,6 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
   );
 };
 
-interface TestimonialProps extends FeedbackBaseProps {
-  description?: string;
-}
-
 export const Testimonial: React.FC<TestimonialProps> = ({
   name,
   text,
@@ -88,7 +75,10 @@ export const Testimonial: React.FC<TestimonialProps> = ({
   description,
 }) => {
   return (
-    <Card className="flex flex-col justify-around p-spacing_xs gap-gap_md" size="lg">
+    <Card
+      className="flex flex-col justify-around p-spacing_xs gap-gap_md"
+      size="lg"
+    >
       <div className="flex items-start gap-gap_xs text-white">
         <div className="relative w-12 h-12">
           <Image
@@ -121,7 +111,9 @@ export const Testimonial: React.FC<TestimonialProps> = ({
         </div>
         <div className="text-center">
           <p className="text-body">{name}</p>
-          {description && <p className="text-small opacity-60">{description}</p>}
+          {description && (
+            <p className="text-small opacity-60">{description}</p>
+          )}
         </div>
       </div>
     </Card>

@@ -1,17 +1,17 @@
 "use client";
 
-import { Section } from "../ui/Section";
+import Section from "@/components/ui/Section";
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
 
-interface Features {
+interface FeaturesContent {
   title: string;
   text: string;
   image: string;
 }
 
 const Features: React.FC = () => {
-  const { features2 } = useContent() as { features2: Features };
+  const { features2 } = useContent() as { features2: FeaturesContent };
 
   return (
     <Section className="text-black flex flex-row justify-between">

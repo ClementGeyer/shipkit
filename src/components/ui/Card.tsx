@@ -1,5 +1,3 @@
-"use client";
-
 import { ReactNode } from "react";
 
 interface CardProps {
@@ -8,7 +6,11 @@ interface CardProps {
   size?: "sm" | "md" | "lg";
 }
 
-const Card: React.FC<CardProps> = ({ children, className = "", size = "md" }) => {
+const Card: React.FC<CardProps> = ({
+  children,
+  className = "",
+  size = "md",
+}) => {
   const heightClasses = {
     sm: "h-36 md:h-40 lg:w-48 md:w-36 w-28",
     md: "h-48 md:h-64 lg:w-48 md:w-36 w-28",

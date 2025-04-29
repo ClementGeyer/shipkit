@@ -4,19 +4,7 @@ import { useContent } from "@/context/ContentContext";
 import React from "react";
 import { Prociono } from "next/font/google";
 import ButtonLink from "@/components/ui/ButtonLink";
-
-interface NavButton {
-  name: string;
-  link: string;
-}
-
-interface NavbarContent {
-  companyName: string;
-  buttons: {
-    primary: NavButton;
-    secondary: NavButton;
-  };
-}
+import { NavbarContent } from "@/types";
 
 const prociono = Prociono({
   subsets: ["latin"],

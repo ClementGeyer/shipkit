@@ -1,31 +1,27 @@
 "use client";
 
-import { Section } from "../ui/Section";
+import Section from "@/components/ui/Section";
 import { useContent } from "@/context/ContentContext";
 import Image from "next/image";
-import ButtonLink from "../ui/ButtonLink";
-import Card from "../ui/Card";
+import ButtonLink from "@/components/ui/ButtonLink";
+import Card from "@/components/ui/Card";
+import { NavButton } from "@/types";
 
-interface Button {
-  name: string;
-  link: string;
-}
-
-interface Item {
+interface FeaturesItem {
   name: string;
   text: string;
   image: string;
-  button: Button;
+  button: NavButton;
 }
 
-interface Features2 {
+interface FeaturesContent {
   title: string;
   text: string;
-  items: Item[];
+  items: FeaturesItem[];
 }
 
 const Features2: React.FC = () => {
-  const { features } = useContent() as { features: Features2 };
+  const { features } = useContent() as { features: FeaturesContent };
 
   return (
     <Section className="text-center flex flex-col items-center gap-gap_md">

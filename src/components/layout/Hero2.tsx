@@ -3,19 +3,15 @@
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import ButtonLink from "@/components/ui/ButtonLink";
-import { Section } from "../ui/Section";
-
-interface HeroButton {
-  name: string;
-  link: string;
-}
+import Section from "@/components/ui/Section";
+import { NavButton } from "@/types";
 
 interface HeroContent {
   hook: string;
   description: string;
   buttons: {
-    primary: HeroButton;
-    secondary: HeroButton;
+    primary: NavButton;
+    secondary: NavButton;
   };
 }
 
@@ -48,13 +44,13 @@ const Hero2: React.FC = () => {
       </div>
       <p className="md:text-body text-small text-black">{hero.description}</p>
       <div className="w-[80%]">
-        <video 
-          autoPlay 
-          loop 
-          muted 
-          playsInline 
-          className="w-full h-auto rounded-lg" 
-          src="/placeholder_hero.mp4" 
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="w-full h-auto rounded-lg"
+          src="/placeholder_hero.mp4"
         />
       </div>
     </Section>

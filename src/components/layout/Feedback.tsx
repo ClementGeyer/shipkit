@@ -2,15 +2,11 @@
 
 import { useState, useEffect } from "react";
 import { useContent } from "@/context/ContentContext";
-import { FeedbackText, FeedbackImage } from "../ui/FeedbackElements";
-import { Section } from "../ui/Section";
+import { FeedbackText, FeedbackImage } from "@/components/ui/FeedbackElements";
+import Section from "@/components/ui/Section";
+import { Media } from "@/types";
 
-interface Media {
-  pfp: string;
-  url?: string;
-}
-
-interface FeedbackItem {
+interface FeedbackContent {
   type: "text" | "image";
   name: string;
   text: string;
@@ -19,8 +15,8 @@ interface FeedbackItem {
 }
 
 const Feedback: React.FC = () => {
-  const { feedbacks } = useContent() as { feedbacks: FeedbackItem[] };
-  const [shuffledFeedbacks, setShuffledFeedbacks] = useState<FeedbackItem[]>(feedbacks);
+  const { feedbacks } = useContent() as { feedbacks: FeedbackContent[] };
+  const [shuffledFeedbacks, setShuffledFeedbacks] = useState<FeedbackContent[]>(feedbacks);
 
   useEffect(() => {
     const array = [...feedbacks];

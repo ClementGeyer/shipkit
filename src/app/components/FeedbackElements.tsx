@@ -13,7 +13,7 @@ interface FeedbackTextProps extends FeedbackBaseProps {}
 
 export const FeedbackText: React.FC<FeedbackTextProps> = ({ name, text, pfp_image }) => {
   return (
-    <Card className="p-spacing_xs flex flex-col gap-gap_sm lg:gap-gap_md" size="sm">
+    <Card className="p-spacing_xs flex flex-col gap-gap_sm" size="sm">
       <div className="flex flex-row items-center justify-left gap-gap_sm">
         <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
           <Image
@@ -56,7 +56,7 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
           priority
         />
       </div>
-      <div className="p-spacing_xs flex flex-col gap-gap_sm lg:gap-gap_md">
+      <div className="p-spacing_xs flex flex-col gap-gap_sm">
         <div className="flex flex-row items-center justify-left gap-gap_sm">
           <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 bg-default rounded-full relative">
             <Image

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useContent } from "@/context/ContentContext";
-import Button from "../components/Button";
+import Button from "./Button";
 import { Section } from "../Section";
 
 interface Item {

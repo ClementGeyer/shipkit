@@ -15,6 +15,7 @@
   },
   "hero": {
     "hook": "Launch a professional website quickly, with zero technical skills.",
+    "description": "Join 20.000+ users whove built their dream website.",
     "buttons": {
       "secondary": {
         "name": "Try It For Free",
@@ -25,20 +26,33 @@
         "link": "/playground"
       }
     },
-    "description": "Join 20.000+ users whove built their dream website.",
     "media": {
-      "type": "image",
-      "url": "/images/hero.jpg"
+      "type": "video",
+      "alt": "hero",
+      "url": "/placeholder_hero.mp4"
     }
   },
   "features": {
+    "title": "Why do we use Stripe?",
+    "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
+    "media": {
+      "type": "image",
+      "alt": "features2",
+      "url": "/placeholder_features2.png"
+    }
+  },
+  "features2": {
     "title": "Why do we use Stripe?",
     "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
     "items": [
       {
         "name": "Stripe",
         "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
-        "image": "/placeholder_features2.png",
+        "media": {
+          "type": "video",
+          "alt": "features2",
+          "url": "/placeholder_hero.mp4"
+        },
         "button": {
           "name": "Read more",
           "link": "/read-more"
@@ -47,7 +61,11 @@
       {
         "name": "Stripe",
         "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
-        "image": "/placeholder_features2.png",
+        "media": {
+          "type": "image",
+          "alt": "features2",
+          "url": "/placeholder_features2.png"
+        },
         "button": {
           "name": "Read more",
           "link": "/read-more"
@@ -55,205 +73,168 @@
       }
     ]
   },
-  "features2": {
-    "title": "Why do we use Stripe?",
-    "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
-    "image": "/placeholder_features2.png"
-  },
-  "features_old": [
-    {
-      "name": "Billing",
-      "items": [
-        {
-          "name": "Stripe",
-          "image": "/placeholder_features.svg",
-          "text": "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers."
-        },
-        {
-          "name": "Explanation",
-          "image": "/placeholder_features.svg",
-          "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated, allowing them to complete the process safely. Once confirmed, access to the purchased service or product is granted immediately."
-        },
-        {
-          "name": "Why Choose Stripe?",
-          "image": "/placeholder_features.svg",
-          "text": "Stripe offers robust security, seamless integration, and support for multiple currencies. With instant payouts, fraud protection, and a user-friendly interface, it's the preferred choice for businesses of all sizes looking for a reliable payment solution."
-        }
-      ]
-    },
-    {
-      "name": "Authentication",
-      "items": [
-        {
-          "name": "OAuth & Social Login",
-          "image": "/placeholder_features.svg",
-          "text": "Allow users to sign in seamlessly using their Google, Facebook, or GitHub accounts. OAuth authentication enhances security while reducing friction for users."
-        },
-        {
-          "name": "Email & Password",
-          "image": "/placeholder_features.svg",
-          "text": "A classic authentication method where users sign up with an email and password. Includes features like password reset and email verification for security."
-        },
-        {
-          "name": "Two-Factor Authentication (2FA)",
-          "image": "/placeholder_features.svg",
-          "text": "Enhance security with an extra layer of protection. Users receive a one-time code via email or SMS before accessing their account."
-        }
-      ]
-    },
-    {
-      "name": "Emailing",
-      "items": [
-        {
-          "name": "Transactional Emails",
-          "image": "/placeholder_features.svg",
-          "text": "Send automated emails for confirmations, password resets, and important notifications. Integrated with providers like SendGrid or Mailgun."
-        },
-        {
-          "name": "Marketing Campaigns",
-          "image": "/placeholder_features.svg",
-          "text": "Create and send targeted email campaigns to engage users. Track open rates and optimize email performance."
-        },
-        {
-          "name": "Email Templates",
-          "image": "/placeholder_features.svg",
-          "text": "Use pre-designed or custom email templates to maintain brand consistency across all communications."
-        }
-      ]
-    }
-  ],
-  "feedbacks": [
-    {
-      "type": "text",
+  "feedbacks": {
+    "text" : [{
       "name": "Lucas B.",
       "description": "Founder of CEO",
       "text": "Sleek design, simple setup, and instant results. WebQuick is the best!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=6519541"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url": "https://i.pravatar.cc/150?u=6519541"
       }
     },
     {
-      "type": "text",
       "name": "Sophia L.",
       "description": "",
       "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity.",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=98498415"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url": "https://i.pravatar.cc/150?u=98498415"
       }
     },
     {
-      "type": "text",
       "name": "David M.",
       "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=879646m"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url": "https://i.pravatar.cc/150?u=879646m"
       }
     },
     {
-      "type": "text",
       "name": "David M.",
       "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=41954"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url": "https://i.pravatar.cc/150?u=41954"
       }
     },
     {
-      "type": "text",
       "name": "David M.",
       "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=564196846"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=564196846"
       }
     },
     {
-      "type": "text",
       "name": "David M.",
       "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=494962"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=494962"
       }
     },
     {
-      "type": "text",
       "name": "David M.",
       "description": "",
       "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media": {
-        "url": "",
-        "pfp": "https://i.pravatar.cc/150?u=59491295"
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=59491295"
       }
-    },
-    {
-      "type": "image",
+    }],
+    "image": [{
       "name": "Emma T.",
       "description": "",
       "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=757637867"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
     },
     {
-      "type": "image",
       "name": "Olivia P.",
       "description": "",
       "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=5449465165"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
     },
     {
-      "type": "image",
       "name": "Michael S.",
       "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=54654641"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
     },
     {
-      "type": "image",
       "name": "Michael S.",
       "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=1549545"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
     },
     {
-      "type": "image",
       "name": "Michael S.",
       "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=65419849"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
     },
     {
-      "type": "image",
       "name": "Michael S.",
       "description": "",
       "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
       "media": {
-        "url": "/placeholder_feedback.png",
-        "pfp": "https://i.pravatar.cc/150?u=16598419"
+        "type": "image",
+        "alt": "features2",
+        "url":  "/placeholder_feedback.png"
+      },
+      "media_pfp": {
+        "type": "image",
+        "alt": "features2",
+        "url":  "https://i.pravatar.cc/150?u=757637867"
       }
-    }
-  ],
+    }]
+  },
   "faq": [
     {
       "question": "How do I create an account?",

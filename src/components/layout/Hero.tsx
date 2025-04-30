@@ -4,7 +4,8 @@ import { useContent } from "@/context/ContentContext";
 import React from "react";
 import ButtonLink from "@/components/ui/ButtonLink";
 import Section from "@/components/ui/Section";
-import { NavButton } from "@/types";
+import Media from "@/components/ui/Media";
+import { MediaContent, NavButton } from "@/types";
 
 interface HeroContent {
   hook: string;
@@ -13,6 +14,7 @@ interface HeroContent {
     primary: NavButton;
     secondary: NavButton;
   };
+  media: MediaContent;
 }
 
 const Hero: React.FC = () => {
@@ -20,7 +22,7 @@ const Hero: React.FC = () => {
 
   return (
     <Section className="flex flex-col items-start">
-      <h1 className="md:text-hero text-title flex justify-between text-black relative leading-tight xl:w-2/3 lg:w-[80%] pb-spacing_xs">
+      <h1 className="md:text-hero text-title flex text-black xl:w-2/3 lg:w-[80%] pb-spacing_xs">
         {hero.hook}
       </h1>
 
@@ -46,13 +48,11 @@ const Hero: React.FC = () => {
         </div>
 
         <div className="xl:w-[50%] lg:w-[40%] w-[35%]">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="w-full h-auto rounded-lg"
-            src="/placeholder_hero.mp4"
+          <Media
+            type={hero.media.type}
+            alt={hero.media.alt}
+            url={hero.media.url}
+            className="rounded-md"
           />
         </div>
       </div>

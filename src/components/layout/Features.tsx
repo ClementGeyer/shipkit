@@ -1,32 +1,32 @@
 "use client";
 
 import Section from "@/components/ui/Section";
+import Media from "@/components/ui/Media";
 import { useContent } from "@/context/ContentContext";
-import Image from "next/image";
+import { MediaContent } from "@/types";
 
 interface FeaturesContent {
   title: string;
   text: string;
-  image: string;
+  media: MediaContent;
 }
 
 const Features: React.FC = () => {
-  const { features2 } = useContent() as { features2: FeaturesContent };
+  const { features } = useContent() as { features: FeaturesContent };
 
   return (
     <Section className="text-black flex flex-row justify-between">
       <div className="flex flex-col gap-gap_lg my-12">
-        <h1 className="text-heading font-bold">{features2.title}</h1>
-        <p className="text-body w-2/3">{features2.text}</p>
+        <h1 className="text-heading font-bold">{features.title}</h1>
+        <p className="text-body w-2/3">{features.text}</p>
       </div>
-      <Image
-        src={features2.image}
-        alt="feature_image"
-        className="w-full h-auto rounded-lg"
-        width={600}
-        height={600}
-        priority
-      />
+      <div className="w-full lg:h-36 h-24 relative rounded-t-sm md:rounded-t-lg overflow-hidden">
+        <Media
+          type={features.media.type}
+          alt={features.media.alt}
+          url={features.media.url}
+        />
+      </div>
     </Section>
   );
 };

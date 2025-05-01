@@ -15,7 +15,7 @@ export default function Page() {
       <hr className="bg-black h-1" />
       <Hero />
       <hr className="bg-black h-1" />
-      <Hero2 />
+      <Hero2 highlight />
       <hr className="bg-black h-1" />
       <Features />
       <hr className="bg-black h-1" />

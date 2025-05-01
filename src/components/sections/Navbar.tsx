@@ -2,22 +2,24 @@
 
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import { Prociono } from "next/font/google";
 import ButtonLink from "@/components/ui/ButtonLink";
+import Media from "@/components/ui/Media";
 import { NavbarContent } from "@/types";
-
-const prociono = Prociono({
-  subsets: ["latin"],
-  weight: "400",
-});
+import { siteConfig } from "@/config/site";
 
 const Navbar: React.FC = () => {
   const { navbar } = useContent() as { navbar: NavbarContent };
 
   return (
     <section className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
-      <div className={prociono.className}>
-        <h1 className="text-heading text-black">{navbar.companyName}</h1>
+      <div className="w-64 h-12 relative">
+        <a href={siteConfig.url}>
+          <Media
+            type="image"
+            url="/logo.png"
+            alt="logo"
+          />
+        </a>
       </div>
       <div className="grid grid-flow-col gap-spacing_xs">
         <a

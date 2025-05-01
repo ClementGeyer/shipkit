@@ -8,6 +8,6 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   title: "ShipKit",
   description: "NextJS Boilerplate using Prisma, Lucia...",
-  url: "https://www.myawesomesite.com",
+  url: "https://localhost:3000",
   author: "Your Name",
 };

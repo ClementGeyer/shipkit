@@ -34,7 +34,7 @@ const Media: React.FC<MediaProps> = ({
           src={url}
           alt={alt}
           fill
-          className={`object-cover ${className}`}
+          className={`w-full h-full object-cover ${className}`}
           priority
           sizes="100vw"
         />

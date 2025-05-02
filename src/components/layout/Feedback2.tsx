@@ -67,11 +67,11 @@ const Feedback2: React.FC = () => {
   return (
     <Section>
       <div className="relative w-full overflow-hidden group">
-        <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-gradient-to-r from-background to-transparent" />
-        <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-gradient-to-l from-background to-transparent" />
+        <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,theme(colors.background),hsla(0,0%,100%,0))]" />
+        <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,hsla(0,0%,100%,0),theme(colors.background))]" />
 
         <div className="flex gap-gap_md lg:gap-gap_lg animate-scroll w-max group-hover:[animation-play-state:paused]">
-          {feedbacks.text.map((item, idx) => (
+          {[...feedbacks.text, ...feedbacks.text].map((item, idx) => (
             <FeedbackItem
               key={idx}
               name={item.name}

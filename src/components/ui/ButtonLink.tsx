@@ -20,7 +20,7 @@ const ButtonLink: React.FC<ButtonLinkProps> = ({
     const styleClasses: Record<ButtonStyle, string> = {
       primary: invert
         ? "bg-default text-primary hover:bg-default/90"
-        : "bg-primary text-default hover:bg-primary/90",
+        : "bg-primary text-white hover:bg-primary/90",
       outline: invert
         ? "bg-transparent text-white hover:bg-white hover:text-primary"
         : "border-primary text-primary bg-transparent hover:border-primary hover:bg-primary/90 hover:text-white",

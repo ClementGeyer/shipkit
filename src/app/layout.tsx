@@ -21,7 +21,7 @@ export default async function RootLayout({
   return (
     <html lang="en" data-theme="light">
       <body className={poppins.className}>
-        <main className="h-fit min-h-[70vh] text-poppins">
+        <main className="h-fit min-h-[70vh] text-poppins bg-background">
           {children}
         </main>
       </body>

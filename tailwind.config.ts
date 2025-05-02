@@ -13,8 +13,7 @@ const config: Config = {
         primary: "#101B4B",
         secondary: "#F20EC1",
         secondarydark: "#FF8CF0",
-        background: "#FDF7FD",
-        default: "#FFFFFF"
+        background: "#FFFFFF",
       },
       spacing: {
         spacing_xs: spacing.xs,
@@ -34,16 +33,7 @@ const config: Config = {
         title: fontSize.sectionTitle,
         heading: fontSize.heading,
         hero: fontSize.hero,
-      },
-      keyframes: {
-        scroll: {
-          '0%': { transform: 'translateX(0%)' },
-          '100%': { transform: 'translateX(-50%)' },
-        },
-      },
-      animation: {
-        scroll: 'scroll 90s linear infinite',
-      },
+      }
     },
   },
   plugins: [

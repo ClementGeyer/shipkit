@@ -255,12 +255,24 @@
   ],
   "footer": {
     "newsletterText": "Stay Ahead with the Latest Updates — Subscribe Now!",
-    "socialLinks": {
-      "youtube": "https://facebook.com",
-      "twitter": "https://twitter.com",
-      "linkedin": "https://linkedin.com",
-      "instagram": "https://instagram.com"
-    },
+    "socialLinks": [
+      {
+        "name": "YouTube",
+        "url": "https://youtube.com"
+      },
+      {
+        "name": "Twitter",
+        "url": "https://twitter.com"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com"
+      }
+    ],
     "copyright": "Copright © 2022-2025 WebQuick Inc."
   }
 }

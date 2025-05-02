@@ -4,6 +4,7 @@ import { ButtonLinkProps, ButtonSize, ButtonStyle } from "@/types";
 const ButtonLink: React.FC<ButtonLinkProps> = ({
   label,
   href,
+  onClick,
   style,
   size = "md",
   invert = false,
@@ -28,15 +29,18 @@ const ButtonLink: React.FC<ButtonLinkProps> = ({
     return `btn ${sizeClasses[size]} ${styleClasses[style]} ${className}`;
   };
 
+  if (href) {
+    return (
+      <Link href={href} className={getButtonStyle()}>
+        {label}
+      </Link>
+    );
+  }
+
   return (
-    <Link
-      href={href}
-      className={getButtonStyle()}
-      passHref
-      legacyBehavior={false}
-    >
+    <button type = "button" onClick={onClick} className={getButtonStyle()}>
       {label}
-    </Link>
+    </button>
   );
 };
 

@@ -11,7 +11,7 @@ const Navbar: React.FC = () => {
   const { navbar } = useContent() as { navbar: NavbarContent };
 
   return (
-    <section className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
+    <header className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
       <div className="w-64 h-12 relative">
         <a href={siteConfig.url}>
           <Media
@@ -35,7 +35,7 @@ const Navbar: React.FC = () => {
           size="lg"
         />
       </div>
-    </section>
+    </header>
   );
 };
 

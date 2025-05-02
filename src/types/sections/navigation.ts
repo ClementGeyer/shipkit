@@ -13,14 +13,12 @@ export interface NavbarContent {
 }
 
 interface SocialLinks {
-  twitter: string;
-  linkedin: string;
-  youtube: string;
-  instagram: string;
+  name: string;
+  url: string;
 }
 
 export interface FooterContent {
   newsletterText: string;
-  socialLinks: SocialLinks;
+  socialLinks: SocialLinks[];
   copyright: string;
 }

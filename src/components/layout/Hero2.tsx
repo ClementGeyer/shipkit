@@ -17,7 +17,7 @@ interface HeroContent {
   media: MediaContent;
 }
 
-interface Hero2Props {
+interface HeroProps {
   highlight?: boolean;
 }
 
@@ -28,14 +28,14 @@ function splitInHalf(str: string): [string, string] {
   return [str.slice(0, index).trim(), str.slice(index).trim()];
 }
 
-const Hero2: React.FC<Hero2Props> = ({ highlight = false }) => {
+const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
   const { hero } = useContent() as { hero: HeroContent };
 
   const [firstPart, secondPart] = splitInHalf(hero.hook);
 
   return (
     <Section className="text-center flex flex-col items-center">
-      <h1 className="md:text-hero text-title flex items-center text-black relative leading-tight">
+      <h1 className="md:text-hero text-title flex md:flex-row flex-col items-center text-black relative leading-tight">
         {highlight ? (
           <>
             {firstPart}
@@ -47,22 +47,21 @@ const Hero2: React.FC<Hero2Props> = ({ highlight = false }) => {
           <>{hero.hook}</>
         )}
       </h1>
-      <div className="xl:my-spacing_md md:my-spacing_sm my-spacing_xs grid grid-flow-col gap-gap_md">
+      <div className="md:my-spacing_sm my-spacing_xs grid grid-flow-col gap-gap_md">
         <ButtonLink
           label={hero.buttons.secondary.name}
           href={hero.buttons.secondary.link}
           style="outline"
-          size="lg"
         />
         <ButtonLink
           label={hero.buttons.primary.name}
           href={hero.buttons.primary.link}
           style="primary"
-          size="lg"
+
         />
       </div>
-      <p className="md:text-body text-small text-black">{hero.description}</p>
-      <div className="w-[60%]">
+      <p className="lg:text-body md:text-small text-extraSmall text-black">{hero.description}</p>
+      <div className="lg:w-[80%] md:w-[70%] w-[90%]">
         <Media
           type={hero.media.type}
           alt={hero.media.alt}

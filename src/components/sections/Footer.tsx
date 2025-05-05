@@ -12,7 +12,7 @@ interface FooterComponentProps {
 const Footer: React.FC<FooterComponentProps> = ({ footer }) => {
   return (
     <footer className="lg:px-spacing_md md:px-spacing_sm px-spacing_xs text-black">
-      <div className="flex flex-row justify-between items-center my-spacing_xs">
+      <div className="flex md:flex-row flex-col justify-between items-center my-spacing_xs gap-gap_md">
         <a href={siteConfig.url}>
           <div className="flex flex-col">
             <div className="flex h-fit items-center gap-gap_sm">

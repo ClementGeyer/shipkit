@@ -39,7 +39,12 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
   return (
     <Card>
       <div className="w-full lg:h-24 h-16 relative">
-        <Media type={media.type} alt={media.alt} url={media.url} />
+        <Media
+          type={media.type}
+          alt={media.alt}
+          url={media.url}
+          className="rounded-t-md"
+        />
       </div>
       <div className="p-spacing_xs flex flex-col gap-gap_sm">
         <div className="flex flex-row items-center justify-left gap-gap_sm">
@@ -70,7 +75,7 @@ const Feedback: React.FC = () => {
 
   return (
     <Section>
-      <div className="flex flex-wrap justify-center items-center gap-gap_md lg:gap-gap_lg">
+      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
         {feedbacks.text.map((item, idx) => (
           <FeedbackText
             key={idx}

@@ -15,16 +15,17 @@ const Features: React.FC = () => {
   const { features } = useContent() as { features: FeaturesContent };
 
   return (
-    <Section className="text-black flex flex-row justify-between">
-      <div className="flex flex-col gap-gap_lg my-12">
+    <Section className="text-black flex md:flex-row flex-col justify-between my-12 gap-gap_sm">
+      <div className="md:text-left text-center flex flex-1 flex-col gap-gap_lg">
         <h1 className="text-heading font-bold">{features.title}</h1>
-        <p className="text-body w-2/3">{features.text}</p>
+        <p className="text-body md:w-2/3">{features.text}</p>
       </div>
-      <div className="w-[70%] relative rounded-t-sm md:rounded-t-lg overflow-hidden">
+      <div className="md:w-[30%] w-full h-48 relative overflow-hidden">
         <Media
           type={features.media.type}
           alt={features.media.alt}
           url={features.media.url}
+          className="rounded-sm md:rounded-lg"
         />
       </div>
     </Section>

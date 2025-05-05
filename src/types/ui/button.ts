@@ -1,7 +1,7 @@
 import { ReactNode, MouseEventHandler } from "react";
 
 export type ButtonStyle = "primary" | "outline";
-export type ButtonSize = "sm" | "md" | "lg";
+export type ButtonSize = "sm" | "lg";
 
 export interface ButtonLinkProps {
   label: ReactNode | string;

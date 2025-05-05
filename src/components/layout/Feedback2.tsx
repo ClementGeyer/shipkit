@@ -18,7 +18,7 @@ export const FeedbackItem: React.FC<FeedbackTextProps> = ({
       className="flex flex-col justify-around p-spacing_xs gap-gap_md"
       size="lg"
     >
-      <div className="flex items-start gap-gap_xs text-white">
+      <div className="flex gap-gap_xs text-white">
         <div className="relative w-12 h-12">
           <Image
             src="/quotes.svg"
@@ -37,7 +37,7 @@ export const FeedbackItem: React.FC<FeedbackTextProps> = ({
           />
         </div>
       </div>
-      <div className="flex flex-col items-center gap-gap_sm">
+      <div className="lg:mt-10 flex flex-col items-center gap-gap_sm">
         <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 relative">
           <Media
             type={media_pfp.type}
@@ -70,7 +70,7 @@ const Feedback2: React.FC = () => {
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,theme(colors.background),hsla(0,0%,100%,0))]" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,hsla(0,0%,100%,0),theme(colors.background))]" />
 
-        <div className="flex gap-gap_md lg:gap-gap_lg animate-scroll w-max group-hover:[animation-play-state:paused]">
+        <div className="md:gap-gap_md gap-gap_xs flex animate-scroll w-max group-hover:[animation-play-state:paused]">
           {[...feedbacks.text, ...feedbacks.text].map((item, idx) => (
             <FeedbackItem
               key={idx}

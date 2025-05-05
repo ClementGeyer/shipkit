@@ -27,28 +27,28 @@ const Features2: React.FC = () => {
     <Section className="text-black text-center flex flex-col items-center gap-gap_md">
       <h1 className="text-heading font-bold">{features2.title}</h1>
       <p className="text-body xl:w-[60%]">{features2.text}</p>
-      <div className="flex flex-row gap-gap_lg mt-8">
+      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-row mt-8">
         {features2.items.map((item, idx) => (
           <Card key={idx} className="flex flex-col text-white" size="lg">
-            <div className="w-full lg:h-36 h-24 relative rounded-t-sm md:rounded-t-lg overflow-hidden">
+            <div className="w-full lg:h-36 md:h-24 h-16 relative rounded-t-sm md:rounded-t-lg overflow-hidden">
               <Media
                 type={item.media.type}
                 alt={item.media.alt}
                 url={item.media.url}
               />
             </div>
-            <div className="flex flex-col justify-between flex-grow p-4">
-              <div className="flex flex-col gap-gap_sm">
-                <h1 className="text-title">{item.name}</h1>
-                <p className="opacity-60 text-small">{item.text}</p>
+            <div className="flex flex-col justify-between flex-grow md:p-4 p-2 gap-gap_md">
+              <div className="flex flex-col md:gap-gap_sm gap-gap_xs">
+                <h1 className="lg:text-title text-body">{item.name}</h1>
+                <p className="opacity-60 lg:text-body md:text-small text-extraSmall">{item.text}</p>
               </div>
-              <div className="flex justify-end w-full">
+              <div className="flex md:justify-end justify-center w-full">
                 <ButtonLink
                   label={item.button.name}
                   href={item.button.link}
                   style="outline"
-                  size="md"
                   invert
+                  size="sm"
                 />
               </div>
             </div>

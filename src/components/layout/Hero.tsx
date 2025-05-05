@@ -21,14 +21,14 @@ const Hero: React.FC = () => {
   const { hero } = useContent() as { hero: HeroContent };
 
   return (
-    <Section className="flex flex-col items-start">
-      <h1 className="md:text-hero text-title flex text-black xl:w-2/3 lg:w-[80%] mb-spacing_md">
+    <Section className="flex flex-col">
+      <h1 className="xl:w-2/3 lg:w-[80%] md:text-hero md:text-left md:mb-spacing_md mb-spacing_xs text-center text-title text-black">
         {hero.hook}
       </h1>
 
-      <div className="w-full flex justify-between items-center">
-        <div className="flex flex-col 2xl:mt-spacing_md 2xl:ml-spacing_lg">
-          <p className="md:text-body text-extraSmall text-black">
+      <div className="md:flex-row w-full flex flex-col justify-between items-center">
+        <div className="md:mb-0 mb-spacing_xs flex flex-col items-center justify-center w-full">
+          <p className="lg:text-body md:text-small text-extraSmall text-black">
             {hero.description}
           </p>
           <div className="flex md:gap-gap_lg gap-gap_sm mt-1">
@@ -36,18 +36,16 @@ const Hero: React.FC = () => {
               label={hero.buttons.secondary.name}
               href={hero.buttons.secondary.link}
               style="outline"
-              size="lg"
             />
             <ButtonLink
               label={hero.buttons.primary.name}
               href={hero.buttons.primary.link}
               style="primary"
-              size="lg"
             />
           </div>
         </div>
 
-        <div className="xl:w-[50%] lg:w-[40%] w-[35%]">
+        <div className="xl:w-full lg:w-[80%] md:w-[70%] w-[90%]">
           <Media
             type={hero.media.type}
             alt={hero.media.alt}

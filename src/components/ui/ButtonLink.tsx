@@ -6,15 +6,14 @@ const ButtonLink: React.FC<ButtonLinkProps> = ({
   href,
   onClick,
   style,
-  size = "md",
+  size = "lg",
   invert = false,
   className = "",
 }) => {
   const getButtonStyle = (): string => {
     const sizeClasses: Record<ButtonSize, string> = {
-      lg: "rounded-md lg:min-w-48 lg:max-w-48 md:min-w-40 md:max-w-40 min-w-26 max-w-26 md:min-h-12 md:max-h-12 min-h-8 max-h-8 text-small md:text-body",
-      md: "rounded-sm lg:min-w-28 lg:max-w-24 md:min-w-24 md:max-w-28 min-w-18 max-w-18 md:min-h-10 md:max-h-10 min-h-7 max-h-7 text-small",
-      sm: "rounded-sm min-w-22 max-w-22 min-h-7 max-h-7 text-extraSmall md:text-small",
+      lg: "lg:min-w-48 lg:max-w-48 md:min-w-28 md:max-w-28 min-w-22 max-w-22 lg:min-h-12 lg:max-h-12 md:min-h-10 md:max-h-10 min-h-7 max-h-7 lg:rounded-md rounded-sm lg:text-body md:text-small sm:text-extraSmall",
+      sm: "rounded-sm lg:min-w-28 lg:max-w-28 min-w-22 max-w-22 lg:min-h-10 lg:max-h-10 min-h-7 max-h-7 text-extraSmall md:text-small",
     };
 
     const styleClasses: Record<ButtonStyle, string> = {

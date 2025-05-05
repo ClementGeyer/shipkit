@@ -30,7 +30,7 @@ const Features2: React.FC = () => {
       <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-row mt-8">
         {features2.items.map((item, idx) => (
           <Card key={idx} className="flex flex-col text-white" size="lg">
-            <div className="w-full lg:h-36 md:h-24 h-16 relative rounded-t-sm md:rounded-t-lg overflow-hidden">
+            <div className="w-full lg:h-36 md:h-24 h-16 relative rounded-t-md overflow-hidden">
               <Media
                 type={item.media.type}
                 alt={item.media.alt}

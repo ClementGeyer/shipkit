@@ -20,7 +20,7 @@ const Features: React.FC = () => {
         <h1 className="text-heading font-bold">{features.title}</h1>
         <p className="text-body md:w-2/3">{features.text}</p>
       </div>
-      <div className="md:w-[30%] w-full h-48 relative overflow-hidden">
+      <div className="md:w-[30%] w-[full] h-32 relative overflow-hidden">
         <Media
           type={features.media.type}
           alt={features.media.alt}

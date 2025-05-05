@@ -61,7 +61,7 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
         />
       </div>
       <p className="lg:text-body md:text-small text-extraSmall text-black">{hero.description}</p>
-      <div className="lg:w-[80%] md:w-[70%] w-[90%]">
+      <div className="xl:w-[60%] lg:w-[70%] md:w-[80%] w-[90%]">
         <Media
           type={hero.media.type}
           alt={hero.media.alt}

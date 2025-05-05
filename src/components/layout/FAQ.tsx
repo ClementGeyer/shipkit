@@ -27,7 +27,7 @@ const FAQ: React.FC = () => {
   const { faq } = useContent() as { faq: FAQContent[] };
 
   return (
-    <Section className="flex flex-col items-center gap-spacing_xs lg:mx-spacing_lg">
+    <Section className="flex flex-col items-center gap-spacing_xs xl:mx-spacing_lg">
       {faq.map((item, index) => (
         <FAQItem key={index} question={item.question} answer={item.answer} />
       ))}

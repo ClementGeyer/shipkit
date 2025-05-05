@@ -37,13 +37,13 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
   media_pfp,
 }) => {
   return (
-    <Card>
+    <Card size="sm">
       <div className="w-full lg:h-24 h-16 relative">
         <Media
           type={media.type}
           alt={media.alt}
           url={media.url}
-          className="rounded-t-md"
+          className="lg:rounded-t-lg rounded-t-md"
         />
       </div>
       <div className="p-spacing_xs flex flex-col gap-gap_sm">

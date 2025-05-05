@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
 
   return (
     <Section className="flex flex-col">
-      <h1 className="xl:w-2/3 lg:w-[80%] md:text-hero md:text-left md:mb-spacing_md mb-spacing_xs text-center text-title text-black">
+      <h1 className="xl:w-2/3 lg:w-[80%] md:text-hero md:text-left xl:mb-spacing_md mb-spacing_xs text-center text-title text-black">
         {hero.hook}
       </h1>
 

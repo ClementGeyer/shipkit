@@ -18,9 +18,9 @@ const Features: React.FC = () => {
     <Section className="text-black flex md:flex-row flex-col justify-between my-12 gap-gap_sm">
       <div className="md:text-left text-center flex flex-1 flex-col gap-gap_lg">
         <h1 className="text-heading font-bold">{features.title}</h1>
-        <p className="text-body md:w-2/3">{features.text}</p>
+        <p className="text-body lg:w-2/3">{features.text}</p>
       </div>
-      <div className="md:w-[30%] w-[full] h-32 relative overflow-hidden">
+      <div className="md:w-[45%] w-full lg:h-64 md:h-48 h-32 relative overflow-hidden">
         <Media
           type={features.media.type}
           alt={features.media.alt}

@@ -37,7 +37,7 @@ export const FeedbackItem: React.FC<FeedbackTextProps> = ({
           />
         </div>
       </div>
-      <div className="lg:mt-10 flex flex-col items-center gap-gap_sm">
+      <div className="lg:mt-spacing_sm flex flex-col items-center gap-gap_sm">
         <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 relative">
           <Media
             type={media_pfp.type}

@@ -10,7 +10,7 @@ import Hero from "@/components/layout/Hero";
 
 export default function Page() {
   return (
-    <div className="">
+    <div>
       <Navbar />
       <hr className="bg-black h-1" />
       <Hero />

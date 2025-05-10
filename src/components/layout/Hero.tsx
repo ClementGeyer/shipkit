@@ -26,8 +26,8 @@ const Hero: React.FC = () => {
         {hero.hook}
       </h1>
 
-      <div className="md:flex-row w-full flex flex-col justify-between items-center">
-        <div className="md:mb-0 mb-spacing_xs flex flex-col items-center justify-center w-full">
+      <div className="md:flex-row md:gap-gap_lg w-full flex flex-col justify-between items-center">
+        <div className="md:mb-0 mb-spacing_xs flex flex-[5] flex-col gap-gap_sm items-center justify-center w-full">
           <p className="lg:text-body md:text-small text-extraSmall text-black">
             {hero.description}
           </p>
@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
           </div>
         </div>
 
-        <div className="xl:w-full lg:w-[80%] md:w-[70%] w-[90%]">
+        <div className="md:mx-0 mx-8 flex-[4]">
           <Media
             type={hero.media.type}
             alt={hero.media.alt}

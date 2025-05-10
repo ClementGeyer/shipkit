@@ -24,20 +24,18 @@ const Features2: React.FC = () => {
   const { features2 } = useContent() as { features2: FeaturesContent };
 
   return (
-    <Section className="text-black text-center flex flex-col items-center gap-gap_md">
+    <Section className="text-black text-center flex flex-col items-center gap-gap_sm">
       <h1 className="text-heading font-bold">{features2.title}</h1>
       <p className="text-body xl:w-[60%]">{features2.text}</p>
-      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-row mt-spacing_sm">
+      <div className="lg:gap-gap_lg lg:mt-spacing_sm md:mt-spacing_xs md:gap-gap_md gap-gap_xs flex flex-row">
         {features2.items.map((item, idx) => (
           <Card key={idx} className="flex flex-col text-white" size="lg">
-            <div className="w-full lg:h-36 md:h-24 h-16 relative overflow-hidden">
-              <Media
-                type={item.media.type}
-                alt={item.media.alt}
-                url={item.media.url}
-                className="lg:rounded-t-lg rounded-t-md"
-              />
-            </div>
+            <Media
+              type={item.media.type}
+              alt={item.media.alt}
+              url={item.media.url}
+              className="lg:rounded-t-lg rounded-t-md"
+            />
             <div className="flex flex-col justify-between flex-grow md:p-spacing_xs p-2 gap-gap_md">
               <div className="flex flex-col md:gap-gap_sm gap-gap_xs">
                 <h1 className="lg:text-title text-body">{item.name}</h1>

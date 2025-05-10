@@ -47,7 +47,7 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
           <>{hero.hook}</>
         )}
       </h1>
-      <div className="md:my-spacing_sm my-spacing_xs grid grid-flow-col gap-gap_md">
+      <div className="md:my-spacing_xs my-spacing_xs grid grid-flow-col gap-gap_md">
         <ButtonLink
           label={hero.buttons.secondary.name}
           href={hero.buttons.secondary.link}
@@ -60,8 +60,8 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
 
         />
       </div>
-      <p className="lg:text-body md:text-small text-extraSmall text-black">{hero.description}</p>
-      <div className="xl:w-[60%] lg:w-[70%] md:w-[80%] w-[90%]">
+      <p className="lg:text-body md:text-small text-extraSmall text-black mb-1">{hero.description}</p>
+      <div className="2xl:mx-80 lg:mx-36 md:mx-16 mx-8">
         <Media
           type={hero.media.type}
           alt={hero.media.alt}

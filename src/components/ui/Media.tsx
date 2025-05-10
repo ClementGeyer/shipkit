@@ -33,10 +33,10 @@ const Media: React.FC<MediaProps> = ({
         <Image
           src={url}
           alt={alt}
-          fill
-          className={`w-full h-full object-cover ${className}`}
-          priority
-          sizes="100vw"
+          className={`w-full ${className}`}
+          priority={true}
+          width={500}
+          height={500}
         />
       );
     }

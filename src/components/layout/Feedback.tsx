@@ -38,14 +38,12 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
 }) => {
   return (
     <Card size="sm">
-      <div className="w-full lg:h-24 h-16 relative">
-        <Media
-          type={media.type}
-          alt={media.alt}
-          url={media.url}
-          className="lg:rounded-t-lg rounded-t-md"
-        />
-      </div>
+      <Media
+        type={media.type}
+        alt={media.alt}
+        url={media.url}
+        className="lg:rounded-t-lg rounded-t-md"
+      />
       <div className="p-spacing_xs flex flex-col gap-gap_sm">
         <div className="flex flex-row items-center justify-left gap-gap_sm">
           <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 relative">

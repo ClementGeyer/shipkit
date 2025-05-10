@@ -24,7 +24,7 @@ const Navbar: React.FC = () => {
           />
         </a>
       </div>
-      <div className="grid grid-flow-col gap-gap_lg">
+      <div className="grid grid-flow-col md:gap-gap_lg gap-gap_sm">
         <a
           href={navbar.buttons.secondary.link}
           className="md:text-body text-extraSmall relative flex items-center text-primary before:absolute before:inset-x-0 before:bottom-0 before:h-[2px] before:bg-primary before:w-0 before:transition-all before:duration-300 hover:before:w-full"

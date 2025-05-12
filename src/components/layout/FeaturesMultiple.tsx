@@ -7,7 +7,7 @@ import Card from "@/components/ui/Card";
 import { NavButton, MediaContent } from "@/types";
 import Media from "@/components/ui/Media";
 
-interface FeaturesItem {
+interface FeatureItem {
   name: string;
   text: string;
   media: MediaContent;
@@ -17,18 +17,18 @@ interface FeaturesItem {
 interface FeaturesContent {
   title: string;
   text: string;
-  items: FeaturesItem[];
+  items: FeatureItem[];
 }
 
-const Features2: React.FC = () => {
-  const { features2 } = useContent() as { features2: FeaturesContent };
+const FeaturesMultiple: React.FC = () => {
+  const { featuresmultiple } = useContent() as { featuresmultiple: FeaturesContent };
 
   return (
     <Section className="text-black text-center flex flex-wrap flex-col justify-center items-center gap-gap_sm">
-      <h1 className="text-heading font-bold">{features2.title}</h1>
-      <p className="text-body xl:w-[60%] mb-spacing_xs">{features2.text}</p>
+      <h1 className="text-heading font-bold">{featuresmultiple.title}</h1>
+      <p className="text-body xl:w-[60%] mb-spacing_xs">{featuresmultiple.text}</p>
       <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
-        {features2.items.map((item, idx) => (
+        {featuresmultiple.items.map((item, idx) => (
           <Card key={idx} className="flex flex-col text-white" size="lg">
             <Media
               type={item.media.type}
@@ -58,4 +58,4 @@ const Features2: React.FC = () => {
   );
 };
 
-export default Features2;
+export default FeaturesMultiple;

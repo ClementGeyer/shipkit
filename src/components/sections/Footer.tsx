@@ -5,11 +5,11 @@ import Image from "next/image";
 import { siteConfig } from "@/config/site";
 import { FooterContent } from "@/types";
 
-interface FooterComponentProps {
+interface FooterProps {
   footer: FooterContent;
 }
 
-const Footer: React.FC<FooterComponentProps> = ({ footer }) => {
+const Footer: React.FC<FooterProps> = ({ footer }) => {
   return (
     <footer className="lg:px-spacing_md md:px-spacing_sm px-spacing_xs text-black">
       <div className="flex md:flex-row flex-col justify-between items-center my-spacing_xs gap-gap_md">

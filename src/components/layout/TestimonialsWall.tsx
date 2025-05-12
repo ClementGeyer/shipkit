@@ -4,9 +4,9 @@ import { useContent } from "@/context/ContentContext";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
 import Section from "@/components/ui/Section";
-import { FeedbackItemProps } from "@/types";
+import { TestimonialItemProps } from "@/types";
 
-export const FeedbackText: React.FC<FeedbackItemProps> = ({
+export const Testimonial: React.FC<TestimonialItemProps> = ({
   name,
   text,
   media_pfp,
@@ -31,7 +31,7 @@ export const FeedbackText: React.FC<FeedbackItemProps> = ({
   );
 };
 
-export const FeedbackImage: React.FC<FeedbackItemProps> = ({
+export const TestimonialImage: React.FC<TestimonialItemProps> = ({
   name,
   text,
   media,
@@ -66,24 +66,24 @@ export const FeedbackImage: React.FC<FeedbackItemProps> = ({
   );
 };
 
-const Feedback: React.FC = () => {
-  const { feedback } = useContent() as {
-    feedback: {
+const TestimonialsWall: React.FC = () => {
+  const { testimonials } = useContent() as {
+    testimonials: {
       title: string;
-      items: FeedbackItemProps[];
+      items: TestimonialItemProps[];
     };
   };
 
   return (
     <Section>
       <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
-        {feedback.title}
+        {testimonials.title}
       </h1>
       <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
-        {feedback.items.map((item, idx) => {
+        {testimonials.items.map((item, idx) => {
           if (item.type === "image") {
             return (
-              <FeedbackImage
+              <TestimonialImage
                 key={idx}
                 name={item.name}
                 type={item.type}
@@ -94,7 +94,7 @@ const Feedback: React.FC = () => {
             );
           }
           return (
-            <FeedbackText
+            <Testimonial
               key={idx}
               name={item.name}
               type={item.type}
@@ -108,4 +108,4 @@ const Feedback: React.FC = () => {
   );
 };
 
-export default Feedback;
+export default TestimonialsWall;

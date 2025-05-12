@@ -1,6 +1,6 @@
 import { MediaContent } from "@/types";
 
-export interface FeedbackItemProps {
+export interface TestimonialItemProps {
   name: string;
   type: string;
   text: string;

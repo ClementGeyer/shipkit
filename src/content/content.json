@@ -45,7 +45,7 @@
       "url": "https://placehold.co/1200x800/png"
     }
   },
-  "features2": {
+  "featuresmultiple": {
     "title": "What Makes WebQuick Stand Out?",
     "text": "Our system isn’t just fast — it’s built with modularity, security, and user feedback at its core. No fluff. Just results.",
     "items": [
@@ -90,7 +90,7 @@
       }
     ]
   },
-  "feedback": {
+  "testimonials": {
     "title": "Wall of Love",
     "items": [
       {

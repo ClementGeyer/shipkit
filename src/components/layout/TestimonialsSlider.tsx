@@ -4,10 +4,10 @@ import { useContent } from "@/context/ContentContext";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
 import Section from "@/components/ui/Section";
-import { FeedbackItemProps } from "@/types";
+import { TestimonialItemProps } from "@/types";
 import Image from "next/image";
 
-export const FeedbackItem: React.FC<FeedbackItemProps> = ({
+export const Testimonial: React.FC<TestimonialItemProps> = ({
   name,
   text,
   media_pfp,
@@ -55,28 +55,28 @@ export const FeedbackItem: React.FC<FeedbackItemProps> = ({
   );
 };
 
-const Feedback2: React.FC = () => {
-  const { feedback } = useContent() as {
-    feedback: {
+const TestimonialsSlider: React.FC = () => {
+  const { testimonials } = useContent() as {
+    testimonials: {
       title: string,
-      items: FeedbackItemProps[];
+      items: TestimonialItemProps[];
     };
   };
 
-  const feedbackItems = [...feedback.items, ...feedback.items];
+  const testimonialsArray = [...testimonials.items, ...testimonials.items];
 
   return (
     <Section>
       <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
-        {feedback.title}
+        {testimonials.title}
       </h1>
       <div className="relative w-full overflow-hidden group">
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,theme(colors.background),hsla(0,0%,100%,0))]" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,hsla(0,0%,100%,0),theme(colors.background))]" />
 
         <div className="flex w-max gap-gap_md animate-marquee group-hover:[animation-play-state:paused]">
-          {feedbackItems.map((item, idx) => (
-            <FeedbackItem
+          {testimonialsArray.map((item, idx) => (
+            <Testimonial
               key={idx}
               name={item.name}
               type={item.type}
@@ -91,4 +91,4 @@ const Feedback2: React.FC = () => {
   );
 };
 
-export default Feedback2;
+export default TestimonialsSlider;

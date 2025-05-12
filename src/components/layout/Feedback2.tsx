@@ -67,7 +67,7 @@ const Feedback2: React.FC = () => {
 
   return (
     <Section>
-      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_sm">
+      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
         {feedback.title}
       </h1>
       <div className="relative w-full overflow-hidden group">

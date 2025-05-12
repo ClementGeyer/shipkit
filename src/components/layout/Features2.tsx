@@ -24,10 +24,10 @@ const Features2: React.FC = () => {
   const { features2 } = useContent() as { features2: FeaturesContent };
 
   return (
-    <Section className="text-black text-center flex flex-col items-center gap-gap_sm">
+    <Section className="text-black text-center flex flex-wrap flex-col justify-center items-center gap-gap_sm">
       <h1 className="text-heading font-bold">{features2.title}</h1>
-      <p className="text-body xl:w-[60%]">{features2.text}</p>
-      <div className="lg:gap-gap_lg lg:mt-spacing_sm md:mt-spacing_xs md:gap-gap_md gap-gap_xs flex flex-row">
+      <p className="text-body xl:w-[60%] mb-spacing_xs">{features2.text}</p>
+      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
         {features2.items.map((item, idx) => (
           <Card key={idx} className="flex flex-col text-white" size="lg">
             <Media

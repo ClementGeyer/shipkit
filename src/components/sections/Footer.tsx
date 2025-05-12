@@ -15,7 +15,7 @@ const Footer: React.FC<FooterComponentProps> = ({ footer }) => {
       <div className="flex md:flex-row flex-col justify-between items-center my-spacing_xs gap-gap_md">
         <a href={siteConfig.url}>
           <div className="flex flex-col">
-            <div className="flex h-fit items-center gap-gap_sm">
+            <div className="justify-center flex h-fit items-center gap-gap_sm">
               <Image src={"/favicon.ico"} alt={"Logo"} width={30} height={30} />
               <p className="text-title">{siteConfig.title}</p>
             </div>

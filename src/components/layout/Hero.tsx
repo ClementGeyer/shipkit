@@ -22,13 +22,13 @@ const Hero: React.FC = () => {
 
   return (
     <Section>
-      <h1 className="xl:w-2/3 lg:w-[80%] md:text-hero md:text-left xl:mb-spacing_md mb-spacing_xs text-center text-title text-black">
+      <h1 className="2xl:w-2/3 lg:w-[80%] md:text-hero md:text-left xl:mb-spacing_sm mb-spacing_xs text-center text-title text-black">
         {hero.hook}
       </h1>
 
       <div className="md:flex-row md:gap-gap_lg w-full flex flex-col justify-between items-center">
-        <div className="md:mb-0 mb-spacing_xs flex flex-[5] flex-col gap-gap_sm items-center justify-center w-full">
-          <p className="lg:text-body md:text-small text-extraSmall text-black">
+        <div className="md:mb-0 mb-spacing_xs flex flex-[5] flex-col items-center justify-center w-full">
+          <p className="lg:text-body md:text-small lg:text-left text-center text-extraSmall text-black mb-1">
             {hero.description}
           </p>
           <div className="flex md:gap-gap_lg gap-gap_sm mt-1">

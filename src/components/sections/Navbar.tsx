@@ -12,7 +12,7 @@ const Navbar: React.FC = () => {
 
   return (
     <header className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
-      <a href={siteConfig.url} className="w-64 h-12">
+      <a href={siteConfig.url} className="lg:w-64 lg:h-12 md:w-32 md:h-10 w-20 h-4 flex">
         <Media
           type={navbar.logo.type}
           alt={navbar.logo.alt}

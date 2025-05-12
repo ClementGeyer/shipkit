@@ -36,7 +36,7 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
   return (
     <Section>
       <div className="flex flex-[5] text-center flex-col items-center">
-        <h1 className="md:text-hero text-title flex md:flex-row flex-col items-center text-black relative leading-tight">
+        <h1 className="md:text-hero text-title flex flex-col items-center text-black relative leading-tight">
           {highlight ? (
             <>
               {firstPart}

@@ -76,7 +76,7 @@ const Feedback: React.FC = () => {
 
   return (
     <Section>
-      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_sm">
+      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
         {feedback.title}
       </h1>
       <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">

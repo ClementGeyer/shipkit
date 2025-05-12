@@ -3,7 +3,7 @@
     "logo": {
       "type": "image",
       "alt": "Demo video showing UI editor",
-      "url": "https://placehold.co/800x150/png"
+      "url": "/logo.png"
     },
     "companyName": "WebQuick",
     "buttons": {
@@ -86,19 +86,6 @@
         "button": {
           "name": "Read more",
           "link": "/features/domain"
-        }
-      },
-      {
-        "name": "Form Handling",
-        "text": "Integrated, no-backend-needed form capture with spam filtering and Slack/email integration.",
-        "media": {
-          "type": "image",
-          "alt": "Form example from DummyImage.com",
-          "url": "https://placehold.co/1200x800/png"
-        },
-        "button": {
-          "name": "Read more",
-          "link": "/features/forms"
         }
       }
     ]

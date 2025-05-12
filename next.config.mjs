@@ -5,13 +5,8 @@ const nextConfig = {
     return config;
   },
   images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'i.pravatar.cc',
-      },
-    ],
-  },
+    remotePatterns: process.env.ALLOWED_IMAGE_DOMAINS
+  }
 };
 
 export default nextConfig;

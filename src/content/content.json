@@ -1,278 +1,300 @@
 {
   "navbar": {
-    "logo": "",
+    "logo": {
+      "type": "image",
+      "alt": "Demo video showing UI editor",
+      "url": "https://placehold.co/800x150/png"
+    },
     "companyName": "WebQuick",
     "buttons": {
       "secondary": {
-        "name": "Documentation",
-        "link": "/doc"
+        "name": "Documentation & API",
+        "link": "/docs/api/v2/reference/config?query=customization"
       },
       "primary": {
-        "name": "Get Started",
-        "link": "/primary-link"
+        "name": "Get Started →",
+        "link": "/onboarding/start?ref=homepage"
       }
     }
   },
   "hero": {
-    "hook": "Let’s Create Something Great Together.",
-    "description": "Join 20.000+ users whove built their dream website.",
+    "hook": "Build Limitless Web Experiences Without Touching a Line of Code.",
+    "description": "Empowering over 50,000+ creators worldwide — from solo founders to enterprise teams. Join them today.",
     "buttons": {
       "secondary": {
-        "name": "Try It For Free",
-        "link": "/get-started"
+        "name": "Try It For Free (No Card)",
+        "link": "/signup?trial=1"
       },
       "primary": {
-        "name": "Playground",
-        "link": "/playground"
+        "name": "Live Playground",
+        "link": "/playground/live-demo"
       }
     },
     "media": {
       "type": "video",
-      "alt": "hero",
-      "url": "/placeholder_hero.mp4"
+      "alt": "Demo video showing UI editor",
+      "url": "https://www.youtube.com/watch?v=a4NJNdHqs_I"
     }
   },
   "features": {
-    "title": "Why do we use Stripe?",
-    "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
+    "title": "Powerful Integrations. Simple Setup.",
+    "text": "Connect your tools in seconds: Stripe, Notion, Calendly, and more — no coding needed. Designed for scalability and speed with best-in-class performance built in.",
     "media": {
       "type": "image",
-      "alt": "features2",
-      "url": "/feature_placeholder.webp"
+      "alt": "Stripe dashboard integration mockup",
+      "url": "https://placehold.co/1200x800/png"
     }
   },
   "features2": {
-    "title": "Why do we use Stripe?",
-    "text" : "Stripe is a leading payment processing platform that enables businesses to accept payments online securely. With advanced fraud detection, seamless integration, and global reach, Stripe ensures a fast and reliable checkout experience for both businesses and customers.",
+    "title": "What Makes WebQuick Stand Out?",
+    "text": "Our system isn’t just fast — it’s built with modularity, security, and user feedback at its core. No fluff. Just results.",
     "items": [
       {
-        "name": "Stripe",
-        "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
+        "name": "Visual Editor",
+        "text": "Drag and drop fully customizable components with instant preview. It’s like Figma meets Webflow — for developers and non-devs.",
         "media": {
-          "type": "video",
-          "alt": "features2",
-          "url": "/placeholder_hero.mp4"
+          "type": "image",
+          "alt": "Editor Screenshot from Lorem Picsum",
+          "url": "https://picsum.photos/800/400"
         },
         "button": {
           "name": "Read more",
-          "link": "/read-more"
+          "link": "/features/editor"
         }
       },
       {
-        "name": "Stripe",
-        "text": "Our payment system is powered by Stripe, ensuring secure and instant transactions. When a user initiates a payment, a secure link is generated.",
+        "name": "Global CDN",
+        "text": "All your assets are deployed via edge servers with <100ms latency worldwide. Perfect Lighthouse scores out-of-the-box.",
         "media": {
           "type": "image",
-          "alt": "features2",
-          "url": "/placeholder_features2.png"
+          "alt": "CDN performance demo",
+          "url": "https://picsum.photos/800/400"
         },
         "button": {
           "name": "Read more",
-          "link": "/read-more"
+          "link": "/features/performance"
+        }
+      },
+      {
+        "name": "Custom Domains",
+        "text": "Connect your own domain in seconds and enjoy instant HTTPS, DNS configuration, and automatic renewals.",
+        "media": {
+          "type": "image",
+          "alt": "Domain setup screenshot from Placehold.co",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "button": {
+          "name": "Read more",
+          "link": "/features/domain"
+        }
+      },
+      {
+        "name": "Form Handling",
+        "text": "Integrated, no-backend-needed form capture with spam filtering and Slack/email integration.",
+        "media": {
+          "type": "image",
+          "alt": "Form example from DummyImage.com",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "button": {
+          "name": "Read more",
+          "link": "/features/forms"
         }
       }
     ]
   },
-  "feedbacks": {
-    "text" : [{
-      "name": "Lucas B.",
-      "description": "Founder of CEO",
-      "text": "Sleek design, simple setup, and instant results. WebQuick is the best!",
-      "media_pfp": {
+  "feedback": {
+    "title": "Wall of Love",
+    "items": [
+      {
+        "name": "Ethan W.",
         "type": "image",
-        "alt": "features2",
-        "url": "https://i.pravatar.cc/150?u=6519541"
-      }
-    },
-    {
-      "name": "Sophia L.",
-      "description": "",
-      "text": "WebQuick made website creation a breeze! No coding needed, just pure simplicity.",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url": "https://i.pravatar.cc/150?u=98498415"
-      }
-    },
-    {
-      "name": "David M.",
-      "description": "",
-      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url": "https://i.pravatar.cc/150?u=879646m"
-      }
-    },
-    {
-      "name": "David M.",
-      "description": "",
-      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url": "https://i.pravatar.cc/150?u=41954"
-      }
-    },
-    {
-      "name": "David M.",
-      "description": "",
-      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=564196846"
-      }
-    },
-    {
-      "name": "David M.",
-      "description": "",
-      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=494962"
-      }
-    },
-    {
-      "name": "David M.",
-      "description": "",
-      "text": "I never thought making a website could be this fast! WebQuick is a game changer!",
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=59491295"
-      }
-    }],
-    "image": [{
-      "name": "Emma T.",
-      "description": "",
-      "text": "Thanks to WebQuick, I built my website effortlessly in no time! Highly recommended!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+        "description": "Growth Hacker @ FunnelBoost",
+        "text": "I didn’t expect this level of control with such simplicity. It’s honestly addicting to use.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Ethan profile picture",
+          "url": "https://i.pravatar.cc/150?u=ethan-funnelboost"
+        }
       },
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
-      }
-    },
-    {
-      "name": "Olivia P.",
-      "description": "",
-      "text": "From zero to a professional-looking website in under an hour. WebQuick is amazing!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+      {
+        "name": "Maya T.",
+        "type": "text",
+        "description": "Freelance Designer",
+        "text": "Clean UI, powerful templates, and the flexibility to customize everything without friction.",
+        "media_pfp": {
+          "type": "image",
+          "alt": "Maya profile picture",
+          "url": "https://i.pravatar.cc/150?u=maya-freelance"
+        }
       },
-      "media_pfp": {
+      {
+        "name": "Daniel M.",
         "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
-      }
-    },
-    {
-      "name": "Michael S.",
-      "description": "",
-      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+        "description": "Indie Hacker",
+        "text": "Within 2 hours, I had my landing page, Stripe checkout, and blog — all live. It’s like magic.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Daniel profile picture",
+          "url": "https://i.pravatar.cc/150?u=daniel-review"
+        }
       },
-      "media_pfp": {
+      {
+        "name": "Ava L.",
         "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
-      }
-    },
-    {
-      "name": "Michael S.",
-      "description": "",
-      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+        "description": "Product Manager @ NovaTech",
+        "text": "Everything just works. No bloated features, just fast iteration and solid results.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Ava profile picture",
+          "url": "https://i.pravatar.cc/150?u=ava-novatech"
+        }
       },
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
-      }
-    },
-    {
-      "name": "Michael S.",
-      "description": "",
-      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+      {
+        "name": "Isabella M.",
+        "type": "text",
+        "description": "Founder @ HelloSite",
+        "text": "From zero to a live MVP in one evening. This saved me days of dev time.",
+        "media_pfp": {
+          "type": "image",
+          "alt": "Isabella profile picture",
+          "url": "https://i.pravatar.cc/150?u=isabella-hellosite"
+        }
       },
-      "media_pfp": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
-      }
-    },
-    {
-      "name": "Michael S.",
-      "description": "",
-      "text": "WebQuick saved me so much time! Had my website ready in just 30 minutes!",
-      "media": {
-        "type": "image",
-        "alt": "features2",
-        "url":  "/placeholder_feedback.png"
+      {
+        "name": "Liam N.",
+        "type": "text",
+        "description": "Co-founder @ Launchly",
+        "text": "The onboarding was seamless. I built and deployed a live site in under 10 minutes. Game changer!",
+        "media_pfp": {
+          "type": "image",
+          "alt": "Liam profile picture",
+          "url": "https://i.pravatar.cc/150?u=liam-launchly"
+        }
       },
-      "media_pfp": {
+      {
+        "name": "Isabella M.",
         "type": "image",
-        "alt": "features2",
-        "url":  "https://i.pravatar.cc/150?u=757637867"
+        "description": "Founder @ HelloSite",
+        "text": "From zero to a live MVP in one evening. This saved me days of dev time.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Isabella profile picture",
+          "url": "https://i.pravatar.cc/150?u=isabella-hellosite"
+        }
+      },
+      {
+        "name": "Sophia R.",
+        "type": "text",
+        "description": "Marketing Lead @ ScaleX",
+        "text": "I've used dozens of tools. Nothing felt this fluid and intuitive. It’s Webflow speed with Next.js flexibility.",
+        "media_pfp": {
+          "type": "image",
+          "alt": "Sophia profile picture",
+          "url": "https://i.pravatar.cc/150?u=sophia-review"
+        }
+      },
+      {
+        "name": "Ethan W.",
+        "type": "image",
+        "description": "Growth Hacker @ FunnelBoost",
+        "text": "I didn’t expect this level of control with such simplicity. It’s honestly addicting to use.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Ethan profile picture",
+          "url": "https://i.pravatar.cc/150?u=ethan-funnelboost"
+        }
+      },
+      {
+        "name": "James K.",
+        "type": "text",
+        "description": "CTO @ RapidDeploy",
+        "text": "It integrates perfectly with our stack. The DX is miles ahead of other site builders.",
+        "media_pfp": {
+          "type": "image",
+          "alt": "James profile picture",
+          "url": "https://i.pravatar.cc/150?u=james-rapiddeploy"
+        }
+      },
+      {
+        "name": "Isabella M.",
+        "type": "image",
+        "description": "Founder @ HelloSite",
+        "text": "From zero to a live MVP in one evening. This saved me days of dev time.",
+        "media": {
+          "type": "image",
+          "alt": "Daniel's success story",
+          "url": "https://placehold.co/1200x800/png"
+        },
+        "media_pfp": {
+          "type": "image",
+          "alt": "Isabella profile picture",
+          "url": "https://i.pravatar.cc/150?u=isabella-hellosite"
+        }
+      },
+      {
+        "name": "Ava L.",
+        "type": "text",
+        "description": "Product Manager @ NovaTech",
+        "text": "Everything just works. No bloated features, just fast iteration and solid results.",
+        "media_pfp": {
+          "type": "image",
+          "alt": "Ava profile picture",
+          "url": "https://i.pravatar.cc/150?u=ava-novatech"
+        }
       }
-    }]
+    ]
   },
-  "faq": [
-    {
-      "question": "How do I create an account?",
-      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
-    },
-    {
-      "question": "How do I create an account?",
-      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
-    },
-    {
-      "question": "How do I create an account?",
-      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
-    },
-    {
-      "question": "How do I create an account?",
-      "answer": "Click the 'Sign Up' button in the top right corner and follow the registration process."
-    }
-  ],
+  "faq": {
+    "title": "Have Some Questions?",
+    "items": [
+      {
+        "question": "Can I use WebQuick without technical knowledge?",
+        "answer": "Absolutely. Our platform is designed for both technical and non-technical users. No coding required."
+      },
+      {
+        "question": "Do I own the code?",
+        "answer": "Yes. Once deployed, you get access to the source code and can self-host or export at any time."
+      }
+    ]
+  },
   "footer": {
-    "newsletterText": "Stay Ahead with the Latest Updates — Subscribe Now!",
+    "newsletterText": "Get Pro Tips, Product Updates, and Launch Deals. Once a month. No spam.",
     "socialLinks": [
       {
         "name": "YouTube",
-        "url": "https://youtube.com"
+        "url": "https://youtube.com/@WebQuickOfficial"
       },
       {
         "name": "Twitter",
-        "url": "https://twitter.com"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://linkedin.com"
-      },
-      {
-        "name": "Instagram",
-        "url": "https://instagram.com"
+        "url": "https://twitter.com/WebQuickHQ"
       }
     ],
-    "copyright": "Copright © 2022-2025 WebQuick Inc."
+    "copyright": "Copyright © 2022–2025 WebQuick Inc. All rights reserved."
   }
 }

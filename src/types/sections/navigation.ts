@@ -1,4 +1,7 @@
+import { MediaContent } from "../ui/media";
+
 export interface NavbarContent {
+  logo: MediaContent;
   companyName: string;
   buttons: {
     primary: {

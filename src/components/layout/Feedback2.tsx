@@ -4,20 +4,17 @@ import { useContent } from "@/context/ContentContext";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
 import Section from "@/components/ui/Section";
-import { FeedbackTextProps } from "@/types";
+import { FeedbackItemProps } from "@/types";
 import Image from "next/image";
 
-export const FeedbackItem: React.FC<FeedbackTextProps> = ({
+export const FeedbackItem: React.FC<FeedbackItemProps> = ({
   name,
   text,
   media_pfp,
   description,
 }) => {
   return (
-    <Card
-      className="flex flex-col justify-around p-spacing_xs gap-gap_md"
-      size="lg"
-    >
+    <Card className="flex flex-col justify-around p-spacing_xs gap-gap_md" size="lg">
       <div className="flex gap-gap_xs text-white">
         <div className="relative w-12 h-12">
           <Image
@@ -44,6 +41,7 @@ export const FeedbackItem: React.FC<FeedbackTextProps> = ({
             alt={media_pfp.alt}
             url={media_pfp.url}
             className="rounded-full"
+            aspect="square"
           />
         </div>
         <div className="text-center">
@@ -58,23 +56,30 @@ export const FeedbackItem: React.FC<FeedbackTextProps> = ({
 };
 
 const Feedback2: React.FC = () => {
-  const { feedbacks } = useContent() as {
-    feedbacks: {
-      text: FeedbackTextProps[];
+  const { feedback } = useContent() as {
+    feedback: {
+      title: string,
+      items: FeedbackItemProps[];
     };
   };
 
+  const feedbackItems = [...feedback.items, ...feedback.items];
+
   return (
     <Section>
+      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_sm">
+        {feedback.title}
+      </h1>
       <div className="relative w-full overflow-hidden group">
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,theme(colors.background),hsla(0,0%,100%,0))]" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,hsla(0,0%,100%,0),theme(colors.background))]" />
 
-        <div className="md:gap-gap_md gap-gap_xs flex animate-scroll w-max group-hover:[animation-play-state:paused]">
-          {[...feedbacks.text, ...feedbacks.text].map((item, idx) => (
+        <div className="flex w-max gap-gap_md animate-marquee group-hover:[animation-play-state:paused]">
+          {feedbackItems.map((item, idx) => (
             <FeedbackItem
               key={idx}
               name={item.name}
+              type={item.type}
               text={item.text}
               media_pfp={item.media_pfp}
               description={item.description}

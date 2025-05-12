@@ -1,18 +1,10 @@
-import { ReactNode } from "react";
 import { MediaContent } from "@/types";
 
-export interface FeedbackBaseProps {
+export interface FeedbackItemProps {
   name: string;
+  type: string;
   text: string;
   media_pfp: MediaContent;
+  media?: MediaContent;
   description?: string;
-  children?: ReactNode;
 }
-
-export interface FeedbackTextProps extends FeedbackBaseProps {}
-
-export interface FeedbackImageProps extends FeedbackBaseProps {
-  media: MediaContent;
-}
-
-export type FeedbackItem = FeedbackTextProps | FeedbackImageProps;

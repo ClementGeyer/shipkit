@@ -3,13 +3,17 @@
 import { useContent } from "@/context/ContentContext";
 import Section from "@/components/ui/Section";
 
-
-interface FAQContent {
+interface FAQItem {
   question: string;
   answer: string;
 }
 
-const FAQItem: React.FC<FAQContent> = ({ question, answer }) => {
+interface FAQContent {
+  title: string;
+  items: FAQItem[];
+}
+
+const FAQItem: React.FC<FAQItem> = ({ question, answer }) => {
   return (
     <div className="collapse bg-primary border collapse-arrow">
       <input type="radio" name="my-accordion-1" />
@@ -24,11 +28,14 @@ const FAQItem: React.FC<FAQContent> = ({ question, answer }) => {
 };
 
 const FAQ: React.FC = () => {
-  const { faq } = useContent() as { faq: FAQContent[] };
+  const { faq } = useContent() as { faq: FAQContent };
 
   return (
     <Section className="flex flex-col items-center gap-gap_xs xl:mx-spacing_lg">
-      {faq.map((item, index) => (
+      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
+        {faq.title}
+      </h1>
+      {faq.items.map((item, index) => (
         <FAQItem key={index} question={item.question} answer={item.answer} />
       ))}
     </Section>

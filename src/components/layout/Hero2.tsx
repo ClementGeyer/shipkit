@@ -34,33 +34,36 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
   const [firstPart, secondPart] = splitInHalf(hero.hook);
 
   return (
-    <Section className="text-center flex flex-col items-center">
-      <h1 className="md:text-hero text-title flex md:flex-row flex-col items-center text-black relative leading-tight">
-        {highlight ? (
-          <>
-            {firstPart}
-            <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1">
-              {secondPart}
-            </span>
-          </>
-        ) : (
-          <>{hero.hook}</>
-        )}
-      </h1>
-      <div className="md:my-spacing_xs my-spacing_xs grid grid-flow-col gap-gap_md">
-        <ButtonLink
-          label={hero.buttons.secondary.name}
-          href={hero.buttons.secondary.link}
-          style="outline"
-        />
-        <ButtonLink
-          label={hero.buttons.primary.name}
-          href={hero.buttons.primary.link}
-          style="primary"
-
-        />
+    <Section>
+      <div className="flex flex-[5] text-center flex-col items-center">
+        <h1 className="md:text-hero text-title flex md:flex-row flex-col items-center text-black relative leading-tight">
+          {highlight ? (
+            <>
+              {firstPart}
+              <span className="bg-gradient-to-r from-secondarydark/20 to-secondarydark/70 ml-1">
+                {secondPart}
+              </span>
+            </>
+          ) : (
+            <>{hero.hook}</>
+          )}
+        </h1>
+        <div className="md:my-spacing_xs my-spacing_xs grid grid-flow-col gap-gap_md">
+          <ButtonLink
+            label={hero.buttons.secondary.name}
+            href={hero.buttons.secondary.link}
+            style="outline"
+          />
+          <ButtonLink
+            label={hero.buttons.primary.name}
+            href={hero.buttons.primary.link}
+            style="primary"
+          />
+        </div>
+        <p className="lg:text-body md:text-small text-extraSmall text-black mb-1">
+          {hero.description}
+        </p>
       </div>
-      <p className="lg:text-body md:text-small text-extraSmall text-black mb-1">{hero.description}</p>
       <div className="2xl:mx-80 lg:mx-36 md:mx-16 mx-8">
         <Media
           type={hero.media.type}

@@ -4,9 +4,9 @@ import { useContent } from "@/context/ContentContext";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
 import Section from "@/components/ui/Section";
-import { FeedbackImageProps, FeedbackTextProps } from "@/types";
+import { FeedbackItemProps } from "@/types";
 
-export const FeedbackText: React.FC<FeedbackTextProps> = ({
+export const FeedbackText: React.FC<FeedbackItemProps> = ({
   name,
   text,
   media_pfp,
@@ -14,12 +14,13 @@ export const FeedbackText: React.FC<FeedbackTextProps> = ({
   return (
     <Card className="p-spacing_xs flex flex-col gap-gap_sm" size="sm">
       <div className="flex flex-row items-center justify-left gap-gap_sm">
-        <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 relative">
+        <div className="w-4 h-4 md:w-6 md:h-6 lg:w-7 lg:h-7 relative">
           <Media
             type={media_pfp.type}
             alt={media_pfp.alt}
             url={media_pfp.url}
             className="rounded-full"
+            aspect="square"
           />
         </div>
         <p className="md:text-body text-small">{name}</p>
@@ -30,12 +31,13 @@ export const FeedbackText: React.FC<FeedbackTextProps> = ({
   );
 };
 
-export const FeedbackImage: React.FC<FeedbackImageProps> = ({
+export const FeedbackImage: React.FC<FeedbackItemProps> = ({
   name,
   text,
   media,
   media_pfp,
 }) => {
+  if (!media) return null;
   return (
     <Card size="sm">
       <Media
@@ -46,12 +48,13 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
       />
       <div className="p-spacing_xs flex flex-col gap-gap_sm">
         <div className="flex flex-row items-center justify-left gap-gap_sm">
-          <div className="w-4 h-4 md:w-6 md:h-6 lg:w-8 lg:h-8 relative">
+          <div className="w-4 h-4 md:w-6 md:h-6 lg:w-7 lg:h-7 relative">
             <Media
               type={media_pfp.type}
               alt={media_pfp.alt}
               url={media_pfp.url}
               className="rounded-full"
+              aspect="square"
             />
           </div>
           <p className="md:text-body text-small">{name}</p>
@@ -64,33 +67,42 @@ export const FeedbackImage: React.FC<FeedbackImageProps> = ({
 };
 
 const Feedback: React.FC = () => {
-  const { feedbacks } = useContent() as {
-    feedbacks: {
-      text: FeedbackTextProps[];
-      image: FeedbackImageProps[];
+  const { feedback } = useContent() as {
+    feedback: {
+      title: string;
+      items: FeedbackItemProps[];
     };
   };
 
   return (
     <Section>
+      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_sm">
+        {feedback.title}
+      </h1>
       <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
-        {feedbacks.text.map((item, idx) => (
-          <FeedbackText
-            key={idx}
-            name={item.name}
-            text={item.text}
-            media_pfp={item.media_pfp}
-          />
-        ))}
-        {feedbacks.image.map((item, idx) => (
-          <FeedbackImage
-            key={idx}
-            name={item.name}
-            text={item.text}
-            media={item.media}
-            media_pfp={item.media_pfp}
-          />
-        ))}
+        {feedback.items.map((item, idx) => {
+          if (item.type === "image") {
+            return (
+              <FeedbackImage
+                key={idx}
+                name={item.name}
+                type={item.type}
+                text={item.text}
+                media={item.media}
+                media_pfp={item.media_pfp}
+              />
+            );
+          }
+          return (
+            <FeedbackText
+              key={idx}
+              name={item.name}
+              type={item.type}
+              text={item.text}
+              media_pfp={item.media_pfp}
+            />
+          );
+        })}
       </div>
     </Section>
   );

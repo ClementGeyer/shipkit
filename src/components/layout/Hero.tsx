@@ -21,7 +21,7 @@ const Hero: React.FC = () => {
   const { hero } = useContent() as { hero: HeroContent };
 
   return (
-    <Section className="flex flex-col">
+    <Section>
       <h1 className="xl:w-2/3 lg:w-[80%] md:text-hero md:text-left xl:mb-spacing_md mb-spacing_xs text-center text-title text-black">
         {hero.hook}
       </h1>
@@ -45,12 +45,12 @@ const Hero: React.FC = () => {
           </div>
         </div>
 
-        <div className="md:mx-0 mx-8 flex-[4]">
+        <div className="md:px-0 md:flex-[4] px-8 w-full">
           <Media
             type={hero.media.type}
             alt={hero.media.alt}
             url={hero.media.url}
-            className="rounded-md"
+            className="rounded-md w-full h-auto"
           />
         </div>
       </div>

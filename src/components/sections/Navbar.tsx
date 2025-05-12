@@ -3,27 +3,24 @@
 import { useContent } from "@/context/ContentContext";
 import React from "react";
 import ButtonLink from "@/components/ui/ButtonLink";
-import Image from "next/image";
 import { NavbarContent } from "@/types";
 import { siteConfig } from "@/config/site";
+import Media from "../ui/Media";
 
 const Navbar: React.FC = () => {
   const { navbar } = useContent() as { navbar: NavbarContent };
 
   return (
     <header className="md:px-spacing_sm p-spacing_xs text-center flex flex-row justify-between items-center">
-      <div className="md:w-full w-[30%] relative">
-        <a href={siteConfig.url}>
-          <Image
-            src="/logo.png"
-            alt="Veolia logo"
-            width={160}
-            height={72}
-            sizes="(max-width: 768px) 100vw, 50vw"
-            priority
-          />
-        </a>
-      </div>
+      <a href={siteConfig.url} className="w-64 h-12">
+        <Media
+          type={navbar.logo.type}
+          alt={navbar.logo.alt}
+          url={navbar.logo.url}
+          aspect="logo"
+          className="w-full h-auto"
+        />
+      </a>
       <div className="grid grid-flow-col md:gap-gap_lg gap-gap_sm">
         <a
           href={navbar.buttons.secondary.link}

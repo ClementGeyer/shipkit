@@ -1,11 +1,11 @@
 import type { Config } from "tailwindcss";
-import { spacing, fontSize } from './token';
+import { spacing, fontSize } from "./token";
 
 const config: Config = {
   content: [
-    './pages/**/*.{js,ts,jsx,tsx}',
-    './components/**/*.{js,ts,jsx,tsx}',
-    './src/**/*.{js,ts,jsx,tsx}',
+    "./pages/**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
@@ -33,19 +33,21 @@ const config: Config = {
         title: fontSize.sectionTitle,
         heading: fontSize.heading,
         hero: fontSize.hero,
-      }
+      },
+      keyframes: {
+        marquee: {
+          "0%": { transform: "translateX(0%)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
+      },
+      animation: {
+        marquee: "marquee 120s linear infinite",
+      },
     },
   },
-  plugins: [
-    require('daisyui'),
-  ],
+  plugins: [require("daisyui")],
   daisyui: {
-    themes: [
-      "light",    
-      "dark",
-      "coffee",
-      "forest",
-    ],
+    themes: ["light", "dark", "coffee", "forest"],
   },
 };
 export default config;

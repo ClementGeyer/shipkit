@@ -2,7 +2,6 @@ import { MediaContent } from "../ui/media";
 
 export interface NavbarContent {
   logo: MediaContent;
-  companyName: string;
   buttons: {
     primary: {
       name: string;
@@ -21,7 +20,6 @@ interface SocialLinks {
 }
 
 export interface FooterContent {
-  newsletterText: string;
   socialLinks: SocialLinks[];
   copyright: string;
 }

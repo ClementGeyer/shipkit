@@ -2,11 +2,7 @@ import type { Config } from "tailwindcss";
 import { spacing, fontSize } from "./token";
 
 const config: Config = {
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx}",
-    "./components/**/*.{js,ts,jsx,tsx}",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
@@ -50,4 +46,5 @@ const config: Config = {
     themes: ["light", "dark", "coffee", "forest"],
   },
 };
+
 export default config;

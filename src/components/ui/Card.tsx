@@ -4,12 +4,14 @@ interface CardProps {
   children: ReactNode;
   className?: string;
   size?: "sm" | "lg";
+  outline?: boolean;
 }
 
 const Card: React.FC<CardProps> = ({
   children,
   className = "",
   size = "lg",
+  outline = false,
 }) => {
   const heightClasses = {
     sm: "h-auto lg:w-48 md:w-36 w-28",
@@ -18,7 +20,7 @@ const Card: React.FC<CardProps> = ({
 
   return (
     <div
-      className={`bg-primary rounded-md md:rounded-lg ${heightClasses[size]} ${className}`}
+      className={`${outline ? 'border border-black shadow-xl' : 'bg-primary'} rounded-md md:rounded-lg ${heightClasses[size]} ${className}`}
     >
       {children}
     </div>

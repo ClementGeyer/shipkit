@@ -1,24 +1,14 @@
-import FeaturesMultiple from "@/components/layout/FeaturesMultiple";
-import Features from "@/components/layout/Features";
-import TestimonialsWall from "@/components/layout/TestimonialsWall";
-import TestimonialsSlider from "@/components/layout/TestimonialsSlider";
-import Hero2 from "@/components/layout/Hero2";
 import Navbar from "@/components/sections/Navbar";
-import FAQ from "@/components/layout/FAQ";
 import Footer from "@/components/sections/Footer";
-import Hero from "@/components/layout/Hero";
+import LandingPage from "@/components/sections/LandingPage";
 
 export default function Page() {
   return (
-    <div>
-      <Navbar />
-      <Hero />
-      <Hero2 highlight />
-      <Features />
-      <FeaturesMultiple />
-      <TestimonialsWall />
-      <TestimonialsSlider />
-      <FAQ />
+    <div className="flex flex-col h-screen justify-between">
+      <div>
+        <Navbar />
+        <LandingPage />
+      </div>
       <Footer />
     </div>
   );

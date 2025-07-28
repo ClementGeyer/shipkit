@@ -11,29 +11,29 @@ interface FooterProps {
 
 const Footer: React.FC<FooterProps> = ({ footer }) => {
   return (
-    <footer className="lg:px-spacing_md md:px-spacing_sm px-spacing_xs text-black">
-      <div className="flex md:flex-row flex-col justify-between items-center my-spacing_xs gap-gap_md">
+    <footer className="px-16 pt-7 text-black">
+      <div className="flex flex-row justify-between items-center">
         <a href={siteConfig.url}>
           <div className="flex flex-col">
-            <div className="justify-center flex h-fit items-center gap-gap_sm">
+            <div className="justify-center flex h-fit items-center gap-element">
               <Image src={"/favicon.ico"} alt={"Logo"} width={30} height={30} />
-              <p className="text-title">{siteConfig.title}</p>
+              <p className="text-heading">{siteConfig.title}</p>
             </div>
             <p className="text-body">{siteConfig.description}</p>
           </div>
         </a>
         <div>
-          <h2 className="md:text-title text-body font-bold text-center">
+          <h2 className="text-heading text-center">
             Socials
           </h2>
-          <div className="md:text-body text-small flex flex-row gap-gap_md">
+          <div className="text-body flex flex-col gap-gap_md">
             {footer.socialLinks.map((social, idx) => (
               <a
                 key={idx}
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-primary hover:font-bold"
+                className="hover:text-primary hover:font-bold opacity-70"
               >
                 {social.name}
               </a>
@@ -41,7 +41,7 @@ const Footer: React.FC<FooterProps> = ({ footer }) => {
           </div>
         </div>
       </div>
-      <p className="md:text-body text-small text-center">{footer.copyright}</p>
+      <p className="text-body text-center">{footer.copyright}</p>
     </footer>
   );
 };

@@ -7,7 +7,7 @@ interface SectionProps {
 
 const Section: React.FC<SectionProps> = ({ children, className = "" }) => {
   return (
-    <section className={`section-padding section-margin ${className}`}>
+    <section className={`section ${className}`}>
       {children}
     </section>
   );

@@ -25,7 +25,7 @@ const ButtonLink: React.FC<ButtonLinkProps> = ({
         : "border-primary text-primary bg-transparent hover:border-primary hover:bg-primary/90 hover:text-white",
     };
 
-    return `btn ${sizeClasses[size]} ${styleClasses[style]} ${className}`;
+    return `btn ${sizeClasses[size]} ${styleClasses[style]} ${className} shadow-xl`;
   };
 
   if (href) {

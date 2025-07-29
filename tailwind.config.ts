@@ -1,15 +1,15 @@
 import type { Config } from "tailwindcss";
-import { spacing, fontSize } from "./token";
+import { spacing, fontSize, colors } from "./token";
 
 const config: Config = {
   content: ["./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
-        primary: "#101B4B",
-        secondary: "#F20EC1",
-        secondarydark: "#FF8CF0",
-        background: "#FFFFFF",
+        primary: colors.primary,
+        secondary: colors.secondary,
+        secondarydark: colors.secondarydark,
+        background: colors.bac,
       },
       spacing: {
         section: spacing.section,

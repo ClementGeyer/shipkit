@@ -11,7 +11,7 @@ const Navbar: React.FC = () => {
   const { navbar } = useContent() as { navbar: NavbarContent };
 
   return (
-    <header className="px-5 py-7 text-center flex flex-row justify-between items-center">
+    <header className="px-5 py-7 text-center flex flex-row justify-between items-center shadow-xl">
       <a href={siteConfig.url} className="lg:w-64 lg:h-12 md:w-32 md:h-10 w-20 h-4 flex">
         <Media
           type={navbar.logo.type}

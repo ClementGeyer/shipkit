@@ -30,6 +30,6 @@ p {
   }
 
   .section {
-    @apply p-section;
+    @apply py-section px-72;
   }
 }

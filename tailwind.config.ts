@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss";
-import { spacing, fontSize, colors } from "./token";
+import { spacing, fontSize, colors, borderRadius } from "./token";
 
 const config: Config = {
   content: ["./src/**/*.{js,ts,jsx,tsx}"],
@@ -9,17 +9,18 @@ const config: Config = {
         primary: colors.primary,
         secondary: colors.secondary,
         secondarydark: colors.secondarydark,
-        background: colors.bac,
+        background: colors.background,
       },
       spacing: {
         section: spacing.section,
         element: spacing.element,
-        cta: spacing.cta,
+        title: spacing.title,
       },
       fontSize: {
         body: fontSize.body,
         heading: fontSize.heading,
       },
+      borderRadius: borderRadius,
       keyframes: {
         marquee: {
           "0%": { transform: "translateX(0%)" },

@@ -15,10 +15,10 @@ const Features: React.FC = () => {
   const { features } = useContent() as { features: FeaturesContent };
 
   return (
-    <Section className="text-black flex md:flex-row flex-col items-center justify-between my-spacing_sm gap-gap_lg">
-      <div className="md:text-left text-center flex flex-[5] flex-col gap-gap_sm md:w-2/3">
-        <h1 className="text-heading font-bold">{features.title}</h1>
-        <p className="text-body xl:w-2/3">{features.text}</p>
+    <Section className="text-black flex items-center justify-center">
+      <div className="text-left flex flex-[5] flex-col">
+        <h1 className="text-heading font-bold mb-title">{features.title}</h1>
+        <p className="text-body w-2/3">{features.text}</p>
       </div>
 
       <div className="md:px-0 md:flex-[4] px-8 w-full">

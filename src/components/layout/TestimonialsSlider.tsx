@@ -14,8 +14,8 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
   description,
 }) => {
   return (
-    <Card className="flex flex-col justify-around p-spacing_xs gap-gap_md" size="lg">
-      <div className="flex gap-gap_xs text-white">
+    <Card className="flex flex-col justify-around p-4 gap-element">
+      <div className="flex text-white">
         <div className="relative w-12 h-12">
           <Image
             src="/quotes.svg"
@@ -24,7 +24,7 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
             className="object-contain rotate-180 invert"
           />
         </div>
-        <p className="md:text-body text-small text-center">{text}</p>
+        <p className="text-body text-center">{text}</p>
         <div className="relative w-12 h-12">
           <Image
             src="/quotes.svg"
@@ -34,8 +34,8 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
           />
         </div>
       </div>
-      <div className="lg:mt-spacing_sm flex flex-col items-center gap-gap_sm">
-        <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 relative">
+      <div className="flex flex-col items-center gap-element">
+        <div className="w-16 h-16 relative">
           <Media
             type={media_pfp.type}
             alt={media_pfp.alt}
@@ -47,7 +47,7 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
         <div className="text-center">
           <p className="text-body">{name}</p>
           {description && (
-            <p className="text-small opacity-60">{description}</p>
+            <p className="text-body opacity-60">{description}</p>
           )}
         </div>
       </div>
@@ -66,15 +66,15 @@ const TestimonialsSlider: React.FC = () => {
   const testimonialsArray = [...testimonials.items, ...testimonials.items];
 
   return (
-    <Section>
-      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
+    <Section className="flex flex-col items-center">
+      <h1 className="text-black text-heading text-center font-bold mb-title">
         {testimonials.title}
       </h1>
-      <div className="relative w-full overflow-hidden group">
+      <div className="relative w-2/3 overflow-hidden group">
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,theme(colors.background),hsla(0,0%,100%,0))]" />
         <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-6 bg-[linear-gradient(90deg,hsla(0,0%,100%,0),theme(colors.background))]" />
 
-        <div className="flex w-max gap-gap_md animate-marquee group-hover:[animation-play-state:paused]">
+        <div className="flex w-max gap-element animate-marquee group-hover:[animation-play-state:paused]">
           {testimonialsArray.map((item, idx) => (
             <Testimonial
               key={idx}

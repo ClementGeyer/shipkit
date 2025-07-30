@@ -46,7 +46,6 @@
   },
   "featuresmultiple": {
     "title": "What Makes WebQuick Stand Out?",
-    "text": "Our system isn’t just fast — it’s built with modularity, security, and user feedback at its core. No fluff. Just results.",
     "items": [
       {
         "name": "Visual Editor",
@@ -90,7 +89,7 @@
     ]
   },
   "testimonials": {
-    "title": "Wall of Love",
+    "title": "Some testimonials of previous customers !",
     "items": [
       {
         "name": "Ethan W.",

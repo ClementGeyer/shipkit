@@ -2,10 +2,11 @@
 
 import Section from "@/components/ui/Section";
 import { useContent } from "@/context/ContentContext";
-import ButtonLink from "@/components/ui/ButtonLink";
+import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import { NavButton, MediaContent } from "@/types";
-import Media from "@/components/ui/Media";
+import Image from "next/image";
+import feature2 from "../../../public/stockholm.jpg";
 
 interface FeatureItem {
   name: string;
@@ -16,38 +17,40 @@ interface FeatureItem {
 
 interface FeaturesContent {
   title: string;
-  text: string;
   items: FeatureItem[];
 }
 
 const FeaturesMultiple: React.FC = () => {
-  const { featuresmultiple } = useContent() as { featuresmultiple: FeaturesContent };
+  const { featuresmultiple } = useContent() as {
+    featuresmultiple: FeaturesContent;
+  };
 
   return (
-    <Section className="text-black text-center flex flex-wrap flex-col justify-center items-center gap-gap_sm">
-      <h1 className="text-heading font-bold">{featuresmultiple.title}</h1>
-      <p className="text-body xl:w-[60%] mb-spacing_xs">{featuresmultiple.text}</p>
-      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
+    <Section className="text-black text-center flex flex-wrap flex-col justify-center items-center">
+      <h1 className="text-heading font-bold mb-title">
+        {featuresmultiple.title}
+      </h1>
+      <div className="flex flex-wrap gap-element justify-center items-center">
         {featuresmultiple.items.map((item, idx) => (
-          <Card key={idx} className="flex flex-col text-white" size="lg">
-            <Media
-              type={item.media.type}
-              alt={item.media.alt}
-              url={item.media.url}
-              className="lg:rounded-t-lg rounded-t-md"
-            />
-            <div className="flex flex-col justify-between flex-grow md:p-spacing_xs p-2 gap-gap_md">
-              <div className="flex flex-col md:gap-gap_sm gap-gap_xs">
-                <h1 className="lg:text-title text-body">{item.name}</h1>
-                <p className="opacity-60 md:text-small text-extraSmall">{item.text}</p>
-              </div>
-              <div className="lg:mt-spacing_xs flex md:justify-end justify-center w-full">
-                <ButtonLink
+          <Card key={idx} className="flex flex-col text-white">
+            <div className="flex flex-col items-center">
+              <Image
+                alt="image"
+                src={feature2}
+                className="rounded-tl-custom rounded-tr-custom w-full h-auto"
+              />
+              <h3 className="text-heading mt-1">Feature 1</h3>
+              <div className="p-4">
+                <p className="text-body mb-2">
+                  Empowering over 50,000+ creators worldwide — from solo
+                  founders to enterprise teams. Join them today. and description
+                  of first features
+                </p>
+                <Button
                   label={item.button.name}
                   href={item.button.link}
-                  style="outline"
-                  invert
-                  size="sm"
+                  outline
+                  className="text-white"
                 />
               </div>
             </div>

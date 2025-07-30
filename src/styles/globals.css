@@ -20,16 +20,12 @@ main {
   color: rgb(var(--foreground-rgb));
 }
 
-p {
-  opacity: 0.7;
-}
-
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
 
   .section {
-    @apply py-section px-72;
+    @apply p-section;
   }
 }

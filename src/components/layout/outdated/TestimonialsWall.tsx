@@ -13,8 +13,8 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
   media_pfp,
 }) => {
   return (
-    <Card className="p-spacing_xs flex flex-col gap-gap_sm" size="sm">
-      <div className="flex flex-row items-center justify-left gap-gap_sm">
+    <Card className="p-4 flex flex-col gap-element">
+      <div className="flex flex-row items-center justify-left gap-element">
         <div className="w-4 h-4 md:w-6 md:h-6 lg:w-7 lg:h-7 relative">
           <Media
             type={media_pfp.type}
@@ -24,10 +24,10 @@ export const Testimonial: React.FC<TestimonialItemProps> = ({
             aspect="square"
           />
         </div>
-        <p className="md:text-body text-small">{name}</p>
+        <p className="text-body">{name}</p>
       </div>
       <hr className="w-[60%]" />
-      <p className="md:text-small text-extraSmall opacity-60">{text}</p>
+      <p className="text-body opacity-60">{text}</p>
     </Card>
   );
 };
@@ -40,7 +40,7 @@ export const TestimonialImage: React.FC<TestimonialItemProps> = ({
 }) => {
   if (!media) return null;
   return (
-    <Card size="sm">
+    <Card>
       <Media
         type={media.type}
         alt={media.alt}
@@ -76,11 +76,11 @@ const TestimonialsWall: React.FC = () => {
   };
 
   return (
-    <Section>
-      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
+    <Section className="flex flex-col items-center">
+      <h1 className="text-black text-heading text-center font-bold mb-title">
         {testimonials.title}
       </h1>
-      <div className="lg:gap-gap_lg md:gap-gap_md gap-gap_xs flex flex-wrap justify-center items-center">
+      <div className="w-2/3 gap-element flex flex-wrap justify-center items-center">
         {testimonials.items.map((item, idx) => {
           if (item.type === "image") {
             return (

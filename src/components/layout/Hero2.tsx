@@ -2,7 +2,7 @@
 
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/components/ui/ButtonLink";
+import Button from "@/components/ui/Button";
 import Section from "@/components/ui/Section";
 import Media from "@/components/ui/Media";
 import { NavButton, MediaContent } from "@/types";
@@ -34,9 +34,9 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
   const [firstPart, secondPart] = splitInHalf(hero.hook);
 
   return (
-    <Section>
+    <Section className="flex flex-col gap-element">
       <div className="flex flex-[5] text-center flex-col items-center">
-        <h1 className="md:text-hero text-title flex flex-col items-center text-black relative leading-tight">
+        <h1 className="text-heading flex flex-col items-center font-bold text-black relative leading-tight mb-title">
           {highlight ? (
             <>
               {firstPart}
@@ -48,23 +48,20 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
             <>{hero.hook}</>
           )}
         </h1>
-        <div className="md:my-spacing_xs my-spacing_xs grid grid-flow-col gap-gap_md">
-          <ButtonLink
+        <p className="text-body text-black mb-1">{hero.description}</p>
+        <div className="grid grid-flow-col gap-element">
+          <Button
             label={hero.buttons.secondary.name}
             href={hero.buttons.secondary.link}
-            style="outline"
+            outline
           />
-          <ButtonLink
+          <Button
             label={hero.buttons.primary.name}
             href={hero.buttons.primary.link}
-            style="primary"
           />
         </div>
-        <p className="lg:text-body md:text-small text-extraSmall text-black mb-1">
-          {hero.description}
-        </p>
       </div>
-      <div className="2xl:mx-80 lg:mx-36 md:mx-16 mx-8">
+      <div className="mx-80">
         <Media
           type={hero.media.type}
           alt={hero.media.alt}

@@ -2,7 +2,7 @@
 
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/components/ui/ButtonLink";
+import Button from "@/components/ui/Button";
 import { NavbarContent } from "@/types";
 import { siteConfig } from "@/config/site";
 import Media from "../ui/Media";
@@ -21,17 +21,16 @@ const Navbar: React.FC = () => {
           className="w-full h-auto"
         />
       </a>
-      <div className="grid grid-flow-col gap-cta">
+      <div className="grid grid-flow-col gap-element">
         <a
           href={navbar.buttons.secondary.link}
           className="text-body relative flex items-center text-primary before:absolute before:inset-x-0 before:bottom-0 before:h-[2px] before:bg-primary before:w-0 before:transition-all before:duration-300 hover:before:w-full"
         >
           {navbar.buttons.secondary.name}
         </a>
-        <ButtonLink
+        <Button
           label={navbar.buttons.primary.name}
           href={navbar.buttons.primary.link}
-          style="primary"
         />
       </div>
     </header>

@@ -2,7 +2,7 @@
 
 import { useContent } from "@/context/ContentContext";
 import React from "react";
-import ButtonLink from "@/components/ui/ButtonLink";
+import Button from "@/components/ui/Button";
 import Section from "@/components/ui/Section";
 import Media from "@/components/ui/Media";
 import { MediaContent, NavButton } from "@/types";
@@ -22,30 +22,29 @@ const Hero: React.FC = () => {
 
   return (
     <Section>
-      <h1 className="2xl:w-2/3 lg:w-[80%] md:text-hero md:text-left xl:mb-spacing_sm mb-spacing_xs text-center text-title text-black">
+      <h1 className="mb-title text-left text-heading font-bold text-black">
         {hero.hook}
       </h1>
 
-      <div className="md:flex-row md:gap-gap_lg w-full flex flex-col justify-between items-center">
-        <div className="md:mb-0 mb-spacing_xs flex flex-[5] flex-col items-center justify-center w-full">
-          <p className="lg:text-body md:text-small lg:text-left text-center text-extraSmall text-black mb-1">
+      <div className="flex flex-row w-full justify-between items-center">
+        <div className="flex flex-[5] flex-col items-center justify-center w-full">
+          <p className="text-left text-body text-black">
             {hero.description}
           </p>
-          <div className="flex md:gap-gap_lg gap-gap_sm mt-1">
-            <ButtonLink
+          <div className="flex gap-element">
+            <Button
               label={hero.buttons.secondary.name}
               href={hero.buttons.secondary.link}
-              style="outline"
+              outline
             />
-            <ButtonLink
+            <Button
               label={hero.buttons.primary.name}
               href={hero.buttons.primary.link}
-              style="primary"
             />
           </div>
         </div>
 
-        <div className="md:px-0 md:flex-[4] px-8 w-full">
+        <div className="flex-[4] px-16 w-full">
           <Media
             type={hero.media.type}
             alt={hero.media.alt}

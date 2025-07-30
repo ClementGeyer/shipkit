@@ -1,7 +1,7 @@
 export const spacing = {
   section: "3rem",
   element: "0.5rem",
-  cta: "2rem",
+  title: "2rem",
 };
 
 export const fontSize: Record<string, [string, string]> = {
@@ -15,3 +15,7 @@ export const colors = {
   secondarydark: "#FF8CF0",
   background: "#FFFFFF",
 };
+
+export const borderRadius = {
+  custom: "2.5rem"
+}

@@ -15,14 +15,10 @@ interface FAQContent {
 
 const FAQItem: React.FC<FAQItem> = ({ question, answer }) => {
   return (
-    <div className="collapse bg-primary border collapse-arrow">
+    <div className="collapse bg-primary border collapse-arrow rounded-custom">
       <input type="radio" name="my-accordion-1" />
-      <div className="md:text-body text-small collapse-title font-semibold">
-        {question}
-      </div>
-      <div className="md:text-body text-small collapse-content">
-        {answer}
-      </div>
+      <div className="text-body collapse-title font-semibold">{question}</div>
+      <div className="text-body collapse-content">{answer}</div>
     </div>
   );
 };
@@ -31,13 +27,15 @@ const FAQ: React.FC = () => {
   const { faq } = useContent() as { faq: FAQContent };
 
   return (
-    <Section className="flex flex-col items-center gap-gap_xs xl:mx-spacing_lg">
-      <h1 className="text-black text-heading text-center font-bold text-default mb-spacing_xs">
+    <Section className="flex flex-col items-center">
+      <h1 className="text-black text-heading text-center font-bold mb-title">
         {faq.title}
       </h1>
-      {faq.items.map((item, index) => (
-        <FAQItem key={index} question={item.question} answer={item.answer} />
-      ))}
+      <div className="flex flex-col gap-element w-2/3">
+        {faq.items.map((item, index) => (
+          <FAQItem key={index} question={item.question} answer={item.answer} />
+        ))}
+      </div>
     </Section>
   );
 };

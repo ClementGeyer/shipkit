@@ -26,7 +26,7 @@ const Footer: React.FC<FooterProps> = ({ footer }) => {
           <h2 className="text-heading text-center">
             Socials
           </h2>
-          <div className="text-body flex flex-col gap-gap_md">
+          <div className="text-body flex flex-col text-center">
             {footer.socialLinks.map((social, idx) => (
               <a
                 key={idx}

@@ -61,7 +61,7 @@ const Hero2: React.FC<HeroProps> = ({ highlight = false }) => {
           />
         </div>
       </div>
-      <div className="mx-80">
+      <div className="mx-80 mt-8">
         <Media
           type={hero.media.type}
           alt={hero.media.alt}

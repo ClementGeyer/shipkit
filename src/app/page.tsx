@@ -9,6 +9,7 @@ import FAQ from "@/components/layout/FAQ";
 import TestimonialsSlider from "@/components/layout/TestimonialsSlider";
 import TestimonialsWall from "@/components/layout/outdated/TestimonialsWall";
 import Features3 from "@/components/layout/Features3";
+import Pricing from "@/components/layout/Pricing";
 
 export default function Page() {
   return (
@@ -23,6 +24,7 @@ export default function Page() {
         <FAQ />
         <TestimonialsSlider />
         <Features3 />
+        <Pricing />
       </div>
       <Footer />
     </div>

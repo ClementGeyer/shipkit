@@ -13,7 +13,7 @@ const Card: React.FC<CardProps> = ({
 }) => {
   return (
     <div
-      className={`${outline ? 'border border-black shadow-xl text-black' : 'bg-primary text-white'} rounded-custom h-auto min-w-72 max-w-72 ${className}`}
+      className={`${outline ? 'border border-black text-black' : 'bg-primary text-white'} rounded-custom h-auto min-w-72 max-w-72 shadow-xl ${className}`}
     >
       {children}
     </div>

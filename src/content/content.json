@@ -280,5 +280,43 @@
       }
     ],
     "copyright": "Copyright © 2022–2025 WebQuick Inc. All rights reserved."
+  },
+  "pricing": {
+    "title": "Simple Pricing",
+    "description": "Choose the plan that fits your needs.",
+    "plans": [
+      {
+        "name": "Basic Plan",
+        "priceMonth": "$10",
+        "priceYear": "$79",
+        "description": "Perfect for individuals starting out.",
+        "features": [
+          "Feature 1",
+          "Feature 2",
+          "Feature 3"
+        ],
+        "button": {
+          "name": "Purchase",
+          "link": "/pricing/pro"
+        }
+      },
+      {
+        "name": "Pro Plan",
+        "priceMonth": "$70",
+        "priceYear": "$659",
+        "description": "Perfect for individuals starting out.",
+        "primary": true,
+        "features": [
+          "Feature 1",
+          "Feature 2",
+          "Feature 3",
+          "Feature 4"
+        ],
+        "button": {
+          "name": "Purchase",
+          "link": "/pricing/pro"
+        }
+      }
+    ]
   }
 }
